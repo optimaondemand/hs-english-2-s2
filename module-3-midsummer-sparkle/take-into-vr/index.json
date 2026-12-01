@@ -1,0 +1,3647 @@
+{
+ "version": 1,
+ "module": "A Midsummer Night's Dream",
+ "made": "2026-11-30",
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-law-of-athens.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "The Law of Athens",
+   "folder": "Week 1/Lesson 1 - The Law of Athens",
+   "combined": {
+    "path": "Week 1/Lesson 1 - The Law of Athens/Lesson 1 - all cards.pdf",
+    "bytes": 241959
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - The Law of Athens/A Stage Made of Words/01 - The Swan playhouse, London, about 1596.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Law of Athens/A Stage Made of Words/01 - The Swan playhouse, London, about 1596.jpg",
+     "activity": "A Stage Made of Words",
+     "label": "The Swan playhouse, London, about 1596",
+     "bytes": 235506
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Law of Athens/What the Law Allows/01 - Sign - The law offers this.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Law of Athens/What the Law Allows/01 - Sign - The law offers this.jpg",
+     "activity": "What the Law Allows",
+     "label": "The law offers this",
+     "bytes": 18841
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Law of Athens/What the Law Allows/02 - Sign - The law does not offer this.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Law of Athens/What the Law Allows/02 - Sign - The law does not offer this.jpg",
+     "activity": "What the Law Allows",
+     "label": "The law does not offer this",
+     "bytes": 18858
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Law of Athens/What the Law Allows/03 - Moment 1 - Marry Demetrius.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Law of Athens/What the Law Allows/03 - Moment 1 - Marry Demetrius.jpg",
+     "activity": "What the Law Allows",
+     "label": "Marry Demetrius",
+     "bytes": 18310
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Law of Athens/What the Law Allows/04 - Moment 2 - Die for disobedience.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Law of Athens/What the Law Allows/04 - Moment 2 - Die for disobedience.jpg",
+     "activity": "What the Law Allows",
+     "label": "Die for disobedience",
+     "bytes": 19047
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Law of Athens/What the Law Allows/05 - Moment 3 - Live as a nun.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Law of Athens/What the Law Allows/05 - Moment 3 - Live as a nun.jpg",
+     "activity": "What the Law Allows",
+     "label": "Live as a nun, apart from men, for life",
+     "bytes": 19623
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Law of Athens/What the Law Allows/06 - Moment 4 - Marry Lysander with the.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Law of Athens/What the Law Allows/06 - Moment 4 - Marry Lysander with the.jpg",
+     "activity": "What the Law Allows",
+     "label": "Marry Lysander with the duke’s blessing",
+     "bytes": 19791
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Law of Athens/What the Law Allows/07 - Moment 5 - Leave Athens for another.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - The Law of Athens/What the Law Allows/07 - Moment 5 - Leave Athens for another.jpg",
+     "activity": "What the Law Allows",
+     "label": "Leave Athens for another city",
+     "bytes": 19150
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-mechanicals.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The Mechanicals Cast a Play",
+   "folder": "Week 1/Lesson 2 - The Mechanicals Cast a Play",
+   "combined": {
+    "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Lesson 2 - all cards.pdf",
+    "bytes": 43804
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/01 - Sign - Pyramus.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/01 - Sign - Pyramus.jpg",
+     "activity": "Cast the Play",
+     "label": "Pyramus",
+     "bytes": 19267
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/02 - Sign - Thisbe.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/02 - Sign - Thisbe.jpg",
+     "activity": "Cast the Play",
+     "label": "Thisbe",
+     "bytes": 19203
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/03 - Sign - Thisbe's mother.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/03 - Sign - Thisbe's mother.jpg",
+     "activity": "Cast the Play",
+     "label": "Thisbe’s mother",
+     "bytes": 19431
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/04 - Sign - Pyramus' father.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/04 - Sign - Pyramus' father.jpg",
+     "activity": "Cast the Play",
+     "label": "Pyramus’ father",
+     "bytes": 19761
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/05 - Sign - Thisbe's father.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/05 - Sign - Thisbe's father.jpg",
+     "activity": "Cast the Play",
+     "label": "Thisbe’s father",
+     "bytes": 19709
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/06 - Sign - The lion.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/06 - Sign - The lion.jpg",
+     "activity": "Cast the Play",
+     "label": "The lion",
+     "bytes": 19021
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/07 - Moment 1 - Nick Bottom the weaver.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/07 - Moment 1 - Nick Bottom the weaver.jpg",
+     "activity": "Cast the Play",
+     "label": "Nick Bottom, the weaver",
+     "bytes": 19705
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/08 - Moment 2 - Francis Flute the bellows.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/08 - Moment 2 - Francis Flute the bellows.jpg",
+     "activity": "Cast the Play",
+     "label": "Francis Flute, the bellows-mender",
+     "bytes": 19630
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/09 - Moment 3 - Robin Starveling the tailor.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/09 - Moment 3 - Robin Starveling the tailor.jpg",
+     "activity": "Cast the Play",
+     "label": "Robin Starveling, the tailor",
+     "bytes": 20269
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/10 - Moment 4 - Tom Snout the tinker.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/10 - Moment 4 - Tom Snout the tinker.jpg",
+     "activity": "Cast the Play",
+     "label": "Tom Snout, the tinker",
+     "bytes": 18937
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/11 - Moment 5 - Peter Quince who runs.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/11 - Moment 5 - Peter Quince who runs.jpg",
+     "activity": "Cast the Play",
+     "label": "Peter Quince, who runs the company",
+     "bytes": 20838
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/12 - Moment 6 - Snug the joiner.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Cast the Play/12 - Moment 6 - Snug the joiner.jpg",
+     "activity": "Cast the Play",
+     "label": "Snug, the joiner",
+     "bytes": 18943
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/01 - Sign - Blank verse.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/01 - Sign - Blank verse.jpg",
+     "activity": "Verse, Couplet, or Prose?",
+     "label": "Blank verse",
+     "bytes": 20793
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/02 - Sign - Rhymed couplet.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/02 - Sign - Rhymed couplet.jpg",
+     "activity": "Verse, Couplet, or Prose?",
+     "label": "Rhymed couplet",
+     "bytes": 21171
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/03 - Sign - Prose.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/03 - Sign - Prose.jpg",
+     "activity": "Verse, Couplet, or Prose?",
+     "label": "Prose",
+     "bytes": 19888
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/04 - Moment 1 - Four days will quickly.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/04 - Moment 1 - Four days will quickly.jpg",
+     "activity": "Verse, Couplet, or Prose?",
+     "label": "“Four days will quickly steep themselves in night; / Four nights will quickly dream away the time;”",
+     "bytes": 21374
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/05 - Moment 2 - Take comfort he no.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/05 - Moment 2 - Take comfort he no.jpg",
+     "activity": "Verse, Couplet, or Prose?",
+     "label": "“Take comfort: he no more shall see my face; / Lysander and myself will fly this place.”",
+     "bytes": 21150
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/06 - Moment 3 - You were best to.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/06 - Moment 3 - You were best to.jpg",
+     "activity": "Verse, Couplet, or Prose?",
+     "label": "“You were best to call them generally, man by man, according to the scrip.”",
+     "bytes": 21676
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/07 - Moment 4 - I do entreat your.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/07 - Moment 4 - I do entreat your.jpg",
+     "activity": "Verse, Couplet, or Prose?",
+     "label": "“I do entreat your Grace to pardon me. / I know not by what power I am made bold,”",
+     "bytes": 21865
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/08 - Moment 5 - Helen to you our.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/08 - Moment 5 - Helen to you our.jpg",
+     "activity": "Verse, Couplet, or Prose?",
+     "label": "“Helen, to you our minds we will unfold: / Tomorrow night, when Phoebe doth behold”",
+     "bytes": 21747
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/09 - Moment 6 - You may do it.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Mechanicals Cast a Play/Verse, Couplet, or Prose/09 - Moment 6 - You may do it.jpg",
+     "activity": "Verse, Couplet, or Prose?",
+     "label": "“You may do it extempore, for it is nothing but roaring.”",
+     "bytes": 21094
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "folder": "Week 1/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 1/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 41933
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Thou and You/01 - Sign - thou you, as subject.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Thou and You/01 - Sign - thou you, as subject.jpg",
+     "activity": "Thou and You",
+     "label": "thou: you, as subject",
+     "bytes": 19896
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Thou and You/02 - Sign - thee you, as object.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Thou and You/02 - Sign - thee you, as object.jpg",
+     "activity": "Thou and You",
+     "label": "thee: you, as object",
+     "bytes": 19898
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Thou and You/03 - Sign - thy your.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Thou and You/03 - Sign - thy your.jpg",
+     "activity": "Thou and You",
+     "label": "thy: your",
+     "bytes": 18857
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Thou and You/04 - Sign - hath -th with he, she, it.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Thou and You/04 - Sign - hath -th with he, she, it.jpg",
+     "activity": "Thou and You",
+     "label": "hath: -th with he, she, it",
+     "bytes": 19201
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Thou and You/05 - Moment 1 - If thou lovest me.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Thou and You/05 - Moment 1 - If thou lovest me.jpg",
+     "activity": "Thou and You",
+     "label": "“If thou lovest me then,”",
+     "bytes": 19847
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Thou and You/06 - Moment 2 - Thou hast by moonlight.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Thou and You/06 - Moment 2 - Thou hast by moonlight.jpg",
+     "activity": "Thou and You",
+     "label": "“ Thou hast by moonlight at her window sung,”",
+     "bytes": 20597
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Thou and You/07 - Moment 3 - I woo'd thee with.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Thou and You/07 - Moment 3 - I woo'd thee with.jpg",
+     "activity": "Thou and You",
+     "label": "“I woo’d thee with my sword,”",
+     "bytes": 20121
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Thou and You/08 - Moment 4 - What's the news with.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Thou and You/08 - Moment 4 - What's the news with.jpg",
+     "activity": "Thou and You",
+     "label": "“What’s the news with thee ?”",
+     "bytes": 19864
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Thou and You/09 - Moment 5 - Steal forth thy father's.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Thou and You/09 - Moment 5 - Steal forth thy father's.jpg",
+     "activity": "Thou and You",
+     "label": "“Steal forth thy father’s house tomorrow night;”",
+     "bytes": 21271
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Thou and You/10 - Moment 6 - This man hath bewitch'd.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Thou and You/10 - Moment 6 - This man hath bewitch'd.jpg",
+     "activity": "Thou and You",
+     "label": "“This man hath bewitch’d the bosom of my child.”",
+     "bytes": 20853
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/01 - Sign - Agreement given freely.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/01 - Sign - Agreement given freely.jpg",
+     "activity": "Match",
+     "label": "Agreement given freely",
+     "bytes": 18709
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/02 - Sign - To swear off; to renounce on oath.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/02 - Sign - To swear off; to renounce on oath.jpg",
+     "activity": "Match",
+     "label": "To swear off; to renounce on oath",
+     "bytes": 18864
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/03 - Sign - A right held by law or custom.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/03 - Sign - A right held by law or custom.jpg",
+     "activity": "Match",
+     "label": "A right held by law or custom",
+     "bytes": 19255
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/04 - Moment 1 - Supreme authority over a.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/04 - Moment 1 - Supreme authority over a.jpg",
+     "activity": "Match",
+     "label": "Supreme authority over a person or a realm",
+     "bytes": 19846
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/05 - Sign - An order issued by authority.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/05 - Sign - An order issued by authority.jpg",
+     "activity": "Match",
+     "label": "An order issued by authority",
+     "bytes": 18358
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/06 - Sign - To lessen the force of something.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/06 - Sign - To lessen the force of something.jpg",
+     "activity": "Match",
+     "label": "To lessen the force of something",
+     "bytes": 18313
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - sovereignty.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - sovereignty.jpg",
+     "activity": "Match",
+     "label": "sovereignty",
+     "bytes": 19074
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - extenuate.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - extenuate.jpg",
+     "activity": "Match",
+     "label": "extenuate",
+     "bytes": 18627
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - consent.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - consent.jpg",
+     "activity": "Match",
+     "label": "consent",
+     "bytes": 18654
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - privilege.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - privilege.jpg",
+     "activity": "Match",
+     "label": "privilege",
+     "bytes": 19392
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/11 - Moment 6 - edict.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/11 - Moment 6 - edict.jpg",
+     "activity": "Match",
+     "label": "edict",
+     "bytes": 18746
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Match/12 - Moment 7 - abjure.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Desk/Match/12 - Moment 7 - abjure.jpg",
+     "activity": "Match",
+     "label": "abjure",
+     "bytes": 18753
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-company.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "The Company",
+   "folder": "Week 1/Lesson 4 - The Company",
+   "combined": {
+    "path": "Week 1/Lesson 4 - The Company/Lesson 4 - all cards.pdf",
+    "bytes": 29609
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - The Company/Fixed or Open/01 - Sign - The text fixes it.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - The Company/Fixed or Open/01 - Sign - The text fixes it.jpg",
+     "activity": "Fixed or Open?",
+     "label": "The text fixes it",
+     "bytes": 20090
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Company/Fixed or Open/02 - Sign - The director decides.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - The Company/Fixed or Open/02 - Sign - The director decides.jpg",
+     "activity": "Fixed or Open?",
+     "label": "The director decides",
+     "bytes": 19640
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Company/Fixed or Open/03 - Moment 1 - Which four people enter.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - The Company/Fixed or Open/03 - Moment 1 - Which four people enter.jpg",
+     "activity": "Fixed or Open?",
+     "label": "Which four people enter",
+     "bytes": 19164
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Company/Fixed or Open/04 - Moment 2 - How angry Egeus sounds.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - The Company/Fixed or Open/04 - Moment 2 - How angry Egeus sounds.jpg",
+     "activity": "Fixed or Open?",
+     "label": "How angry Egeus sounds",
+     "bytes": 19562
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Company/Fixed or Open/05 - Moment 3 - Which man Egeus calls.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - The Company/Fixed or Open/05 - Moment 3 - Which man Egeus calls.jpg",
+     "activity": "Fixed or Open?",
+     "label": "Which man Egeus calls forward first",
+     "bytes": 19723
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Company/Fixed or Open/06 - Moment 4 - Where Hermia looks while.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - The Company/Fixed or Open/06 - Moment 4 - Where Hermia looks while.jpg",
+     "activity": "Fixed or Open?",
+     "label": "Where Hermia looks while her father speaks",
+     "bytes": 19708
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Company/Fixed or Open/07 - Moment 5 - The first thing Egeus.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - The Company/Fixed or Open/07 - Moment 5 - The first thing Egeus.jpg",
+     "activity": "Fixed or Open?",
+     "label": "The first thing Egeus says to Theseus",
+     "bytes": 19172
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Company/Fixed or Open/08 - Moment 6 - Whether Egeus pauses before.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - The Company/Fixed or Open/08 - Moment 6 - Whether Egeus pauses before.jpg",
+     "activity": "Fixed or Open?",
+     "label": "Whether Egeus pauses before the word “death”",
+     "bytes": 20054
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-fairy-quarrel.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The Fairy Quarrel",
+   "folder": "Week 2/Lesson 1 - The Fairy Quarrel",
+   "combined": {
+    "path": "Week 2/Lesson 1 - The Fairy Quarrel/Lesson 1 - all cards.pdf",
+    "bytes": 41497
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/01 - Sign - The sea.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/01 - Sign - The sea.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "The sea",
+     "bytes": 18719
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/02 - Sign - The rivers.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/02 - Sign - The rivers.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "The rivers",
+     "bytes": 19022
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/03 - Sign - The field.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/03 - Sign - The field.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "The field",
+     "bytes": 19153
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/04 - Sign - The fold.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/04 - Sign - The fold.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "The fold",
+     "bytes": 19153
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/05 - Sign - The village green.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/05 - Sign - The village green.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "The village green",
+     "bytes": 19187
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/06 - Sign - The seasons.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/06 - Sign - The seasons.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "The seasons",
+     "bytes": 18723
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/07 - Moment 1 - Therefore the winds piping.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/07 - Moment 1 - Therefore the winds piping.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "“Therefore the winds, piping to us in vain, / As in revenge, have suck’d up from the sea”",
+     "bytes": 20792
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/08 - Moment 2 - Hath every pelting river.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/08 - Moment 2 - Hath every pelting river.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "“Hath every pelting river made so proud / That they have overborne their continents.”",
+     "bytes": 20963
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/09 - Moment 3 - The ox hath therefore.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/09 - Moment 3 - The ox hath therefore.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "“The ox hath therefore stretch’d his yoke in vain, / The ploughman lost his sweat,”",
+     "bytes": 22187
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/10 - Moment 4 - The fold stands empty.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/10 - Moment 4 - The fold stands empty.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "“The fold stands empty in the drownèd field, / And crows are fatted with the murrion flock;”",
+     "bytes": 21662
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/11 - Moment 5 - The nine men's morris.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/11 - Moment 5 - The nine men's morris.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "“The nine-men’s-morris is fill’d up with mud,”",
+     "bytes": 20722
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/12 - Moment 6 - hoary headed frosts Fall.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/From Quarrel to Flood/12 - Moment 6 - hoary headed frosts Fall.jpg",
+     "activity": "From Quarrel to Flood",
+     "label": "“hoary-headed frosts / Fall in the fresh lap of the crimson rose;”",
+     "bytes": 20609
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/01 - Sign - Holds the chase.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/01 - Sign - Holds the chase.jpg",
+     "activity": "The Story Changed",
+     "label": "Holds the chase",
+     "bytes": 20001
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/02 - Sign - Runs away.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/02 - Sign - Runs away.jpg",
+     "activity": "The Story Changed",
+     "label": "Runs away",
+     "bytes": 20502
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/03 - Moment 1 - the griffin.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/03 - Moment 1 - the griffin.jpg",
+     "activity": "The Story Changed",
+     "label": "the griffin",
+     "bytes": 18346
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/04 - Moment 2 - Daphne.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/04 - Moment 2 - Daphne.jpg",
+     "activity": "The Story Changed",
+     "label": "Daphne",
+     "bytes": 18460
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/05 - Moment 3 - the tiger.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/05 - Moment 3 - the tiger.jpg",
+     "activity": "The Story Changed",
+     "label": "the tiger",
+     "bytes": 18479
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/06 - Moment 4 - the dove.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/06 - Moment 4 - the dove.jpg",
+     "activity": "The Story Changed",
+     "label": "the dove",
+     "bytes": 18594
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/07 - Moment 5 - Apollo.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/07 - Moment 5 - Apollo.jpg",
+     "activity": "The Story Changed",
+     "label": "Apollo",
+     "bytes": 19039
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/08 - Moment 6 - the hind a deer.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Fairy Quarrel/The Story Changed/08 - Moment 6 - the hind a deer.jpg",
+     "activity": "The Story Changed",
+     "label": "the hind (a deer)",
+     "bytes": 18371
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-wrong-athenian.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "The Wrong Athenian",
+   "folder": "Week 2/Lesson 2 - The Wrong Athenian",
+   "combined": {
+    "path": "Week 2/Lesson 2 - The Wrong Athenian/Lesson 2 - all cards.pdf",
+    "bytes": 29803
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/01 - Sign - In Athens (1.1).pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/01 - Sign - In Athens (1.1).jpg",
+     "activity": "Helena Alone, Twice",
+     "label": "In Athens (1.1)",
+     "bytes": 18770
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/02 - Sign - In the wood (2.2).pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/02 - Sign - In the wood (2.2).jpg",
+     "activity": "Helena Alone, Twice",
+     "label": "In the wood (2.2)",
+     "bytes": 19081
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/03 - Moment 1 - What wicked and dissembling.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/03 - Moment 1 - What wicked and dissembling.jpg",
+     "activity": "Helena Alone, Twice",
+     "label": "“What wicked and dissembling glass of mine / Made me compare with Hermia’s sphery eyne?”",
+     "bytes": 21863
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/04 - Moment 2 - But what of that.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/04 - Moment 2 - But what of that.jpg",
+     "activity": "Helena Alone, Twice",
+     "label": "“But what of that? Demetrius thinks not so;”",
+     "bytes": 20054
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/05 - Moment 3 - No no I am.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/05 - Moment 3 - No no I am.jpg",
+     "activity": "Helena Alone, Twice",
+     "label": "“No, no, I am as ugly as a bear,”",
+     "bytes": 20119
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/06 - Moment 4 - Through Athens I am.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/06 - Moment 4 - Through Athens I am.jpg",
+     "activity": "Helena Alone, Twice",
+     "label": "“Through Athens I am thought as fair as she.”",
+     "bytes": 19124
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/07 - Moment 5 - The more my prayer.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/07 - Moment 5 - The more my prayer.jpg",
+     "activity": "Helena Alone, Twice",
+     "label": "“The more my prayer, the lesser is my grace.”",
+     "bytes": 20207
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/08 - Moment 6 - He will not know.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - The Wrong Athenian/Helena Alone, Twice/08 - Moment 6 - He will not know.jpg",
+     "activity": "Helena Alone, Twice",
+     "label": "“He will not know what all but he do know.”",
+     "bytes": 19697
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "folder": "Week 2/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 2/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 59033
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/01 - Sign - Where.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/01 - Sign - Where.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "Where?",
+     "bytes": 19519
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/02 - Sign - When.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/02 - Sign - When.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "When?",
+     "bytes": 19520
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/03 - Sign - How.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/03 - Sign - How.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "How?",
+     "bytes": 19991
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/04 - Sign - Which one.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/04 - Sign - Which one.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "Which one?",
+     "bytes": 19813
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/05 - Moment 1 - But with thy brawls.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/05 - Moment 1 - But with thy brawls.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "“But with thy brawls thou hast disturb’d our sport.”",
+     "bytes": 21448
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/06 - Moment 2 - Met we on hill.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/06 - Moment 2 - Met we on hill.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "“Met we on hill , in dale, forest, or mead,”",
+     "bytes": 19985
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/07 - Moment 3 - And heard a mermaid.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/07 - Moment 3 - And heard a mermaid.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "“And heard a mermaid on a dolphin’s back ”",
+     "bytes": 20137
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/08 - Moment 4 - And in the spic.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/08 - Moment 4 - And in the spic.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "“And in the spicèd Indian air, by night ,”",
+     "bytes": 21223
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/09 - Moment 5 - Philomel with melody Sing.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/09 - Moment 5 - Philomel with melody Sing.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "“Philomel, with melody , / Sing in our sweet lullaby:”",
+     "bytes": 21892
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/10 - Moment 6 - His mother was a.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/10 - Moment 6 - His mother was a.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "“His mother was a vot’ress of my order ,”",
+     "bytes": 21284
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/11 - Moment 7 - Perchance till after Theseus'.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/11 - Moment 7 - Perchance till after Theseus'.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "“Perchance till after Theseus’ wedding-day .”",
+     "bytes": 21294
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/12 - Moment 8 - For I upon this.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Tell Where, When, How/12 - Moment 8 - For I upon this.jpg",
+     "activity": "Phrases That Tell Where, When, How",
+     "label": "“For I upon this bank will rest my head.”",
+     "bytes": 20990
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/01 - Sign - moon.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/01 - Sign - moon.jpg",
+     "activity": "Phrases That Describe",
+     "label": "moon",
+     "bytes": 19662
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/02 - Sign - earth.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/02 - Sign - earth.jpg",
+     "activity": "Phrases That Describe",
+     "label": "earth",
+     "bytes": 19666
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/03 - Sign - Cupid.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/03 - Sign - Cupid.jpg",
+     "activity": "Phrases That Describe",
+     "label": "Cupid",
+     "bytes": 20073
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/04 - Sign - juice.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/04 - Sign - juice.jpg",
+     "activity": "Phrases That Describe",
+     "label": "juice",
+     "bytes": 20229
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/05 - Sign - eyelids.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/05 - Sign - eyelids.jpg",
+     "activity": "Phrases That Describe",
+     "label": "eyelids",
+     "bytes": 20276
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/06 - Sign - mermaid.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/06 - Sign - mermaid.jpg",
+     "activity": "Phrases That Describe",
+     "label": "mermaid",
+     "bytes": 19666
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/07 - Sign - dolphin's.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/07 - Sign - dolphin's.jpg",
+     "activity": "Phrases That Describe",
+     "label": "dolphin’s",
+     "bytes": 20481
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/08 - Sign - breath.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/08 - Sign - breath.jpg",
+     "activity": "Phrases That Describe",
+     "label": "breath",
+     "bytes": 20022
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/09 - Sign - thou.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/09 - Sign - thou.jpg",
+     "activity": "Phrases That Describe",
+     "label": "thou",
+     "bytes": 19664
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/10 - Sign - fairyland.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/10 - Sign - fairyland.jpg",
+     "activity": "Phrases That Describe",
+     "label": "fairyland",
+     "bytes": 20577
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/11 - Sign - Corin.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/11 - Sign - Corin.jpg",
+     "activity": "Phrases That Describe",
+     "label": "Corin",
+     "bytes": 19667
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/12 - Sign - fogs.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/12 - Sign - fogs.jpg",
+     "activity": "Phrases That Describe",
+     "label": "fogs",
+     "bytes": 19940
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/13 - Sign - land.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/13 - Sign - land.jpg",
+     "activity": "Phrases That Describe",
+     "label": "land",
+     "bytes": 19830
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/14 - Moment 1 - Uttering such dulcet and.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/14 - Moment 1 - Uttering such dulcet and.jpg",
+     "activity": "Phrases That Describe",
+     "label": "Uttering such dulcet and harmonious breath",
+     "bytes": 19721
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/15 - Moment 2 - falling in the land.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/15 - Moment 2 - falling in the land.jpg",
+     "activity": "Phrases That Describe",
+     "label": "falling in the land",
+     "bytes": 18808
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/16 - Moment 3 - Flying between the cold.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/16 - Moment 3 - Flying between the cold.jpg",
+     "activity": "Phrases That Describe",
+     "label": "Flying between the cold moon and the earth",
+     "bytes": 20086
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/17 - Moment 4 - Playing on pipes of.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/17 - Moment 4 - Playing on pipes of.jpg",
+     "activity": "Phrases That Describe",
+     "label": "Playing on pipes of corn",
+     "bytes": 20395
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/18 - Moment 5 - on sleeping eyelids laid.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Phrases That Describe/18 - Moment 5 - on sleeping eyelids laid.jpg",
+     "activity": "Phrases That Describe",
+     "label": "on sleeping eyelids laid",
+     "bytes": 19356
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/01 - Sign - Disagreement that divides a group.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/01 - Sign - Disagreement that divides a group.jpg",
+     "activity": "Match",
+     "label": "Disagreement that divides a group",
+     "bytes": 18353
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/02 - Sign - Spreading by contact.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/02 - Sign - Spreading by contact.jpg",
+     "activity": "Match",
+     "label": "Spreading by contact",
+     "bytes": 19468
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/03 - Sign - A wreath worn on the head.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/03 - Sign - A wreath worn on the head.jpg",
+     "activity": "Match",
+     "label": "A wreath worn on the head",
+     "bytes": 18138
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/04 - Sign - Offspring; results from a source.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/04 - Sign - Offspring; results from a source.jpg",
+     "activity": "Match",
+     "label": "Offspring; results from a source",
+     "bytes": 19259
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/05 - Sign - A disordered state of weather or health.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/05 - Sign - A disordered state of weather or health.jpg",
+     "activity": "Match",
+     "label": "A disordered state of weather or health",
+     "bytes": 18581
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/06 - Sign - To rub with oil or liquid.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/06 - Sign - To rub with oil or liquid.jpg",
+     "activity": "Match",
+     "label": "To rub with oil or liquid",
+     "bytes": 19035
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/07 - Moment 1 - progeny.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/07 - Moment 1 - progeny.jpg",
+     "activity": "Match",
+     "label": "progeny",
+     "bytes": 19307
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/08 - Moment 2 - anoint.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/08 - Moment 2 - anoint.jpg",
+     "activity": "Match",
+     "label": "anoint",
+     "bytes": 18291
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/09 - Moment 3 - dissension.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/09 - Moment 3 - dissension.jpg",
+     "activity": "Match",
+     "label": "dissension",
+     "bytes": 18291
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/10 - Moment 4 - chaplet.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/10 - Moment 4 - chaplet.jpg",
+     "activity": "Match",
+     "label": "chaplet",
+     "bytes": 19358
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/11 - Moment 5 - contagious.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/11 - Moment 5 - contagious.jpg",
+     "activity": "Match",
+     "label": "contagious",
+     "bytes": 18984
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Match/12 - Moment 6 - distemperature.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - The Writer's Desk/Match/12 - Moment 6 - distemperature.jpg",
+     "activity": "Match",
+     "label": "distemperature",
+     "bytes": 18693
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-what-the-text-fixes.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "What the Text Fixes",
+   "folder": "Week 2/Lesson 4 - What the Text Fixes",
+   "combined": {
+    "path": "Week 2/Lesson 4 - What the Text Fixes/Lesson 4 - all cards.pdf",
+    "bytes": 32420
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - What the Text Fixes/The Promptbook/01 - Sign - The words fix it.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - What the Text Fixes/The Promptbook/01 - Sign - The words fix it.jpg",
+     "activity": "The Promptbook",
+     "label": "The words fix it",
+     "bytes": 20458
+    },
+    {
+     "path": "Week 2/Lesson 4 - What the Text Fixes/The Promptbook/02 - Sign - The director decides.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - What the Text Fixes/The Promptbook/02 - Sign - The director decides.jpg",
+     "activity": "The Promptbook",
+     "label": "The director decides",
+     "bytes": 19466
+    },
+    {
+     "path": "Week 2/Lesson 4 - What the Text Fixes/The Promptbook/03 - Moment 1 - How the audience is.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - What the Text Fixes/The Promptbook/03 - Moment 1 - How the audience is.jpg",
+     "activity": "The Promptbook",
+     "label": "How the audience is shown that Oberon cannot be seen",
+     "bytes": 19905
+    },
+    {
+     "path": "Week 2/Lesson 4 - What the Text Fixes/The Promptbook/04 - Moment 2 - Demetrius tells Helena he.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - What the Text Fixes/The Promptbook/04 - Moment 2 - Demetrius tells Helena he.jpg",
+     "activity": "The Promptbook",
+     "label": "Demetrius tells Helena he does not love her",
+     "bytes": 19051
+    },
+    {
+     "path": "Week 2/Lesson 4 - What the Text Fixes/The Promptbook/05 - Moment 3 - Demetrius enters first and.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - What the Text Fixes/The Promptbook/05 - Moment 3 - Demetrius enters first and.jpg",
+     "activity": "The Promptbook",
+     "label": "Demetrius enters first and Helena follows",
+     "bytes": 19917
+    },
+    {
+     "path": "Week 2/Lesson 4 - What the Text Fixes/The Promptbook/06 - Moment 4 - Whether Helena kneels when.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - What the Text Fixes/The Promptbook/06 - Moment 4 - Whether Helena kneels when.jpg",
+     "activity": "The Promptbook",
+     "label": "Whether Helena kneels when she calls herself his spaniel",
+     "bytes": 20199
+    },
+    {
+     "path": "Week 2/Lesson 4 - What the Text Fixes/The Promptbook/07 - Moment 5 - Demetrius leaves before Helena.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - What the Text Fixes/The Promptbook/07 - Moment 5 - Demetrius leaves before Helena.jpg",
+     "activity": "The Promptbook",
+     "label": "Demetrius leaves before Helena does",
+     "bytes": 20074
+    },
+    {
+     "path": "Week 2/Lesson 4 - What the Text Fixes/The Promptbook/08 - Moment 6 - How close Demetrius lets.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - What the Text Fixes/The Promptbook/08 - Moment 6 - How close Demetrius lets.jpg",
+     "activity": "The Promptbook",
+     "label": "How close Demetrius lets Helena come",
+     "bytes": 19813
+    },
+    {
+     "path": "Week 2/Lesson 4 - What the Text Fixes/The Promptbook/09 - Moment 7 - Whether his threat of.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - What the Text Fixes/The Promptbook/09 - Moment 7 - Whether his threat of.jpg",
+     "activity": "The Promptbook",
+     "label": "Whether his threat of “mischief” sounds frightening or tired",
+     "bytes": 19509
+    },
+    {
+     "path": "Week 2/Lesson 4 - What the Text Fixes/The Promptbook/10 - Moment 8 - Oberon stays to hear.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - What the Text Fixes/The Promptbook/10 - Moment 8 - Oberon stays to hear.jpg",
+     "activity": "The Promptbook",
+     "label": "Oberon stays to hear the whole quarrel",
+     "bytes": 20052
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-rehearsal-in-the-wood.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Rehearsal in the Wood",
+   "folder": "Week 3/Lesson 1 - Rehearsal in the Wood",
+   "combined": {
+    "path": "Week 3/Lesson 1 - Rehearsal in the Wood/Lesson 1 - all cards.pdf",
+    "bytes": 30132
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/01 - Moment 1 - Why do they run.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/01 - Moment 1 - Why do they run.jpg",
+     "activity": "What Bottom Says, What We Hear",
+     "label": "“Why do they run away? This is a knavery of them to make me afeard.” (3.1)",
+     "bytes": 20957
+    },
+    {
+     "path": "Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/02 - Moment 2 - What do you see.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/02 - Moment 2 - What do you see.jpg",
+     "activity": "What Bottom Says, What We Hear",
+     "label": "“What do you see? You see an ass-head of your own, do you?” (3.1)",
+     "bytes": 21536
+    },
+    {
+     "path": "Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/03 - Moment 3 - This is to make.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/03 - Moment 3 - This is to make.jpg",
+     "activity": "What Bottom Says, What We Hear",
+     "label": "“This is to make an ass of me, to fright me, if they could.” (3.1)",
+     "bytes": 20472
+    },
+    {
+     "path": "Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/04 - Moment 4 - if I had wit.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/04 - Moment 4 - if I had wit.jpg",
+     "activity": "What Bottom Says, What We Hear",
+     "label": "“if I had wit enough to get out of this wood, I have enough to serve mine own turn.” (3.1)",
+     "bytes": 20936
+    },
+    {
+     "path": "Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/05 - Moment 5 - He will not be.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/05 - Moment 5 - He will not be.jpg",
+     "activity": "What Bottom Says, What We Hear",
+     "label": "He will not be let out of the wood.",
+     "bytes": 20426
+    },
+    {
+     "path": "Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/06 - Moment 6 - The trick is not.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/06 - Moment 6 - The trick is not.jpg",
+     "activity": "What Bottom Says, What We Hear",
+     "label": "The trick is not his friends’ doing.",
+     "bytes": 19455
+    },
+    {
+     "path": "Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/07 - Moment 7 - He has been made.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/07 - Moment 7 - He has been made.jpg",
+     "activity": "What Bottom Says, What We Hear",
+     "label": "He has been made an ass, and he does not know it.",
+     "bytes": 19959
+    },
+    {
+     "path": "Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/08 - Moment 8 - The ass head he.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Rehearsal in the Wood/What Bottom Says, What We Hear/08 - Moment 8 - The ass head he.jpg",
+     "activity": "What Bottom Says, What We Hear",
+     "label": "The ass-head he jokes about is his own.",
+     "bytes": 19607
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-four-lovers-lost.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Four Lovers Lost",
+   "folder": "Week 3/Lesson 2 - Four Lovers Lost",
+   "combined": {
+    "path": "Week 3/Lesson 2 - Four Lovers Lost/Lesson 2 - all cards.pdf",
+    "bytes": 39022
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/01 - Sign - Lysander.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/01 - Sign - Lysander.jpg",
+     "activity": "Who Loves Whom Now?",
+     "label": "Lysander",
+     "bytes": 19160
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/02 - Sign - Helena.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/02 - Sign - Helena.jpg",
+     "activity": "Who Loves Whom Now?",
+     "label": "Helena",
+     "bytes": 18908
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/03 - Sign - Hermia.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/03 - Sign - Hermia.jpg",
+     "activity": "Who Loves Whom Now?",
+     "label": "Hermia",
+     "bytes": 18746
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/04 - Sign - Demetrius.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/04 - Sign - Demetrius.jpg",
+     "activity": "Who Loves Whom Now?",
+     "label": "Demetrius",
+     "bytes": 18747
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/05 - Moment 1 - O Helen goddess nymph.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/05 - Moment 1 - O Helen goddess nymph.jpg",
+     "activity": "Who Loves Whom Now?",
+     "label": "“O Helen, goddess, nymph, perfect, divine!”",
+     "bytes": 21443
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/06 - Moment 2 - What love could press.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/06 - Moment 2 - What love could press.jpg",
+     "activity": "Who Loves Whom Now?",
+     "label": "“What love could press Lysander from my side?”",
+     "bytes": 20917
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/07 - Moment 3 - 'tis no jest That.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/07 - Moment 3 - 'tis no jest That.jpg",
+     "activity": "Who Loves Whom Now?",
+     "label": "“’tis no jest / That I do hate thee and love Helena.”",
+     "bytes": 20322
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/08 - Moment 4 - He follow'd you for.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/08 - Moment 4 - He follow'd you for.jpg",
+     "activity": "Who Loves Whom Now?",
+     "label": "“He follow’d you; for love I follow’d him;”",
+     "bytes": 21526
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/09 - Moment 5 - Lysander keep thy Hermia.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/09 - Moment 5 - Lysander keep thy Hermia.jpg",
+     "activity": "Who Loves Whom Now?",
+     "label": "“Lysander, keep thy Hermia; I will none.”",
+     "bytes": 21598
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/10 - Moment 6 - I had no judgment.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/Who Loves Whom Now/10 - Moment 6 - I had no judgment.jpg",
+     "activity": "Who Loves Whom Now?",
+     "label": "“I had no judgment when to her I swore.”",
+     "bytes": 19811
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/One Stem/01 - Sign - The picture.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/One Stem/01 - Sign - The picture.jpg",
+     "activity": "One Stem",
+     "label": "The picture",
+     "bytes": 18745
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/One Stem/02 - Sign - What it suggests.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/One Stem/02 - Sign - What it suggests.jpg",
+     "activity": "One Stem",
+     "label": "What it suggests",
+     "bytes": 18066
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/One Stem/03 - Sign - The mood.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/One Stem/03 - Sign - The mood.jpg",
+     "activity": "One Stem",
+     "label": "The mood",
+     "bytes": 18058
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/One Stem/04 - Moment 1 - Two lives grown from.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/One Stem/04 - Moment 1 - Two lives grown from.jpg",
+     "activity": "One Stem",
+     "label": "Two lives grown from one root",
+     "bytes": 19704
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/One Stem/05 - Moment 2 - Two girls stitching one.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/One Stem/05 - Moment 2 - Two girls stitching one.jpg",
+     "activity": "One Stem",
+     "label": "Two girls stitching one flower on one sampler",
+     "bytes": 19948
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/One Stem/06 - Moment 3 - Warmth and closeness.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/One Stem/06 - Moment 3 - Warmth and closeness.jpg",
+     "activity": "One Stem",
+     "label": "Warmth and closeness",
+     "bytes": 18752
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/One Stem/07 - Moment 4 - Hands voices and minds.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/One Stem/07 - Moment 4 - Hands voices and minds.jpg",
+     "activity": "One Stem",
+     "label": "Hands, voices and minds working as one",
+     "bytes": 20127
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/One Stem/08 - Moment 5 - Grief because that bond.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/One Stem/08 - Moment 5 - Grief because that bond.jpg",
+     "activity": "One Stem",
+     "label": "Grief, because that bond is breaking now",
+     "bytes": 20705
+    },
+    {
+     "path": "Week 3/Lesson 2 - Four Lovers Lost/One Stem/09 - Moment 6 - Two cherries on one.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - Four Lovers Lost/One Stem/09 - Moment 6 - Two cherries on one.jpg",
+     "activity": "One Stem",
+     "label": "Two cherries on one stem, seeming parted",
+     "bytes": 19669
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "folder": "Week 3/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 3/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 45589
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/01 - Sign - Time.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/01 - Sign - Time.jpg",
+     "activity": "Clause Markers",
+     "label": "Time",
+     "bytes": 18934
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/02 - Sign - Reason.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/02 - Sign - Reason.jpg",
+     "activity": "Clause Markers",
+     "label": "Reason",
+     "bytes": 18674
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/03 - Sign - Concession.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/03 - Sign - Concession.jpg",
+     "activity": "Clause Markers",
+     "label": "Concession",
+     "bytes": 18959
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/04 - Sign - Condition.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/04 - Sign - Condition.jpg",
+     "activity": "Clause Markers",
+     "label": "Condition",
+     "bytes": 18677
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/05 - Moment 1 - And though she be.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/05 - Moment 1 - And though she be.jpg",
+     "activity": "Clause Markers",
+     "label": "“And though she be but little, she is fierce.”",
+     "bytes": 20065
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/06 - Moment 2 - When I come where.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/06 - Moment 2 - When I come where.jpg",
+     "activity": "Clause Markers",
+     "label": "“ When I come where he calls, then he is gone.”",
+     "bytes": 20253
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/07 - Moment 3 - If you were civil.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/07 - Moment 3 - If you were civil.jpg",
+     "activity": "Clause Markers",
+     "label": "“ If you were civil, and knew courtesy, / You would not do me thus much injury.”",
+     "bytes": 21759
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/08 - Moment 4 - And are you grown.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/08 - Moment 4 - And are you grown.jpg",
+     "activity": "Clause Markers",
+     "label": "“And are you grown so high in his esteem / Because I am so dwarfish and so low?”",
+     "bytes": 21665
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/09 - Moment 5 - While she was in.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/09 - Moment 5 - While she was in.jpg",
+     "activity": "Clause Markers",
+     "label": "“ While she was in her dull and sleeping hour,”",
+     "bytes": 20262
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/10 - Moment 6 - If that may be.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/10 - Moment 6 - If that may be.jpg",
+     "activity": "Clause Markers",
+     "label": "“ If that may be, then all is well.”",
+     "bytes": 21078
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/11 - Moment 7 - Although I hate her.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/11 - Moment 7 - Although I hate her.jpg",
+     "activity": "Clause Markers",
+     "label": "“ Although I hate her, I’ll not harm her so.”",
+     "bytes": 19564
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Clause Markers/12 - Moment 8 - You perhaps may think.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Clause Markers/12 - Moment 8 - You perhaps may think.jpg",
+     "activity": "Clause Markers",
+     "label": "“You perhaps may think, / Because she is something lower than myself, / That I can match her.”",
+     "bytes": 22064
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/01 - Moment 1 - Something that seems real.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/01 - Moment 1 - Something that seems real.jpg",
+     "activity": "Match",
+     "label": "Something that seems real but is not; a trick of the senses.",
+     "bytes": 19897
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/02 - Moment 2 - To clear away what.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/02 - Moment 2 - To clear away what.jpg",
+     "activity": "Match",
+     "label": "To clear away what is unwanted; to make clean.",
+     "bytes": 19999
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/03 - Sign - Filled with love or delight.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/03 - Sign - Filled with love or delight.jpg",
+     "activity": "Match",
+     "label": "Filled with love or delight.",
+     "bytes": 18659
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/04 - Moment 3 - Changed from one form.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/04 - Moment 3 - Changed from one form.jpg",
+     "activity": "Match",
+     "label": "Changed from one form into another; transformed.",
+     "bytes": 18997
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/05 - Moment 4 - Scorn shown by mocking.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/05 - Moment 4 - Scorn shown by mocking.jpg",
+     "activity": "Match",
+     "label": "Scorn shown by mocking or laughing at someone.",
+     "bytes": 20587
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/06 - Sign - Held spellbound, as if a captive.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/06 - Sign - Held spellbound, as if a captive.jpg",
+     "activity": "Match",
+     "label": "Held spellbound, as if a captive.",
+     "bytes": 19286
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/07 - Moment 5 - purge.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/07 - Moment 5 - purge.jpg",
+     "activity": "Match",
+     "label": "purge",
+     "bytes": 18936
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/08 - Moment 6 - enthrall d.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/08 - Moment 6 - enthrall d.jpg",
+     "activity": "Match",
+     "label": "enthrallèd",
+     "bytes": 18870
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/09 - Moment 7 - derision.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/09 - Moment 7 - derision.jpg",
+     "activity": "Match",
+     "label": "derision",
+     "bytes": 18385
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/10 - Moment 8 - translated.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/10 - Moment 8 - translated.jpg",
+     "activity": "Match",
+     "label": "translated",
+     "bytes": 18716
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/11 - Moment 9 - illusion.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/11 - Moment 9 - illusion.jpg",
+     "activity": "Match",
+     "label": "illusion",
+     "bytes": 18634
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Match/12 - Moment 10 - enamour'd.pdf",
+     "thumb": "thumbs/Week 3/Lesson 3 - The Writer's Desk/Match/12 - Moment 10 - enamour'd.jpg",
+     "activity": "Match",
+     "label": "enamour’d",
+     "bytes": 18344
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-two-moons.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Two Moons",
+   "folder": "Week 3/Lesson 4 - Two Moons",
+   "combined": {
+    "path": "Week 3/Lesson 4 - Two Moons/Lesson 4 - all cards.pdf",
+    "bytes": 27824
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - Two Moons/Two Moons/01 - Sign - Act 2, Scene 1.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - Two Moons/Two Moons/01 - Sign - Act 2, Scene 1.jpg",
+     "activity": "Two Moons",
+     "label": "Act 2, Scene 1",
+     "bytes": 18566
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Moons/Two Moons/02 - Sign - Act 3, Scene 1.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - Two Moons/Two Moons/02 - Sign - Act 3, Scene 1.jpg",
+     "activity": "Two Moons",
+     "label": "Act 3, Scene 1",
+     "bytes": 18313
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Moons/Two Moons/03 - Moment 1 - Looks out with a.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - Two Moons/Two Moons/03 - Moment 1 - Looks out with a.jpg",
+     "activity": "Two Moons",
+     "label": "Looks out with a watery eye",
+     "bytes": 19399
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Moons/Two Moons/04 - Moment 2 - Rules the tides.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - Two Moons/Two Moons/04 - Moment 2 - Rules the tides.jpg",
+     "activity": "Two Moons",
+     "label": "Rules the tides",
+     "bytes": 19032
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Moons/Two Moons/05 - Moment 3 - Pale with anger.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - Two Moons/Two Moons/05 - Moment 3 - Pale with anger.jpg",
+     "activity": "Two Moons",
+     "label": "Pale with anger",
+     "bytes": 19178
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Moons/Two Moons/06 - Moment 4 - Mourns something forced on.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - Two Moons/Two Moons/06 - Moment 4 - Mourns something forced on.jpg",
+     "activity": "Two Moons",
+     "label": "Mourns something forced on someone",
+     "bytes": 18859
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Moons/Two Moons/07 - Moment 5 - Sets every little flower.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - Two Moons/Two Moons/07 - Moment 5 - Sets every little flower.jpg",
+     "activity": "Two Moons",
+     "label": "Sets every little flower weeping",
+     "bytes": 21143
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Moons/Two Moons/08 - Moment 6 - Washes the air until.pdf",
+     "thumb": "thumbs/Week 3/Lesson 4 - Two Moons/Two Moons/08 - Moment 6 - Washes the air until.jpg",
+     "activity": "Two Moons",
+     "label": "Washes the air until people fall ill",
+     "bytes": 19126
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-waking-from-the-dream.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "Waking from the Dream",
+   "folder": "Week 4/Lesson 1 - Waking from the Dream",
+   "combined": {
+    "path": "Week 4/Lesson 1 - Waking from the Dream/Lesson 1 - all cards.pdf",
+    "bytes": 32351
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/01 - Sign - Titania can say.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/01 - Sign - Titania can say.jpg",
+     "activity": "The Morning Notebook",
+     "label": "Titania: can say",
+     "bytes": 20346
+    },
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/02 - Sign - Titania cannot say.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/02 - Sign - Titania cannot say.jpg",
+     "activity": "The Morning Notebook",
+     "label": "Titania: cannot say",
+     "bytes": 20350
+    },
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/03 - Sign - The four lovers can say.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/03 - Sign - The four lovers can say.jpg",
+     "activity": "The Morning Notebook",
+     "label": "The four lovers: can say",
+     "bytes": 21094
+    },
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/04 - Sign - The four lovers cannot say.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/04 - Sign - The four lovers cannot say.jpg",
+     "activity": "The Morning Notebook",
+     "label": "The four lovers: cannot say",
+     "bytes": 21099
+    },
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/05 - Sign - Bottom can say.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/05 - Sign - Bottom can say.jpg",
+     "activity": "The Morning Notebook",
+     "label": "Bottom: can say",
+     "bytes": 20348
+    },
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/06 - Sign - Bottom cannot say.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/06 - Sign - Bottom cannot say.jpg",
+     "activity": "The Morning Notebook",
+     "label": "Bottom: cannot say",
+     "bytes": 20350
+    },
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/07 - Moment 1 - That she dreamed she.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/07 - Moment 1 - That she dreamed she.jpg",
+     "activity": "The Morning Notebook",
+     "label": "That she dreamed she loved an ass",
+     "bytes": 18503
+    },
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/08 - Moment 2 - How the change in.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/08 - Moment 2 - How the change in.jpg",
+     "activity": "The Morning Notebook",
+     "label": "How the change in her feelings came about",
+     "bytes": 20218
+    },
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/09 - Moment 3 - That the Duke was.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/09 - Moment 3 - That the Duke was.jpg",
+     "activity": "The Morning Notebook",
+     "label": "That the Duke was there and told them to follow",
+     "bytes": 19443
+    },
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/10 - Moment 4 - How the night looked.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/10 - Moment 4 - How the night looked.jpg",
+     "activity": "The Morning Notebook",
+     "label": "How the night looked, clearly and in order",
+     "bytes": 19922
+    },
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/11 - Moment 5 - That he had a.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/11 - Moment 5 - That he had a.jpg",
+     "activity": "The Morning Notebook",
+     "label": "That he had a most rare vision",
+     "bytes": 18760
+    },
+    {
+     "path": "Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/12 - Moment 6 - What his dream was.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Waking from the Dream/The Morning Notebook/12 - Moment 6 - What his dream was.jpg",
+     "activity": "The Morning Notebook",
+     "label": "What his dream was",
+     "bytes": 18534
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-theseus-overrules-egeus.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Theseus Overrules Egeus",
+   "folder": "Week 4/Lesson 2 - Theseus Overrules Egeus",
+   "combined": {
+    "path": "Week 4/Lesson 2 - Theseus Overrules Egeus/Lesson 2 - all cards.pdf",
+    "bytes": 837
+   },
+   "files": []
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "folder": "Week 4/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 4/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 42630
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/A Series in Step/01 - Sign - Verbs, each with its own words.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/A Series in Step/01 - Sign - Verbs, each with its own words.jpg",
+     "activity": "A Series in Step",
+     "label": "Verbs, each with its own words",
+     "bytes": 20258
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/A Series in Step/02 - Sign - Nouns, each with its own words.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/A Series in Step/02 - Sign - Nouns, each with its own words.jpg",
+     "activity": "A Series in Step",
+     "label": "Nouns, each with its own words",
+     "bytes": 19623
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/A Series in Step/03 - Sign - Describing words.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/A Series in Step/03 - Sign - Describing words.jpg",
+     "activity": "A Series in Step",
+     "label": "Describing words",
+     "bytes": 19765
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/A Series in Step/04 - Sign - Whole clauses a subject and a verb.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/A Series in Step/04 - Sign - Whole clauses a subject and a verb.jpg",
+     "activity": "A Series in Step",
+     "label": "Whole clauses: a subject and a verb",
+     "bytes": 20169
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/A Series in Step/05 - Moment 1 - The eye of man.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/A Series in Step/05 - Moment 1 - The eye of man.jpg",
+     "activity": "A Series in Step",
+     "label": "“The eye of man hath not heard, the ear of man hath not seen,” (4.1)",
+     "bytes": 20154
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/A Series in Step/06 - Moment 2 - The skies the fountains.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/A Series in Step/06 - Moment 2 - The skies the fountains.jpg",
+     "activity": "A Series in Step",
+     "label": "“The skies, the fountains, every region near” (4.1)",
+     "bytes": 20676
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/A Series in Step/07 - Moment 3 - Now I do wish.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/A Series in Step/07 - Moment 3 - Now I do wish.jpg",
+     "activity": "A Series in Step",
+     "label": "“Now I do wish it, love it, long for it,” (4.1)",
+     "bytes": 20951
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/A Series in Step/08 - Moment 4 - So flew'd so sanded.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/A Series in Step/08 - Moment 4 - So flew'd so sanded.jpg",
+     "activity": "A Series in Step",
+     "label": "“So flew’d, so sanded;” (4.1)",
+     "bytes": 21125
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/A Series in Step/09 - Moment 5 - That yet we sleep.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/A Series in Step/09 - Moment 5 - That yet we sleep.jpg",
+     "activity": "A Series in Step",
+     "label": "“That yet we sleep, we dream.” (4.1)",
+     "bytes": 21327
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/A Series in Step/10 - Moment 6 - take hands with me.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/A Series in Step/10 - Moment 6 - take hands with me.jpg",
+     "activity": "A Series in Step",
+     "label": "“take hands with me, / And rock the ground whereon these sleepers be.” (4.1)",
+     "bytes": 21313
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/01 - Moment 1 - to go to a.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/01 - Moment 1 - to go to a.jpg",
+     "activity": "Match",
+     "label": ": to go to a place, often to return there.",
+     "bytes": 19941
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/02 - Moment 2 - agreement peaceful harmony between.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/02 - Moment 2 - agreement peaceful harmony between.jpg",
+     "activity": "Match",
+     "label": ": agreement; peaceful harmony between people.",
+     "bytes": 21287
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/03 - Sign - formally promised in marriage.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/03 - Sign - formally promised in marriage.jpg",
+     "activity": "Match",
+     "label": ": formally promised in marriage.",
+     "bytes": 19066
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/04 - Sign - friendly, peaceful relations.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/04 - Sign - friendly, peaceful relations.jpg",
+     "activity": "Match",
+     "label": ": friendly, peaceful relations.",
+     "bytes": 19488
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/05 - Moment 3 - to overrule to win.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/05 - Moment 3 - to overrule to win.jpg",
+     "activity": "Match",
+     "label": ": to overrule; to win out over by greater power.",
+     "bytes": 20738
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/06 - Sign - deep, lasting hatred.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/06 - Sign - deep, lasting hatred.jpg",
+     "activity": "Match",
+     "label": ": deep, lasting hatred.",
+     "bytes": 18524
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/07 - Moment 4 - enmity.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/07 - Moment 4 - enmity.jpg",
+     "activity": "Match",
+     "label": "enmity",
+     "bytes": 18707
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/08 - Moment 5 - repair.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/08 - Moment 5 - repair.jpg",
+     "activity": "Match",
+     "label": "repair",
+     "bytes": 19055
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/09 - Moment 6 - amity.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/09 - Moment 6 - amity.jpg",
+     "activity": "Match",
+     "label": "amity",
+     "bytes": 19010
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/10 - Moment 7 - overbear.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/10 - Moment 7 - overbear.jpg",
+     "activity": "Match",
+     "label": "overbear",
+     "bytes": 19170
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/11 - Moment 8 - betroth'd.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/11 - Moment 8 - betroth'd.jpg",
+     "activity": "Match",
+     "label": "betroth’d",
+     "bytes": 19264
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Match/12 - Moment 9 - concord.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - The Writer's Desk/Match/12 - Moment 9 - concord.jpg",
+     "activity": "Match",
+     "label": "concord",
+     "bytes": 18566
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-law-will-and-who-decides.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "Law, Will, and Who Decides",
+   "folder": "Week 4/Lesson 4 - Law, Will, and Who Decides",
+   "combined": {
+    "path": "Week 4/Lesson 4 - Law, Will, and Who Decides/Lesson 4 - all cards.pdf",
+    "bytes": 32020
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/01 - Sign - Lovers kept apart, who meet in secret.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/01 - Sign - Lovers kept apart, who meet in secret.jpg",
+     "activity": "Where the Stories Touch",
+     "label": "Lovers kept apart, who meet in secret",
+     "bytes": 20895
+    },
+    {
+     "path": "Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/02 - Sign - A father with a say in the story.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/02 - Sign - A father with a say in the story.jpg",
+     "activity": "Where the Stories Touch",
+     "label": "A father with a say in the story",
+     "bytes": 20454
+    },
+    {
+     "path": "Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/03 - Sign - The Duke's power over ordinary lives.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/03 - Sign - The Duke's power over ordinary lives.jpg",
+     "activity": "Where the Stories Touch",
+     "label": "The Duke’s power over ordinary lives",
+     "bytes": 21230
+    },
+    {
+     "path": "Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/04 - Moment 1 - Pyramus and Thisbe says.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/04 - Moment 1 - Pyramus and Thisbe says.jpg",
+     "activity": "Where the Stories Touch",
+     "label": "“Pyramus and Thisbe, says the story, did talk through the chink of a wall.” (3.1)",
+     "bytes": 21726
+    },
+    {
+     "path": "Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/05 - Moment 2 - I'll meet thee Pyramus.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/05 - Moment 2 - I'll meet thee Pyramus.jpg",
+     "activity": "Where the Stories Touch",
+     "label": "“I’ll meet thee, Pyramus, at Ninny’s tomb.” (3.1)",
+     "bytes": 21225
+    },
+    {
+     "path": "Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/06 - Moment 3 - You Pyramus' father myself.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/06 - Moment 3 - You Pyramus' father myself.jpg",
+     "activity": "Where the Stories Touch",
+     "label": "“You, Pyramus’ father; myself, Thisbe’s father;” (1.2)",
+     "bytes": 21826
+    },
+    {
+     "path": "Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/07 - Moment 4 - That would hang us.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/07 - Moment 4 - That would hang us.jpg",
+     "activity": "Where the Stories Touch",
+     "label": "“That would hang us every mother’s son.” (1.2)",
+     "bytes": 20593
+    },
+    {
+     "path": "Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/08 - Moment 5 - If our sport had.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/08 - Moment 5 - If our sport had.jpg",
+     "activity": "Where the Stories Touch",
+     "label": "“If our sport had gone forward, we had all been made men.” (4.2)",
+     "bytes": 21447
+    },
+    {
+     "path": "Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/09 - Moment 6 - For the short and.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - Law, Will, and Who Decides/Where the Stories Touch/09 - Moment 6 - For the short and.jpg",
+     "activity": "Where the Stories Touch",
+     "label": "“For the short and the long is, our play is preferred.” (4.2)",
+     "bytes": 20333
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-lunatic-lover-poet.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "The Lunatic, the Lover, and the Poet",
+   "folder": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet",
+   "combined": {
+    "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Lesson 1 - all cards.pdf",
+    "bytes": 44894
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/01 - Sign - In the wood at night.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/01 - Sign - In the wood at night.jpg",
+     "activity": "Who Saw the Night?",
+     "label": "In the wood at night",
+     "bytes": 19749
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/02 - Sign - In the wood only at dawn.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/02 - Sign - In the wood only at dawn.jpg",
+     "activity": "Who Saw the Night?",
+     "label": "In the wood only at dawn",
+     "bytes": 20358
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/03 - Moment 1 - Theseus.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/03 - Moment 1 - Theseus.jpg",
+     "activity": "Who Saw the Night?",
+     "label": "Theseus",
+     "bytes": 18118
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/04 - Moment 2 - Hermia.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/04 - Moment 2 - Hermia.jpg",
+     "activity": "Who Saw the Night?",
+     "label": "Hermia",
+     "bytes": 18733
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/05 - Moment 3 - Egeus.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/05 - Moment 3 - Egeus.jpg",
+     "activity": "Who Saw the Night?",
+     "label": "Egeus",
+     "bytes": 18534
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/06 - Moment 4 - Demetrius.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/06 - Moment 4 - Demetrius.jpg",
+     "activity": "Who Saw the Night?",
+     "label": "Demetrius",
+     "bytes": 18366
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/07 - Moment 5 - Hippolyta.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/07 - Moment 5 - Hippolyta.jpg",
+     "activity": "Who Saw the Night?",
+     "label": "Hippolyta",
+     "bytes": 19435
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/08 - Moment 6 - Lysander.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/08 - Moment 6 - Lysander.jpg",
+     "activity": "Who Saw the Night?",
+     "label": "Lysander",
+     "bytes": 18863
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/09 - Moment 7 - Helena.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Who Saw the Night/09 - Moment 7 - Helena.jpg",
+     "activity": "Who Saw the Night?",
+     "label": "Helena",
+     "bytes": 18638
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/01 - Sign - The lunatic.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/01 - Sign - The lunatic.jpg",
+     "activity": "What Each One Sees",
+     "label": "The lunatic",
+     "bytes": 19082
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/02 - Sign - The lover.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/02 - Sign - The lover.jpg",
+     "activity": "What Each One Sees",
+     "label": "The lover",
+     "bytes": 19096
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/03 - Sign - The poet.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/03 - Sign - The poet.jpg",
+     "activity": "What Each One Sees",
+     "label": "The poet",
+     "bytes": 19039
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/04 - Moment 1 - The poet's eye in.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/04 - Moment 1 - The poet's eye in.jpg",
+     "activity": "What Each One Sees",
+     "label": "“The poet’s eye, in a fine frenzy rolling,”",
+     "bytes": 20531
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/05 - Moment 2 - Fear fills the dark.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/05 - Moment 2 - Fear fills the dark.jpg",
+     "activity": "What Each One Sees",
+     "label": "Fear fills the dark with terrors that are not there",
+     "bytes": 19454
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/06 - Moment 3 - Sees Helen's beauty in.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/06 - Moment 3 - Sees Helen's beauty in.jpg",
+     "activity": "What Each One Sees",
+     "label": "“Sees Helen’s beauty in a brow of Egypt:”",
+     "bytes": 22207
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/07 - Moment 4 - Art gives a shape.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/07 - Moment 4 - Art gives a shape.jpg",
+     "activity": "What Each One Sees",
+     "label": "Art gives a shape and a name to what had none",
+     "bytes": 19650
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/08 - Moment 5 - One sees more devils.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/08 - Moment 5 - One sees more devils.jpg",
+     "activity": "What Each One Sees",
+     "label": "“One sees more devils than vast hell can hold;”",
+     "bytes": 19677
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/09 - Moment 6 - Desire finds beauty that.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/What Each One Sees/09 - Moment 6 - Desire finds beauty that.jpg",
+     "activity": "What Each One Sees",
+     "label": "Desire finds beauty that others cannot see",
+     "bytes": 19565
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/01 - Sign - Reason.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/01 - Sign - Reason.jpg",
+     "activity": "Tonight’s Entertainment",
+     "label": "Reason",
+     "bytes": 19484
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/02 - Sign - Reason.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/02 - Sign - Reason.jpg",
+     "activity": "Tonight’s Entertainment",
+     "label": "Reason",
+     "bytes": 19484
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/03 - Sign - Reason.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/03 - Sign - Reason.jpg",
+     "activity": "Tonight’s Entertainment",
+     "label": "Reason",
+     "bytes": 19484
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/04 - Sign - Reason.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/04 - Sign - Reason.jpg",
+     "activity": "Tonight’s Entertainment",
+     "label": "Reason",
+     "bytes": 19484
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/05 - Moment 1 - The title contradicts itself.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/05 - Moment 1 - The title contradicts itself.jpg",
+     "activity": "Tonight’s Entertainment",
+     "label": "The title contradicts itself, and that makes him curious",
+     "bytes": 19071
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/06 - Moment 2 - He has already told.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/06 - Moment 2 - He has already told.jpg",
+     "activity": "Tonight’s Entertainment",
+     "label": "He has already told this story to his bride",
+     "bytes": 19681
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/07 - Moment 3 - A sharp satire does.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/07 - Moment 3 - A sharp satire does.jpg",
+     "activity": "Tonight’s Entertainment",
+     "label": "A sharp satire does not suit a wedding",
+     "bytes": 19463
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/08 - Moment 4 - It is old he.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Lunatic, the Lover, and the Poet/Tonight's Entertainment/08 - Moment 4 - It is old he.jpg",
+     "activity": "Tonight’s Entertainment",
+     "label": "It is old; he saw it when he came home from a war",
+     "bytes": 19827
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-pyramus-and-thisbe.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "Pyramus and Thisbe Performed",
+   "folder": "Week 5/Lesson 2 - Pyramus and Thisbe Performed",
+   "combined": {
+    "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/Lesson 2 - all cards.pdf",
+    "bytes": 272696
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/The Story They Chose/01 - AI-generated image.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - Pyramus and Thisbe Performed/The Story They Chose/01 - AI-generated image.jpg",
+     "activity": "The Story They Chose",
+     "label": "AI-generated image",
+     "bytes": 258737
+    },
+    {
+     "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/01 - Sign - The chink.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/01 - Sign - The chink.jpg",
+     "activity": "From Ovid to the Stage",
+     "label": "The chink",
+     "bytes": 20223
+    },
+    {
+     "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/02 - Sign - The lioness.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/02 - Sign - The lioness.jpg",
+     "activity": "From Ovid to the Stage",
+     "label": "The lioness",
+     "bytes": 20087
+    },
+    {
+     "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/03 - Sign - The veil.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/03 - Sign - The veil.jpg",
+     "activity": "From Ovid to the Stage",
+     "label": "The veil",
+     "bytes": 20406
+    },
+    {
+     "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/04 - Sign - The blame.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/04 - Sign - The blame.jpg",
+     "activity": "From Ovid to the Stage",
+     "label": "The blame",
+     "bytes": 20465
+    },
+    {
+     "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/05 - Sign - The end.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/05 - Sign - The end.jpg",
+     "activity": "From Ovid to the Stage",
+     "label": "The end",
+     "bytes": 19909
+    },
+    {
+     "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/06 - Moment 1 - Thy mantle good What.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/06 - Moment 1 - Thy mantle good What.jpg",
+     "activity": "From Ovid to the Stage",
+     "label": "“Thy mantle good, / What, stained with blood?”",
+     "bytes": 20695
+    },
+    {
+     "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/07 - Moment 2 - No I assure you.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/07 - Moment 2 - No I assure you.jpg",
+     "activity": "From Ovid to the Stage",
+     "label": "“No, I assure you; the wall is down that parted their fathers.”",
+     "bytes": 20831
+    },
+    {
+     "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/08 - Moment 3 - O wherefore Nature didst.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/08 - Moment 3 - O wherefore Nature didst.jpg",
+     "activity": "From Ovid to the Stage",
+     "label": "“O wherefore, Nature, didst thou lions frame,”",
+     "bytes": 19964
+    },
+    {
+     "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/09 - Moment 4 - Then know that I.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/09 - Moment 4 - Then know that I.jpg",
+     "activity": "From Ovid to the Stage",
+     "label": "“Then know that I, one Snug the joiner, am / A lion fell, nor else no lion’s dam;”",
+     "bytes": 21220
+    },
+    {
+     "path": "Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/10 - Moment 5 - And such a wall.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - Pyramus and Thisbe Performed/From Ovid to the Stage/10 - Moment 5 - And such a wall.jpg",
+     "activity": "From Ovid to the Stage",
+     "label": "“And such a wall as I would have you think / That had in it a crannied hole or chink,”",
+     "bytes": 20652
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "folder": "Week 5/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 5/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 40342
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/01 - Sign - Clear the phrase sits next to its noun.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/01 - Sign - Clear the phrase sits next to its noun.jpg",
+     "activity": "Dangling and Misplaced Phrases",
+     "label": "Clear: the phrase sits next to its noun",
+     "bytes": 20814
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/02 - Sign - Back to rehearsal dangling or misplaced.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/02 - Sign - Back to rehearsal dangling or misplaced.jpg",
+     "activity": "Dangling and Misplaced Phrases",
+     "label": "Back to rehearsal: dangling or misplaced",
+     "bytes": 21015
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/03 - Moment 1 - Seated beside the duke.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/03 - Moment 1 - Seated beside the duke.jpg",
+     "activity": "Dangling and Misplaced Phrases",
+     "label": "Seated beside the duke, Hippolyta pities the man.",
+     "bytes": 20957
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/04 - Moment 2 - Roaring at the tomb.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/04 - Moment 2 - Roaring at the tomb.jpg",
+     "activity": "Dangling and Misplaced Phrases",
+     "label": "Roaring at the tomb, Thisbe runs from the lion.",
+     "bytes": 20063
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/05 - Moment 3 - Stained with blood Pyramus.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/05 - Moment 3 - Stained with blood Pyramus.jpg",
+     "activity": "Dangling and Misplaced Phrases",
+     "label": "Stained with blood, Pyramus finds Thisbe’s mantle.",
+     "bytes": 21267
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/06 - Moment 4 - Laughing at the moon.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/06 - Moment 4 - Laughing at the moon.jpg",
+     "activity": "Dangling and Misplaced Phrases",
+     "label": "Laughing at the moon, Demetrius makes another joke.",
+     "bytes": 19147
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/07 - Moment 5 - Holding up his fingers.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/07 - Moment 5 - Holding up his fingers.jpg",
+     "activity": "Dangling and Misplaced Phrases",
+     "label": "Holding up his fingers, Wall shows the chink.",
+     "bytes": 20612
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/08 - Moment 6 - Holding up his fingers.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Dangling and Misplaced Phrases/08 - Moment 6 - Holding up his fingers.jpg",
+     "activity": "Dangling and Misplaced Phrases",
+     "label": "Holding up his fingers, the chink appeared in the wall.",
+     "bytes": 20628
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/01 - Sign - Made up of; formed from.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/01 - Sign - Made up of; formed from.jpg",
+     "activity": "Match",
+     "label": "Made up of; formed from",
+     "bytes": 18703
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/02 - Sign - Changed in form or appearance.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/02 - Sign - Changed in form or appearance.jpg",
+     "activity": "Match",
+     "label": "Changed in form or appearance",
+     "bytes": 18754
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/03 - Sign - To grasp with the mind.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/03 - Sign - To grasp with the mind.jpg",
+     "activity": "Match",
+     "label": "To grasp with the mind",
+     "bytes": 18693
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/04 - Sign - Firmness; staying the same.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/04 - Sign - Firmness; staying the same.jpg",
+     "activity": "Match",
+     "label": "Firmness; staying the same",
+     "bytes": 18753
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/05 - Sign - Belonging to ancient times.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/05 - Sign - Belonging to ancient times.jpg",
+     "activity": "Match",
+     "label": "Belonging to ancient times",
+     "bytes": 18638
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/06 - Sign - To pass time pleasantly.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/06 - Sign - To pass time pleasantly.jpg",
+     "activity": "Match",
+     "label": "To pass time pleasantly",
+     "bytes": 18785
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/07 - Moment 1 - constancy.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/07 - Moment 1 - constancy.jpg",
+     "activity": "Match",
+     "label": "constancy",
+     "bytes": 19344
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/08 - Moment 2 - beguile.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/08 - Moment 2 - beguile.jpg",
+     "activity": "Match",
+     "label": "beguile",
+     "bytes": 19211
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/09 - Moment 3 - apprehend.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/09 - Moment 3 - apprehend.jpg",
+     "activity": "Match",
+     "label": "apprehend",
+     "bytes": 18833
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/10 - Moment 4 - antique.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/10 - Moment 4 - antique.jpg",
+     "activity": "Match",
+     "label": "antique",
+     "bytes": 19055
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/11 - Moment 5 - compact.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/11 - Moment 5 - compact.jpg",
+     "activity": "Match",
+     "label": "compact",
+     "bytes": 19114
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Match/12 - Moment 6 - transfigur'd.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - The Writer's Desk/Match/12 - Moment 6 - transfigur'd.jpg",
+     "activity": "Match",
+     "label": "transfigur’d",
+     "bytes": 18925
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-two-sonnets.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "Two Sonnets on Love",
+   "folder": "Week 5/Lesson 4 - Two Sonnets on Love",
+   "combined": {
+    "path": "Week 5/Lesson 4 - Two Sonnets on Love/Lesson 4 - all cards.pdf",
+    "bytes": 39696
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/01 - Sign - First quatrain.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/01 - Sign - First quatrain.jpg",
+     "activity": "Sonnet 18",
+     "label": "First quatrain",
+     "bytes": 19375
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/02 - Sign - Second quatrain.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/02 - Sign - Second quatrain.jpg",
+     "activity": "Sonnet 18",
+     "label": "Second quatrain",
+     "bytes": 19357
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/03 - Sign - Third quatrain.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/03 - Sign - Third quatrain.jpg",
+     "activity": "Sonnet 18",
+     "label": "Third quatrain",
+     "bytes": 19067
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/04 - Sign - Couplet.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/04 - Sign - Couplet.jpg",
+     "activity": "Sonnet 18",
+     "label": "Couplet",
+     "bytes": 19517
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/05 - Moment 1 - Turns the beloved's summer.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/05 - Moment 1 - Turns the beloved's summer.jpg",
+     "activity": "Sonnet 18",
+     "label": "Turns: the beloved’s summer will not fade, and death will not claim it",
+     "bytes": 20563
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/06 - Moment 2 - Says how as long.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/06 - Moment 2 - Says how as long.jpg",
+     "activity": "Sonnet 18",
+     "label": "Says how: as long as people read, the poem keeps the beloved alive",
+     "bytes": 21101
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/07 - Moment 3 - Lists more of summer's.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/07 - Moment 3 - Lists more of summer's.jpg",
+     "activity": "Sonnet 18",
+     "label": "Lists more of summer’s faults: too hot, then dimmed, and every beauty declines",
+     "bytes": 20664
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/08 - Moment 4 - Asks the question and.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 18/08 - Moment 4 - Asks the question and.jpg",
+     "activity": "Sonnet 18",
+     "label": "Asks the question and finds summer lacking: rough winds, a short lease",
+     "bytes": 19875
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/01 - Sign - the sun.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/01 - Sign - the sun.jpg",
+     "activity": "Sonnet 130",
+     "label": "the sun",
+     "bytes": 18884
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/02 - Sign - coral.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/02 - Sign - coral.jpg",
+     "activity": "Sonnet 130",
+     "label": "coral",
+     "bytes": 19325
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/03 - Sign - golden wire.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/03 - Sign - golden wire.jpg",
+     "activity": "Sonnet 130",
+     "label": "golden wire",
+     "bytes": 19546
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/04 - Sign - roses.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/04 - Sign - roses.jpg",
+     "activity": "Sonnet 130",
+     "label": "roses",
+     "bytes": 18883
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/05 - Sign - music.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/05 - Sign - music.jpg",
+     "activity": "Sonnet 130",
+     "label": "music",
+     "bytes": 19162
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/06 - Sign - a goddess.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/06 - Sign - a goddess.jpg",
+     "activity": "Sonnet 130",
+     "label": "a goddess",
+     "bytes": 18886
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/07 - Moment 1 - That music hath a.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/07 - Moment 1 - That music hath a.jpg",
+     "activity": "Sonnet 130",
+     "label": "“That music hath a far more pleasing sound:”",
+     "bytes": 20194
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/08 - Moment 2 - Coral is far more.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/08 - Moment 2 - Coral is far more.jpg",
+     "activity": "Sonnet 130",
+     "label": "“Coral is far more red, than her lips red:”",
+     "bytes": 20469
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/09 - Moment 3 - I grant I never.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/09 - Moment 3 - I grant I never.jpg",
+     "activity": "Sonnet 130",
+     "label": "“I grant I never saw a goddess go;”",
+     "bytes": 20399
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/10 - Moment 4 - My mistress' eyes are.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/10 - Moment 4 - My mistress' eyes are.jpg",
+     "activity": "Sonnet 130",
+     "label": "“My mistress’ eyes are nothing like the sun;”",
+     "bytes": 19619
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/11 - Moment 5 - But no such roses.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/11 - Moment 5 - But no such roses.jpg",
+     "activity": "Sonnet 130",
+     "label": "“But no such roses see I in her cheeks;”",
+     "bytes": 19870
+    },
+    {
+     "path": "Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/12 - Moment 6 - If hairs be wires.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - Two Sonnets on Love/Sonnet 130/12 - Moment 6 - If hairs be wires.jpg",
+     "activity": "Sonnet 130",
+     "label": "“If hairs be wires, black wires grow on her head.”",
+     "bytes": 20708
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-fairies-bless-the-house.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "The Fairies Bless the House",
+   "folder": "Week 6/Lesson 1 - The Fairies Bless the House",
+   "combined": {
+    "path": "Week 6/Lesson 1 - The Fairies Bless the House/Lesson 1 - all cards.pdf",
+    "bytes": 31428
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/01 - Sign - You, the audience.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/01 - Sign - You, the audience.jpg",
+     "activity": "Who Hears It?",
+     "label": "You, the audience",
+     "bytes": 19970
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/02 - Sign - The court of Athens.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/02 - Sign - The court of Athens.jpg",
+     "activity": "Who Hears It?",
+     "label": "The court of Athens",
+     "bytes": 19709
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/03 - Sign - The fairies.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/03 - Sign - The fairies.jpg",
+     "activity": "Who Hears It?",
+     "label": "The fairies",
+     "bytes": 19409
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/04 - Moment 1 - Gentles do not reprehend.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/04 - Moment 1 - Gentles do not reprehend.jpg",
+     "activity": "Who Hears It?",
+     "label": "“Gentles, do not reprehend.”",
+     "bytes": 19356
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/05 - Moment 2 - A fortnight hold we.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/05 - Moment 2 - A fortnight hold we.jpg",
+     "activity": "Who Hears It?",
+     "label": "“A fortnight hold we this solemnity / In nightly revels and new jollity.”",
+     "bytes": 20889
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/06 - Moment 3 - Trip away Make no.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/06 - Moment 3 - Trip away Make no.jpg",
+     "activity": "Who Hears It?",
+     "label": "“Trip away. Make no stay;”",
+     "bytes": 20267
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/07 - Moment 4 - Give me your hands.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/07 - Moment 4 - Give me your hands.jpg",
+     "activity": "Who Hears It?",
+     "label": "“Give me your hands, if we be friends,”",
+     "bytes": 20911
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/08 - Moment 5 - Every fairy take his.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/08 - Moment 5 - Every fairy take his.jpg",
+     "activity": "Who Hears It?",
+     "label": "“Every fairy take his gait,”",
+     "bytes": 19824
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/09 - Moment 6 - Sweet friends to bed.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - The Fairies Bless the House/Who Hears It/09 - Moment 6 - Sweet friends to bed.jpg",
+     "activity": "Who Hears It?",
+     "label": "“Sweet friends, to bed.”",
+     "bytes": 20006
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-choices-the-text-leaves-open.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "Choices the Text Leaves Open",
+   "folder": "Week 6/Lesson 2 - Choices the Text Leaves Open",
+   "combined": {
+    "path": "Week 6/Lesson 2 - Choices the Text Leaves Open/Lesson 2 - all cards.pdf",
+    "bytes": 31738
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/01 - Sign - Printed in the script.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/01 - Sign - Printed in the script.jpg",
+     "activity": "Printed or Decided?",
+     "label": "Printed in the script",
+     "bytes": 19723
+    },
+    {
+     "path": "Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/02 - Sign - Decided by the company.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/02 - Sign - Decided by the company.jpg",
+     "activity": "Printed or Decided?",
+     "label": "Decided by the company",
+     "bytes": 20481
+    },
+    {
+     "path": "Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/03 - Moment 1 - How close Titania sits.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/03 - Moment 1 - How close Titania sits.jpg",
+     "activity": "Printed or Decided?",
+     "label": "How close Titania sits to Bottom",
+     "bytes": 20194
+    },
+    {
+     "path": "Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/04 - Moment 2 - Whether Bottom is given.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/04 - Moment 2 - Whether Bottom is given.jpg",
+     "activity": "Printed or Decided?",
+     "label": "Whether Bottom is given anything to eat",
+     "bytes": 19417
+    },
+    {
+     "path": "Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/05 - Moment 3 - Which fairy Bottom calls.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/05 - Moment 3 - Which fairy Bottom calls.jpg",
+     "activity": "Printed or Decided?",
+     "label": "Which fairy Bottom calls for first",
+     "bytes": 20292
+    },
+    {
+     "path": "Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/06 - Moment 4 - That Titania and Bottom.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/06 - Moment 4 - That Titania and Bottom.jpg",
+     "activity": "Printed or Decided?",
+     "label": "That Titania and Bottom fall asleep",
+     "bytes": 19764
+    },
+    {
+     "path": "Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/07 - Moment 5 - How the fairies move.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/07 - Moment 5 - How the fairies move.jpg",
+     "activity": "Printed or Decided?",
+     "label": "How the fairies move when Bottom calls them",
+     "bytes": 21026
+    },
+    {
+     "path": "Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/08 - Moment 6 - Titania offers music first.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/08 - Moment 6 - Titania offers music first.jpg",
+     "activity": "Printed or Decided?",
+     "label": "Titania offers music first, then food",
+     "bytes": 19054
+    },
+    {
+     "path": "Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/09 - Moment 7 - What the music sounds.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/09 - Moment 7 - What the music sounds.jpg",
+     "activity": "Printed or Decided?",
+     "label": "What the music sounds like, if any plays",
+     "bytes": 20253
+    },
+    {
+     "path": "Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/10 - Moment 8 - That Oberon is on.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Choices the Text Leaves Open/Printed or Decided/10 - Moment 8 - That Oberon is on.jpg",
+     "activity": "Printed or Decided?",
+     "label": "That Oberon is on stage, unseen, from the start",
+     "bytes": 19128
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "folder": "Week 6/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 6/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 43387
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/01 - Sign - A short breath.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/01 - Sign - A short breath.jpg",
+     "activity": "How Long a Rest?",
+     "label": "A short breath",
+     "bytes": 19892
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/02 - Sign - A longer pause between two thoughts.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/02 - Sign - A longer pause between two thoughts.jpg",
+     "activity": "How Long a Rest?",
+     "label": "A longer pause between two thoughts",
+     "bytes": 20996
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/03 - Sign - A full stop.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/03 - Sign - A full stop.jpg",
+     "activity": "How Long a Rest?",
+     "label": "A full stop",
+     "bytes": 20405
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/04 - Sign - The voice runs on.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/04 - Sign - The voice runs on.jpg",
+     "activity": "How Long a Rest?",
+     "label": "The voice runs on",
+     "bytes": 20142
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/05 - Moment 1 - Now are frolic not.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/05 - Moment 1 - Now are frolic not.jpg",
+     "activity": "How Long a Rest?",
+     "label": "“Now are frolic; not a mouse”",
+     "bytes": 20594
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/06 - Moment 2 - That you have but.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/06 - Moment 2 - That you have but.jpg",
+     "activity": "How Long a Rest?",
+     "label": "“That you have but slumber’d here / While these visions did appear.”",
+     "bytes": 21123
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/07 - Moment 3 - And as I am.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/07 - Moment 3 - And as I am.jpg",
+     "activity": "How Long a Rest?",
+     "label": "“ And, as I am an honest Puck,”",
+     "bytes": 19874
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/08 - Moment 4 - The heavy gait of.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/08 - Moment 4 - The heavy gait of.jpg",
+     "activity": "How Long a Rest?",
+     "label": "“The heavy gait of night. Sweet friends, to bed.”",
+     "bytes": 21610
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/09 - Moment 5 - Lovers to bed 'tis.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/09 - Moment 5 - Lovers to bed 'tis.jpg",
+     "activity": "How Long a Rest?",
+     "label": "“Lovers, to bed; ’tis almost fairy time.”",
+     "bytes": 21298
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/10 - Moment 6 - So shall all the.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/10 - Moment 6 - So shall all the.jpg",
+     "activity": "How Long a Rest?",
+     "label": "“So shall all the couples three / Ever true in loving be;”",
+     "bytes": 21260
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/11 - Moment 7 - Trip away Make no.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/11 - Moment 7 - Trip away Make no.jpg",
+     "activity": "How Long a Rest?",
+     "label": "“Trip away. Make no stay;”",
+     "bytes": 20733
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/12 - Moment 8 - If you pardon we.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/How Long a Rest/12 - Moment 8 - If you pardon we.jpg",
+     "activity": "How Long a Rest?",
+     "label": "“If you pardon, we will mend.”",
+     "bytes": 21125
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/01 - Sign - Something given to make up for a wrong.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/01 - Sign - Something given to make up for a wrong.jpg",
+     "activity": "Match",
+     "label": "Something given to make up for a wrong",
+     "bytes": 19603
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/02 - Sign - A short, simple song.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/02 - Sign - A short, simple song.jpg",
+     "activity": "Match",
+     "label": "A short, simple song",
+     "bytes": 18432
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/03 - Sign - To find fault with.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/03 - Sign - To find fault with.jpg",
+     "activity": "Match",
+     "label": "To find fault with",
+     "bytes": 18640
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/04 - Sign - Plain enough to notice at once.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/04 - Sign - Plain enough to notice at once.jpg",
+     "activity": "Match",
+     "label": "Plain enough to notice at once",
+     "bytes": 18429
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/05 - Sign - To practice before performing.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/05 - Sign - To practice before performing.jpg",
+     "activity": "Match",
+     "label": "To practice before performing",
+     "bytes": 19000
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/06 - Sign - Repetition used to learn by heart.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/06 - Sign - Repetition used to learn by heart.jpg",
+     "activity": "Match",
+     "label": "Repetition used to learn by heart",
+     "bytes": 19385
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/07 - Moment 1 - palpable.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/07 - Moment 1 - palpable.jpg",
+     "activity": "Match",
+     "label": "palpable",
+     "bytes": 19134
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/08 - Moment 2 - rote.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/08 - Moment 2 - rote.jpg",
+     "activity": "Match",
+     "label": "rote",
+     "bytes": 18288
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/09 - Moment 3 - amends.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/09 - Moment 3 - amends.jpg",
+     "activity": "Match",
+     "label": "amends",
+     "bytes": 18026
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/10 - Moment 4 - ditty.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/10 - Moment 4 - ditty.jpg",
+     "activity": "Match",
+     "label": "ditty",
+     "bytes": 18693
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/11 - Moment 5 - reprehend.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/11 - Moment 5 - reprehend.jpg",
+     "activity": "Match",
+     "label": "reprehend",
+     "bytes": 18830
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Match/12 - Moment 6 - rehearse.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - The Writer's Desk/Match/12 - Moment 6 - rehearse.jpg",
+     "activity": "Match",
+     "label": "rehearse",
+     "bytes": 18029
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-what-a-staging-adds.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "What a Staging Adds",
+   "folder": "Week 6/Lesson 4 - What a Staging Adds",
+   "combined": {
+    "path": "Week 6/Lesson 4 - What a Staging Adds/Lesson 4 - all cards.pdf",
+    "bytes": 34506
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/01 - Sign - In the script.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/01 - Sign - In the script.jpg",
+     "activity": "Text or Staging?",
+     "label": "In the script",
+     "bytes": 20506
+    },
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/02 - Sign - Staging A.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/02 - Sign - Staging A.jpg",
+     "activity": "Text or Staging?",
+     "label": "Staging A",
+     "bytes": 19772
+    },
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/03 - Sign - Staging B.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/03 - Sign - Staging B.jpg",
+     "activity": "Text or Staging?",
+     "label": "Staging B",
+     "bytes": 20204
+    },
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/04 - Moment 1 - A fairy sings a.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/04 - Moment 1 - A fairy sings a.jpg",
+     "activity": "Text or Staging?",
+     "label": "A fairy sings a lullaby",
+     "bytes": 19586
+    },
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/05 - Moment 2 - Bottom says he has.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/05 - Moment 2 - Bottom says he has.jpg",
+     "activity": "Text or Staging?",
+     "label": "Bottom says he has “a reasonable good ear in music”",
+     "bytes": 20554
+    },
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/06 - Moment 3 - Oberon smirks as he.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/06 - Moment 3 - Oberon smirks as he.jpg",
+     "activity": "Text or Staging?",
+     "label": "Oberon smirks as he watches",
+     "bytes": 19729
+    },
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/07 - Moment 4 - Titania calls Bottom my.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/07 - Moment 4 - Titania calls Bottom my.jpg",
+     "activity": "Text or Staging?",
+     "label": "Titania calls Bottom “my sweet love”",
+     "bytes": 20699
+    },
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/08 - Moment 5 - A long pause after.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/08 - Moment 5 - A long pause after.jpg",
+     "activity": "Text or Staging?",
+     "label": "A long pause after “my sweet love”",
+     "bytes": 21066
+    },
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/09 - Moment 6 - Two fairies bang tin.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/09 - Moment 6 - Two fairies bang tin.jpg",
+     "activity": "Text or Staging?",
+     "label": "Two fairies bang tin and bone together",
+     "bytes": 19308
+    },
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/10 - Moment 7 - Bottom asks for the.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/10 - Moment 7 - Bottom asks for the.jpg",
+     "activity": "Text or Staging?",
+     "label": "Bottom asks for “the tongs and the bones”",
+     "bytes": 19905
+    },
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/11 - Moment 8 - Titania presses food on.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/11 - Moment 8 - Titania presses food on.jpg",
+     "activity": "Text or Staging?",
+     "label": "Titania presses food on him, fast and loud",
+     "bytes": 19603
+    },
+    {
+     "path": "Week 6/Lesson 4 - What a Staging Adds/Text or Staging/12 - Moment 9 - Oberon's pity shows on.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - What a Staging Adds/Text or Staging/12 - Moment 9 - Oberon's pity shows on.jpg",
+     "activity": "Text or Staging?",
+     "label": "Oberon’s pity shows on his face",
+     "bytes": 20595
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-speaking-aloud.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Speaking Shakespeare Aloud",
+   "folder": "Week 7/Lesson 1 - Speaking Shakespeare Aloud",
+   "combined": {
+    "path": "Week 7/Lesson 1 - Speaking Shakespeare Aloud/Lesson 1 - all cards.pdf",
+    "bytes": 31874
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/01 - Sign - Carry on no pause.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/01 - Sign - Carry on no pause.jpg",
+     "activity": "Run On or Rest?",
+     "label": "Carry on: no pause",
+     "bytes": 20097
+    },
+    {
+     "path": "Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/02 - Sign - Short pause.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/02 - Sign - Short pause.jpg",
+     "activity": "Run On or Rest?",
+     "label": "Short pause",
+     "bytes": 19235
+    },
+    {
+     "path": "Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/03 - Sign - Long pause.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/03 - Sign - Long pause.jpg",
+     "activity": "Run On or Rest?",
+     "label": "Long pause",
+     "bytes": 19235
+    },
+    {
+     "path": "Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/04 - Moment 1 - Such tricks hath strong.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/04 - Moment 1 - Such tricks hath strong.jpg",
+     "activity": "Run On or Rest?",
+     "label": "“Such tricks hath strong imagination, / That if it would but apprehend some joy,”",
+     "bytes": 21939
+    },
+    {
+     "path": "Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/05 - Moment 2 - The lunatic the lover.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/05 - Moment 2 - The lunatic the lover.jpg",
+     "activity": "Run On or Rest?",
+     "label": "“The lunatic, the lover, and the poet / Are of imagination all compact:”",
+     "bytes": 20710
+    },
+    {
+     "path": "Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/06 - Moment 3 - A local habitation and.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/06 - Moment 3 - A local habitation and.jpg",
+     "activity": "Run On or Rest?",
+     "label": "“A local habitation and a name.”",
+     "bytes": 19743
+    },
+    {
+     "path": "Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/07 - Moment 4 - And as imagination bodies.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/07 - Moment 4 - And as imagination bodies.jpg",
+     "activity": "Run On or Rest?",
+     "label": "“And as imagination bodies forth / The forms of things unknown,”",
+     "bytes": 20243
+    },
+    {
+     "path": "Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/08 - Moment 5 - The ox hath therefore.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/08 - Moment 5 - The ox hath therefore.jpg",
+     "activity": "Run On or Rest?",
+     "label": "“The ox hath therefore stretch’d his yoke in vain, / The ploughman lost his sweat,”",
+     "bytes": 22160
+    },
+    {
+     "path": "Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/09 - Moment 6 - Are of imagination all.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Speaking Shakespeare Aloud/Run On or Rest/09 - Moment 6 - Are of imagination all.jpg",
+     "activity": "Run On or Rest?",
+     "label": "“Are of imagination all compact: / One sees more devils than vast hell can hold;”",
+     "bytes": 20435
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-clear-directions.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Giving Clear Directions",
+   "folder": "Week 7/Lesson 2 - Giving Clear Directions",
+   "combined": {
+    "path": "Week 7/Lesson 2 - Giving Clear Directions/Lesson 2 - all cards.pdf",
+    "bytes": 27535
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/01 - Sign - More than one action split it.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/01 - Sign - More than one action split it.jpg",
+     "activity": "Call Moonshine",
+     "label": "More than one action: split it",
+     "bytes": 19489
+    },
+    {
+     "path": "Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/02 - Moment 1 - Raise the lantern to.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/02 - Moment 1 - Raise the lantern to.jpg",
+     "activity": "Call Moonshine",
+     "label": "Raise the lantern to the height of your head.",
+     "bytes": 19632
+    },
+    {
+     "path": "Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/03 - Moment 2 - Turn to the Duke.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/03 - Moment 2 - Turn to the Duke.jpg",
+     "activity": "Call Moonshine",
+     "label": "Turn to the Duke, say your line, and wave the bush.",
+     "bytes": 20072
+    },
+    {
+     "path": "Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/04 - Moment 3 - Enter from the brake.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/04 - Moment 3 - Enter from the brake.jpg",
+     "activity": "Call Moonshine",
+     "label": "Enter from the brake with the lantern and the thorn-bush.",
+     "bytes": 20088
+    },
+    {
+     "path": "Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/05 - Moment 4 - Hold it there until.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/05 - Moment 4 - Hold it there until.jpg",
+     "activity": "Call Moonshine",
+     "label": "Hold it there until Thisbe enters.",
+     "bytes": 19323
+    },
+    {
+     "path": "Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/06 - Moment 5 - Stop at the centre.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Giving Clear Directions/Call Moonshine/06 - Moment 5 - Stop at the centre.jpg",
+     "activity": "Call Moonshine",
+     "label": "Stop at the centre of the green plot.",
+     "bytes": 19756
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "folder": "Week 7/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 7/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 40780
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/The Imperative/01 - Sign - Commands.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/The Imperative/01 - Sign - Commands.jpg",
+     "activity": "The Imperative",
+     "label": "Commands",
+     "bytes": 19160
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/The Imperative/02 - Sign - Statements and questions.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/The Imperative/02 - Sign - Statements and questions.jpg",
+     "activity": "The Imperative",
+     "label": "Statements and questions",
+     "bytes": 19685
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/The Imperative/03 - Moment 1 - No no you must.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/The Imperative/03 - Moment 1 - No no you must.jpg",
+     "activity": "The Imperative",
+     "label": "“No, no, you must play Pyramus; and, Flute, you Thisbe.”",
+     "bytes": 20933
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/The Imperative/04 - Moment 2 - Look in the almanack.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/The Imperative/04 - Moment 2 - Look in the almanack.jpg",
+     "activity": "The Imperative",
+     "label": "“Look in the almanack; find out moonshine, find out moonshine.”",
+     "bytes": 20118
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/The Imperative/05 - Moment 3 - Have you the lion's.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/The Imperative/05 - Moment 3 - Have you the lion's.jpg",
+     "activity": "The Imperative",
+     "label": "“Have you the lion’s part written?”",
+     "bytes": 21275
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/The Imperative/06 - Moment 4 - Out of this wood.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/The Imperative/06 - Moment 4 - Out of this wood.jpg",
+     "activity": "The Imperative",
+     "label": "“Out of this wood do not desire to go.”",
+     "bytes": 19793
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/The Imperative/07 - Moment 5 - I will roar you.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/The Imperative/07 - Moment 5 - I will roar you.jpg",
+     "activity": "The Imperative",
+     "label": "“I will roar you as gently as any sucking dove;”",
+     "bytes": 21270
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/The Imperative/08 - Moment 6 - Take pains be perfect.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/The Imperative/08 - Moment 6 - Take pains be perfect.jpg",
+     "activity": "The Imperative",
+     "label": "“Take pains, be perfect; adieu.”",
+     "bytes": 20397
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/01 - Sign - Without preparing ahead.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/01 - Sign - Without preparing ahead.jpg",
+     "activity": "Match",
+     "label": "Without preparing ahead",
+     "bytes": 18028
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/02 - Sign - A signal to speak or move.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/02 - Sign - A signal to speak or move.jpg",
+     "activity": "Match",
+     "label": "A signal to speak or move",
+     "bytes": 18471
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/03 - Sign - Objects used on stage; props.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/03 - Sign - Objects used on stage; props.jpg",
+     "activity": "Match",
+     "label": "Objects used on stage; props",
+     "bytes": 19379
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/04 - Sign - To learn by heart.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/04 - Sign - To learn by heart.jpg",
+     "activity": "Match",
+     "label": "To learn by heart",
+     "bytes": 18542
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/05 - Sign - A speech before the action begins.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/05 - Sign - A speech before the action begins.jpg",
+     "activity": "Match",
+     "label": "A speech before the action begins",
+     "bytes": 18906
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - A short entertainment between.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/06 - Moment 1 - A short entertainment between.jpg",
+     "activity": "Match",
+     "label": "A short entertainment between other events",
+     "bytes": 19304
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - prologue.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/07 - Moment 2 - prologue.jpg",
+     "activity": "Match",
+     "label": "prologue",
+     "bytes": 18745
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - con.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/08 - Moment 3 - con.jpg",
+     "activity": "Match",
+     "label": "con",
+     "bytes": 18215
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - cue.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/09 - Moment 4 - cue.jpg",
+     "activity": "Match",
+     "label": "cue",
+     "bytes": 18451
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - interlude.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/10 - Moment 5 - interlude.jpg",
+     "activity": "Match",
+     "label": "interlude",
+     "bytes": 18504
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/11 - Moment 6 - extempore.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/11 - Moment 6 - extempore.jpg",
+     "activity": "Match",
+     "label": "extempore",
+     "bytes": 19146
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Match/12 - Moment 7 - properties.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - The Writer's Desk/Match/12 - Moment 7 - properties.jpg",
+     "activity": "Match",
+     "label": "properties",
+     "bytes": 18329
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-comedy-beside-tragedy.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Comedy Beside Tragedy",
+   "folder": "Week 8/Lesson 1 - Comedy Beside Tragedy",
+   "combined": {
+    "path": "Week 8/Lesson 1 - Comedy Beside Tragedy/Lesson 1 - all cards.pdf",
+    "bytes": 31799
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/01 - Sign - Someone must answer for it.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/01 - Sign - Someone must answer for it.jpg",
+     "activity": "Two Endings",
+     "label": "Someone must answer for it",
+     "bytes": 19442
+    },
+    {
+     "path": "Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/02 - Sign - No one need be blamed.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/02 - Sign - No one need be blamed.jpg",
+     "activity": "Two Endings",
+     "label": "No one need be blamed",
+     "bytes": 19177
+    },
+    {
+     "path": "Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/03 - Moment 1 - Theseus The kinder we.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/03 - Moment 1 - Theseus The kinder we.jpg",
+     "activity": "Two Endings",
+     "label": "Theseus, “The kinder we, to give them thanks for nothing.” (5.1)",
+     "bytes": 20740
+    },
+    {
+     "path": "Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/04 - Moment 2 - Creon Banishment or the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/04 - Moment 2 - Creon Banishment or the.jpg",
+     "activity": "Two Endings",
+     "label": "Creon, “Banishment, or the shedding blood for blood.” ( Oedipus the King )",
+     "bytes": 21825
+    },
+    {
+     "path": "Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/05 - Moment 3 - Oberon So shall all.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/05 - Moment 3 - Oberon So shall all.jpg",
+     "activity": "Two Endings",
+     "label": "Oberon, “So shall all the couples three / Ever true in loving be;” (5.1)",
+     "bytes": 22295
+    },
+    {
+     "path": "Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/06 - Moment 4 - Hermia Henceforth be never.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/06 - Moment 4 - Hermia Henceforth be never.jpg",
+     "activity": "Two Endings",
+     "label": "Hermia, “Henceforth be never number’d among men!” (3.2)",
+     "bytes": 21956
+    },
+    {
+     "path": "Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/07 - Moment 5 - Oedipus Forth from thy.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/07 - Moment 5 - Oedipus Forth from thy.jpg",
+     "activity": "Two Endings",
+     "label": "Oedipus, “Forth from thy borders thrust me with all speed;” ( Oedipus the King )",
+     "bytes": 22320
+    },
+    {
+     "path": "Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/08 - Moment 6 - Puck If you pardon.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Comedy Beside Tragedy/Two Endings/08 - Moment 6 - Puck If you pardon.jpg",
+     "activity": "Two Endings",
+     "label": "Puck, “If you pardon, we will mend.” (5.1)",
+     "bytes": 22146
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-writers-desk.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "The Writer’s Desk",
+   "folder": "Week 8/Lesson 2 - The Writer's Desk",
+   "combined": {
+    "path": "Week 8/Lesson 2 - The Writer's Desk/Lesson 2 - all cards.pdf",
+    "bytes": 40439
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/01 - Sign - Tells what we can already see or know.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/01 - Sign - Tells what we can already see or know.jpg",
+     "activity": "Waste on Purpose",
+     "label": "Tells what we can already see or know",
+     "bytes": 20499
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/02 - Sign - Says it again.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/02 - Sign - Says it again.jpg",
+     "activity": "Waste on Purpose",
+     "label": "Says it again",
+     "bytes": 19486
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/03 - Moment 1 - This man is Pyramus.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/03 - Moment 1 - This man is Pyramus.jpg",
+     "activity": "Waste on Purpose",
+     "label": "“This man is Pyramus, if you would know;”",
+     "bytes": 20941
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/04 - Moment 2 - O night O night.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/04 - Moment 2 - O night O night.jpg",
+     "activity": "Waste on Purpose",
+     "label": "“O night, O night, alack, alack, alack,”",
+     "bytes": 19369
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/05 - Moment 3 - I am to entreat.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/05 - Moment 3 - I am to entreat.jpg",
+     "activity": "Waste on Purpose",
+     "label": "“I am to entreat you, request you, and desire you,”",
+     "bytes": 20439
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/06 - Moment 4 - O night which ever.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/06 - Moment 4 - O night which ever.jpg",
+     "activity": "Waste on Purpose",
+     "label": "“O night, which ever art when day is not!”",
+     "bytes": 20795
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/07 - Moment 5 - this thorn bush my.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/07 - Moment 5 - this thorn bush my.jpg",
+     "activity": "Waste on Purpose",
+     "label": "“this thorn-bush my thorn-bush; and this dog my dog”",
+     "bytes": 20297
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/08 - Moment 6 - Now die die die.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Waste on Purpose/08 - Moment 6 - Now die die die.jpg",
+     "activity": "Waste on Purpose",
+     "label": "“Now die, die, die, die, die.”",
+     "bytes": 19423
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/01 - Sign - Something that shortens.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/01 - Sign - Something that shortens.jpg",
+     "activity": "Match",
+     "label": "Something that shortens",
+     "bytes": 18059
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/02 - Sign - Bold, even rude.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/02 - Sign - Bold, even rude.jpg",
+     "activity": "Match",
+     "label": "Bold, even rude",
+     "bytes": 18669
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/03 - Sign - Planned ahead.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/03 - Sign - Planned ahead.jpg",
+     "activity": "Match",
+     "label": "Planned ahead",
+     "bytes": 18073
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/04 - Sign - A formal ceremony.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/04 - Sign - A formal ceremony.jpg",
+     "activity": "Match",
+     "label": "A formal ceremony",
+     "bytes": 18769
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/05 - Sign - Tiresome because too long or dull.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/05 - Sign - Tiresome because too long or dull.jpg",
+     "activity": "Match",
+     "label": "Tiresome because too long or dull",
+     "bytes": 18413
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/06 - Sign - Courage in danger.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/06 - Sign - Courage in danger.jpg",
+     "activity": "Match",
+     "label": "Courage in danger",
+     "bytes": 17619
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/07 - Moment 1 - valour.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/07 - Moment 1 - valour.jpg",
+     "activity": "Match",
+     "label": "valour",
+     "bytes": 18922
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/08 - Moment 2 - tedious.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/08 - Moment 2 - tedious.jpg",
+     "activity": "Match",
+     "label": "tedious",
+     "bytes": 18265
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/09 - Moment 3 - solemnity.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/09 - Moment 3 - solemnity.jpg",
+     "activity": "Match",
+     "label": "solemnity",
+     "bytes": 19289
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/10 - Moment 4 - audacious.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/10 - Moment 4 - audacious.jpg",
+     "activity": "Match",
+     "label": "audacious",
+     "bytes": 18786
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/11 - Moment 5 - abridgment.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/11 - Moment 5 - abridgment.jpg",
+     "activity": "Match",
+     "label": "abridgment",
+     "bytes": 19029
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Writer's Desk/Match/12 - Moment 6 - premeditated.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - The Writer's Desk/Match/12 - Moment 6 - premeditated.jpg",
+     "activity": "Match",
+     "label": "premeditated",
+     "bytes": 18672
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-order-restored.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Order Restored or a Dream?",
+   "folder": "Week 9/Lesson 1 - Order Restored or a Dream",
+   "combined": {
+    "path": "Week 9/Lesson 1 - Order Restored or a Dream/Lesson 1 - all cards.pdf",
+    "bytes": 31221
+   },
+   "files": [
+    {
+     "path": "Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/01 - Sign - Points to a real order.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/01 - Sign - Points to a real order.jpg",
+     "activity": "Real or Dream?",
+     "label": "Points to a real order",
+     "bytes": 18296
+    },
+    {
+     "path": "Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/02 - Sign - Points to a dream.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/02 - Sign - Points to a dream.jpg",
+     "activity": "Real or Dream?",
+     "label": "Points to a dream",
+     "bytes": 18128
+    },
+    {
+     "path": "Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/03 - Moment 1 - Demetrius That yet we.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/03 - Moment 1 - Demetrius That yet we.jpg",
+     "activity": "Real or Dream?",
+     "label": "Demetrius “That yet we sleep, we dream.” (4.1)",
+     "bytes": 20819
+    },
+    {
+     "path": "Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/04 - Moment 2 - Hippolyta And grows to.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/04 - Moment 2 - Hippolyta And grows to.jpg",
+     "activity": "Real or Dream?",
+     "label": "Hippolyta “And grows to something of great constancy;” (5.1)",
+     "bytes": 22223
+    },
+    {
+     "path": "Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/05 - Moment 3 - Bottom I have had.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/05 - Moment 3 - Bottom I have had.jpg",
+     "activity": "Real or Dream?",
+     "label": "Bottom “I have had a most rare vision.” (4.1)",
+     "bytes": 20574
+    },
+    {
+     "path": "Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/06 - Moment 4 - Theseus Here come the.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/06 - Moment 4 - Theseus Here come the.jpg",
+     "activity": "Real or Dream?",
+     "label": "Theseus “Here come the lovers, full of joy and mirth.” (5.1)",
+     "bytes": 21748
+    },
+    {
+     "path": "Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/07 - Moment 5 - Hermia Methinks I see.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/07 - Moment 5 - Hermia Methinks I see.jpg",
+     "activity": "Real or Dream?",
+     "label": "Hermia “Methinks I see these things with parted eye,” (4.1)",
+     "bytes": 21617
+    },
+    {
+     "path": "Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/08 - Moment 6 - Oberon So shall all.pdf",
+     "thumb": "thumbs/Week 9/Lesson 1 - Order Restored or a Dream/Real or Dream/08 - Moment 6 - Oberon So shall all.jpg",
+     "activity": "Real or Dream?",
+     "label": "Oberon “So shall all the couples three / Ever true in loving be;” (5.1)",
+     "bytes": 21644
+    }
+   ]
+  },
+  {
+   "page": "proj-lesson1-the-directors-program.html",
+   "heading": "Project",
+   "title": "The Director’s Program",
+   "folder": "Project/Lesson 1 - The Director's Program",
+   "combined": {
+    "path": "Project/Lesson 1 - The Director's Program/Project - all cards.pdf",
+    "bytes": 29816
+   },
+   "files": [
+    {
+     "path": "Project/Lesson 1 - The Director's Program/Use It/01 - Sign - Agrees.pdf",
+     "thumb": "thumbs/Project/Lesson 1 - The Director's Program/Use It/01 - Sign - Agrees.jpg",
+     "activity": "Use It",
+     "label": "Agrees",
+     "bytes": 17087
+    },
+    {
+     "path": "Project/Lesson 1 - The Director's Program/Use It/02 - Sign - Takes it further.pdf",
+     "thumb": "thumbs/Project/Lesson 1 - The Director's Program/Use It/02 - Sign - Takes it further.jpg",
+     "activity": "Use It",
+     "label": "Takes it further",
+     "bytes": 17815
+    },
+    {
+     "path": "Project/Lesson 1 - The Director's Program/Use It/03 - Sign - Pushes against.pdf",
+     "thumb": "thumbs/Project/Lesson 1 - The Director's Program/Use It/03 - Sign - Pushes against.jpg",
+     "activity": "Use It",
+     "label": "Pushes against",
+     "bytes": 17301
+    },
+    {
+     "path": "Project/Lesson 1 - The Director's Program/Use It/04 - Moment 1 - The law never bends.pdf",
+     "thumb": "thumbs/Project/Lesson 1 - The Director's Program/Use It/04 - Moment 1 - The law never bends.jpg",
+     "activity": "Use It",
+     "label": "The law never bends: Egeus loses because Demetrius no longer wants Hermia.",
+     "bytes": 19288
+    },
+    {
+     "path": "Project/Lesson 1 - The Director's Program/Use It/05 - Moment 2 - The duke treats the.pdf",
+     "thumb": "thumbs/Project/Lesson 1 - The Director's Program/Use It/05 - Moment 2 - The duke treats the.jpg",
+     "activity": "Use It",
+     "label": "The duke treats the law as fixed until the moment he wants it to move.",
+     "bytes": 19700
+    },
+    {
+     "path": "Project/Lesson 1 - The Director's Program/Use It/06 - Moment 3 - The play asks whether.pdf",
+     "thumb": "thumbs/Project/Lesson 1 - The Director's Program/Use It/06 - Moment 3 - The play asks whether.jpg",
+     "activity": "Use It",
+     "label": "The play asks whether a law that bends for one man is still a law at all.",
+     "bytes": 20270
+    },
+    {
+     "path": "Project/Lesson 1 - The Director's Program/Use It/07 - Moment 4 - Theseus keeps the law.pdf",
+     "thumb": "thumbs/Project/Lesson 1 - The Director's Program/Use It/07 - Moment 4 - Theseus keeps the law.jpg",
+     "activity": "Use It",
+     "label": "Theseus keeps the law. He only waits until no one is left to claim it.",
+     "bytes": 20065
+    },
+    {
+     "path": "Project/Lesson 1 - The Director's Program/Use It/08 - Moment 5 - Hermia goes free only.pdf",
+     "thumb": "thumbs/Project/Lesson 1 - The Director's Program/Use It/08 - Moment 5 - Hermia goes free only.jpg",
+     "activity": "Use It",
+     "label": "Hermia goes free only because a ruler chooses to free her.",
+     "bytes": 19219
+    },
+    {
+     "path": "Project/Lesson 1 - The Director's Program/Use It/09 - Moment 6 - If the law bends.pdf",
+     "thumb": "thumbs/Project/Lesson 1 - The Director's Program/Use It/09 - Moment 6 - If the law bends.jpg",
+     "activity": "Use It",
+     "label": "If the law bends for the duke, the happy ending depends on who holds power.",
+     "bytes": 20193
+    }
+   ]
+  },
+  {
+   "page": "proj-lesson2-opening-night.html",
+   "heading": "Project",
+   "title": "Opening Night",
+   "folder": "Project/Lesson 2 - Opening Night",
+   "combined": {
+    "path": "Project/Lesson 2 - Opening Night/Project - all cards.pdf",
+    "bytes": 29396
+   },
+   "files": [
+    {
+     "path": "Project/Lesson 2 - Opening Night/Can a Cast Act on It/01 - Sign - A cast can act on it.pdf",
+     "thumb": "thumbs/Project/Lesson 2 - Opening Night/Can a Cast Act on It/01 - Sign - A cast can act on it.jpg",
+     "activity": "Can a Cast Act on It?",
+     "label": "A cast can act on it",
+     "bytes": 17425
+    },
+    {
+     "path": "Project/Lesson 2 - Opening Night/Can a Cast Act on It/02 - Sign - Too vague to act on.pdf",
+     "thumb": "thumbs/Project/Lesson 2 - Opening Night/Can a Cast Act on It/02 - Sign - Too vague to act on.jpg",
+     "activity": "Can a Cast Act on It?",
+     "label": "Too vague to act on",
+     "bytes": 17738
+    },
+    {
+     "path": "Project/Lesson 2 - Opening Night/Can a Cast Act on It/03 - Moment 1 - Egeus stop before the.pdf",
+     "thumb": "thumbs/Project/Lesson 2 - Opening Night/Can a Cast Act on It/03 - Moment 1 - Egeus stop before the.jpg",
+     "activity": "Can a Cast Act on It?",
+     "label": "Egeus, stop before the word “death”. Count two. Then look at Theseus.",
+     "bytes": 20552
+    },
+    {
+     "path": "Project/Lesson 2 - Opening Night/Can a Cast Act on It/04 - Moment 2 - Make it more dramatic.pdf",
+     "thumb": "thumbs/Project/Lesson 2 - Opening Night/Can a Cast Act on It/04 - Moment 2 - Make it more dramatic.jpg",
+     "activity": "Can a Cast Act on It?",
+     "label": "Make it more dramatic.",
+     "bytes": 17733
+    },
+    {
+     "path": "Project/Lesson 2 - Opening Night/Can a Cast Act on It/05 - Moment 3 - Egeus cross to Lysander.pdf",
+     "thumb": "thumbs/Project/Lesson 2 - Opening Night/Can a Cast Act on It/05 - Moment 3 - Egeus cross to Lysander.jpg",
+     "activity": "Can a Cast Act on It?",
+     "label": "Egeus, cross to Lysander on “Stand forth, Lysander”.",
+     "bytes": 19662
+    },
+    {
+     "path": "Project/Lesson 2 - Opening Night/Can a Cast Act on It/06 - Moment 4 - Hermia show that you.pdf",
+     "thumb": "thumbs/Project/Lesson 2 - Opening Night/Can a Cast Act on It/06 - Moment 4 - Hermia show that you.jpg",
+     "activity": "Can a Cast Act on It?",
+     "label": "Hermia, show that you are scared.",
+     "bytes": 18688
+    },
+    {
+     "path": "Project/Lesson 2 - Opening Night/Can a Cast Act on It/07 - Moment 5 - Lysander speak almost under.pdf",
+     "thumb": "thumbs/Project/Lesson 2 - Opening Night/Can a Cast Act on It/07 - Moment 5 - Lysander speak almost under.jpg",
+     "activity": "Can a Cast Act on It?",
+     "label": "Lysander, speak almost under your breath on “Steal forth thy father’s house tomorrow night”.",
+     "bytes": 21608
+    },
+    {
+     "path": "Project/Lesson 2 - Opening Night/Can a Cast Act on It/08 - Moment 6 - Let the scene breathe.pdf",
+     "thumb": "thumbs/Project/Lesson 2 - Opening Night/Can a Cast Act on It/08 - Moment 6 - Let the scene breathe.jpg",
+     "activity": "Can a Cast Act on It?",
+     "label": "Let the scene breathe.",
+     "bytes": 17750
+    }
+   ]
+  }
+ ]
+}

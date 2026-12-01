@@ -1,0 +1,2661 @@
+{
+ "module": "A Midsummer Night's Dream",
+ "look": {
+  "accent": "#8C5E12",
+  "paper": "#F7F3EA",
+  "ink": "#1F332B",
+  "muted": "#5b6b62"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-law-of-athens.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "The Law of Athens",
+   "activities": [
+    {
+     "name": "A Stage Made of Words",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "swan",
+       "label": "The Swan playhouse, London, about 1596",
+       "caption": "Aernout van Buchel’s copy of a sketch by Johannes de Witt. Utrecht University Library."
+      }
+     ]
+    },
+    {
+     "name": "What the Law Allows",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The law offers this"
+      },
+      {
+       "type": "sign",
+       "label": "The law does not offer this"
+      },
+      {
+       "type": "moment",
+       "text": "Marry Demetrius",
+       "short": "Marry Demetrius"
+      },
+      {
+       "type": "moment",
+       "text": "Die for disobedience",
+       "short": "Die for disobedience"
+      },
+      {
+       "type": "moment",
+       "text": "Live as a nun, apart from men, for life",
+       "short": "Live as a nun"
+      },
+      {
+       "type": "moment",
+       "text": "Marry Lysander with the duke’s blessing",
+       "short": "Marry Lysander with the"
+      },
+      {
+       "type": "moment",
+       "text": "Leave Athens for another city",
+       "short": "Leave Athens for another"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-mechanicals.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The Mechanicals Cast a Play",
+   "activities": [
+    {
+     "name": "Cast the Play",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Pyramus"
+      },
+      {
+       "type": "sign",
+       "label": "Thisbe"
+      },
+      {
+       "type": "sign",
+       "label": "Thisbe’s mother"
+      },
+      {
+       "type": "sign",
+       "label": "Pyramus’ father"
+      },
+      {
+       "type": "sign",
+       "label": "Thisbe’s father"
+      },
+      {
+       "type": "sign",
+       "label": "The lion"
+      },
+      {
+       "type": "moment",
+       "text": "Nick Bottom, the weaver",
+       "short": "Nick Bottom the weaver"
+      },
+      {
+       "type": "moment",
+       "text": "Francis Flute, the bellows-mender",
+       "short": "Francis Flute the bellows"
+      },
+      {
+       "type": "moment",
+       "text": "Robin Starveling, the tailor",
+       "short": "Robin Starveling the tailor"
+      },
+      {
+       "type": "moment",
+       "text": "Tom Snout, the tinker",
+       "short": "Tom Snout the tinker"
+      },
+      {
+       "type": "moment",
+       "text": "Peter Quince, who runs the company",
+       "short": "Peter Quince who runs"
+      },
+      {
+       "type": "moment",
+       "text": "Snug, the joiner",
+       "short": "Snug the joiner"
+      }
+     ]
+    },
+    {
+     "name": "Verse, Couplet, or Prose?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Blank verse"
+      },
+      {
+       "type": "sign",
+       "label": "Rhymed couplet"
+      },
+      {
+       "type": "sign",
+       "label": "Prose"
+      },
+      {
+       "type": "moment",
+       "text": "“Four days will quickly steep themselves in night; / Four nights will quickly dream away the time;”",
+       "short": "Four days will quickly"
+      },
+      {
+       "type": "moment",
+       "text": "“Take comfort: he no more shall see my face; / Lysander and myself will fly this place.”",
+       "short": "Take comfort he no"
+      },
+      {
+       "type": "moment",
+       "text": "“You were best to call them generally, man by man, according to the scrip.”",
+       "short": "You were best to"
+      },
+      {
+       "type": "moment",
+       "text": "“I do entreat your Grace to pardon me. / I know not by what power I am made bold,”",
+       "short": "I do entreat your"
+      },
+      {
+       "type": "moment",
+       "text": "“Helen, to you our minds we will unfold: / Tomorrow night, when Phoebe doth behold”",
+       "short": "Helen to you our"
+      },
+      {
+       "type": "moment",
+       "text": "“You may do it extempore, for it is nothing but roaring.”",
+       "short": "You may do it"
+      }
+     ],
+     "folder": "Verse, Couplet, or Prose"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "Thou and You",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "thou: you, as subject"
+      },
+      {
+       "type": "sign",
+       "label": "thee: you, as object"
+      },
+      {
+       "type": "sign",
+       "label": "thy: your"
+      },
+      {
+       "type": "sign",
+       "label": "hath: -th with he, she, it"
+      },
+      {
+       "type": "moment",
+       "text": "“If thou lovest me then,”",
+       "short": "If thou lovest me"
+      },
+      {
+       "type": "moment",
+       "text": "“ Thou hast by moonlight at her window sung,”",
+       "short": "Thou hast by moonlight"
+      },
+      {
+       "type": "moment",
+       "text": "“I woo’d thee with my sword,”",
+       "short": "I woo’d thee with"
+      },
+      {
+       "type": "moment",
+       "text": "“What’s the news with thee ?”",
+       "short": "What’s the news with"
+      },
+      {
+       "type": "moment",
+       "text": "“Steal forth thy father’s house tomorrow night;”",
+       "short": "Steal forth thy father’s"
+      },
+      {
+       "type": "moment",
+       "text": "“This man hath bewitch’d the bosom of my child.”",
+       "short": "This man hath bewitch’d"
+      }
+     ]
+    },
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Agreement given freely"
+      },
+      {
+       "type": "sign",
+       "label": "To swear off; to renounce on oath"
+      },
+      {
+       "type": "sign",
+       "label": "A right held by law or custom"
+      },
+      {
+       "type": "moment",
+       "text": "Supreme authority over a person or a realm",
+       "short": "Supreme authority over a"
+      },
+      {
+       "type": "sign",
+       "label": "An order issued by authority"
+      },
+      {
+       "type": "sign",
+       "label": "To lessen the force of something"
+      },
+      {
+       "type": "moment",
+       "text": "sovereignty",
+       "short": "sovereignty"
+      },
+      {
+       "type": "moment",
+       "text": "extenuate",
+       "short": "extenuate"
+      },
+      {
+       "type": "moment",
+       "text": "consent",
+       "short": "consent"
+      },
+      {
+       "type": "moment",
+       "text": "privilege",
+       "short": "privilege"
+      },
+      {
+       "type": "moment",
+       "text": "edict",
+       "short": "edict"
+      },
+      {
+       "type": "moment",
+       "text": "abjure",
+       "short": "abjure"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-company.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "The Company",
+   "activities": [
+    {
+     "name": "Fixed or Open?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The text fixes it"
+      },
+      {
+       "type": "sign",
+       "label": "The director decides"
+      },
+      {
+       "type": "moment",
+       "text": "Which four people enter",
+       "short": "Which four people enter"
+      },
+      {
+       "type": "moment",
+       "text": "How angry Egeus sounds",
+       "short": "How angry Egeus sounds"
+      },
+      {
+       "type": "moment",
+       "text": "Which man Egeus calls forward first",
+       "short": "Which man Egeus calls"
+      },
+      {
+       "type": "moment",
+       "text": "Where Hermia looks while her father speaks",
+       "short": "Where Hermia looks while"
+      },
+      {
+       "type": "moment",
+       "text": "The first thing Egeus says to Theseus",
+       "short": "The first thing Egeus"
+      },
+      {
+       "type": "moment",
+       "text": "Whether Egeus pauses before the word “death”",
+       "short": "Whether Egeus pauses before"
+      }
+     ],
+     "folder": "Fixed or Open"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-fairy-quarrel.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The Fairy Quarrel",
+   "activities": [
+    {
+     "name": "From Quarrel to Flood",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The sea"
+      },
+      {
+       "type": "sign",
+       "label": "The rivers"
+      },
+      {
+       "type": "sign",
+       "label": "The field"
+      },
+      {
+       "type": "sign",
+       "label": "The fold"
+      },
+      {
+       "type": "sign",
+       "label": "The village green"
+      },
+      {
+       "type": "sign",
+       "label": "The seasons"
+      },
+      {
+       "type": "moment",
+       "text": "“Therefore the winds, piping to us in vain, / As in revenge, have suck’d up from the sea”",
+       "short": "Therefore the winds piping"
+      },
+      {
+       "type": "moment",
+       "text": "“Hath every pelting river made so proud / That they have overborne their continents.”",
+       "short": "Hath every pelting river"
+      },
+      {
+       "type": "moment",
+       "text": "“The ox hath therefore stretch’d his yoke in vain, / The ploughman lost his sweat,”",
+       "short": "The ox hath therefore"
+      },
+      {
+       "type": "moment",
+       "text": "“The fold stands empty in the drownèd field, / And crows are fatted with the murrion flock;”",
+       "short": "The fold stands empty"
+      },
+      {
+       "type": "moment",
+       "text": "“The nine-men’s-morris is fill’d up with mud,”",
+       "short": "The nine men’s morris"
+      },
+      {
+       "type": "moment",
+       "text": "“hoary-headed frosts / Fall in the fresh lap of the crimson rose;”",
+       "short": "hoary headed frosts Fall"
+      }
+     ]
+    },
+    {
+     "name": "The Story Changed",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Holds the chase"
+      },
+      {
+       "type": "sign",
+       "label": "Runs away"
+      },
+      {
+       "type": "moment",
+       "text": "the griffin",
+       "short": "the griffin"
+      },
+      {
+       "type": "moment",
+       "text": "Daphne",
+       "short": "Daphne"
+      },
+      {
+       "type": "moment",
+       "text": "the tiger",
+       "short": "the tiger"
+      },
+      {
+       "type": "moment",
+       "text": "the dove",
+       "short": "the dove"
+      },
+      {
+       "type": "moment",
+       "text": "Apollo",
+       "short": "Apollo"
+      },
+      {
+       "type": "moment",
+       "text": "the hind (a deer)",
+       "short": "the hind a deer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-wrong-athenian.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "The Wrong Athenian",
+   "activities": [
+    {
+     "name": "Helena Alone, Twice",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "In Athens (1.1)"
+      },
+      {
+       "type": "sign",
+       "label": "In the wood (2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“What wicked and dissembling glass of mine / Made me compare with Hermia’s sphery eyne?”",
+       "short": "What wicked and dissembling"
+      },
+      {
+       "type": "moment",
+       "text": "“But what of that? Demetrius thinks not so;”",
+       "short": "But what of that"
+      },
+      {
+       "type": "moment",
+       "text": "“No, no, I am as ugly as a bear,”",
+       "short": "No no I am"
+      },
+      {
+       "type": "moment",
+       "text": "“Through Athens I am thought as fair as she.”",
+       "short": "Through Athens I am"
+      },
+      {
+       "type": "moment",
+       "text": "“The more my prayer, the lesser is my grace.”",
+       "short": "The more my prayer"
+      },
+      {
+       "type": "moment",
+       "text": "“He will not know what all but he do know.”",
+       "short": "He will not know"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "Phrases That Tell Where, When, How",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Where?"
+      },
+      {
+       "type": "sign",
+       "label": "When?"
+      },
+      {
+       "type": "sign",
+       "label": "How?"
+      },
+      {
+       "type": "sign",
+       "label": "Which one?"
+      },
+      {
+       "type": "moment",
+       "text": "“But with thy brawls thou hast disturb’d our sport.”",
+       "short": "But with thy brawls"
+      },
+      {
+       "type": "moment",
+       "text": "“Met we on hill , in dale, forest, or mead,”",
+       "short": "Met we on hill"
+      },
+      {
+       "type": "moment",
+       "text": "“And heard a mermaid on a dolphin’s back ”",
+       "short": "And heard a mermaid"
+      },
+      {
+       "type": "moment",
+       "text": "“And in the spicèd Indian air, by night ,”",
+       "short": "And in the spic"
+      },
+      {
+       "type": "moment",
+       "text": "“Philomel, with melody , / Sing in our sweet lullaby:”",
+       "short": "Philomel with melody Sing"
+      },
+      {
+       "type": "moment",
+       "text": "“His mother was a vot’ress of my order ,”",
+       "short": "His mother was a"
+      },
+      {
+       "type": "moment",
+       "text": "“Perchance till after Theseus’ wedding-day .”",
+       "short": "Perchance till after Theseus’"
+      },
+      {
+       "type": "moment",
+       "text": "“For I upon this bank will rest my head.”",
+       "short": "For I upon this"
+      }
+     ]
+    },
+    {
+     "name": "Phrases That Describe",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "moon"
+      },
+      {
+       "type": "sign",
+       "label": "earth"
+      },
+      {
+       "type": "sign",
+       "label": "Cupid"
+      },
+      {
+       "type": "sign",
+       "label": "juice"
+      },
+      {
+       "type": "sign",
+       "label": "eyelids"
+      },
+      {
+       "type": "sign",
+       "label": "mermaid"
+      },
+      {
+       "type": "sign",
+       "label": "dolphin’s"
+      },
+      {
+       "type": "sign",
+       "label": "breath"
+      },
+      {
+       "type": "sign",
+       "label": "thou"
+      },
+      {
+       "type": "sign",
+       "label": "fairyland"
+      },
+      {
+       "type": "sign",
+       "label": "Corin"
+      },
+      {
+       "type": "sign",
+       "label": "fogs"
+      },
+      {
+       "type": "sign",
+       "label": "land"
+      },
+      {
+       "type": "moment",
+       "text": "Uttering such dulcet and harmonious breath",
+       "short": "Uttering such dulcet and"
+      },
+      {
+       "type": "moment",
+       "text": "falling in the land",
+       "short": "falling in the land"
+      },
+      {
+       "type": "moment",
+       "text": "Flying between the cold moon and the earth",
+       "short": "Flying between the cold"
+      },
+      {
+       "type": "moment",
+       "text": "Playing on pipes of corn",
+       "short": "Playing on pipes of"
+      },
+      {
+       "type": "moment",
+       "text": "on sleeping eyelids laid",
+       "short": "on sleeping eyelids laid"
+      }
+     ]
+    },
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Disagreement that divides a group"
+      },
+      {
+       "type": "sign",
+       "label": "Spreading by contact"
+      },
+      {
+       "type": "sign",
+       "label": "A wreath worn on the head"
+      },
+      {
+       "type": "sign",
+       "label": "Offspring; results from a source"
+      },
+      {
+       "type": "sign",
+       "label": "A disordered state of weather or health"
+      },
+      {
+       "type": "sign",
+       "label": "To rub with oil or liquid"
+      },
+      {
+       "type": "moment",
+       "text": "progeny",
+       "short": "progeny"
+      },
+      {
+       "type": "moment",
+       "text": "anoint",
+       "short": "anoint"
+      },
+      {
+       "type": "moment",
+       "text": "dissension",
+       "short": "dissension"
+      },
+      {
+       "type": "moment",
+       "text": "chaplet",
+       "short": "chaplet"
+      },
+      {
+       "type": "moment",
+       "text": "contagious",
+       "short": "contagious"
+      },
+      {
+       "type": "moment",
+       "text": "distemperature",
+       "short": "distemperature"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-what-the-text-fixes.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "What the Text Fixes",
+   "activities": [
+    {
+     "name": "The Promptbook",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The words fix it"
+      },
+      {
+       "type": "sign",
+       "label": "The director decides"
+      },
+      {
+       "type": "moment",
+       "text": "How the audience is shown that Oberon cannot be seen",
+       "short": "How the audience is"
+      },
+      {
+       "type": "moment",
+       "text": "Demetrius tells Helena he does not love her",
+       "short": "Demetrius tells Helena he"
+      },
+      {
+       "type": "moment",
+       "text": "Demetrius enters first and Helena follows",
+       "short": "Demetrius enters first and"
+      },
+      {
+       "type": "moment",
+       "text": "Whether Helena kneels when she calls herself his spaniel",
+       "short": "Whether Helena kneels when"
+      },
+      {
+       "type": "moment",
+       "text": "Demetrius leaves before Helena does",
+       "short": "Demetrius leaves before Helena"
+      },
+      {
+       "type": "moment",
+       "text": "How close Demetrius lets Helena come",
+       "short": "How close Demetrius lets"
+      },
+      {
+       "type": "moment",
+       "text": "Whether his threat of “mischief” sounds frightening or tired",
+       "short": "Whether his threat of"
+      },
+      {
+       "type": "moment",
+       "text": "Oberon stays to hear the whole quarrel",
+       "short": "Oberon stays to hear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-rehearsal-in-the-wood.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Rehearsal in the Wood",
+   "activities": [
+    {
+     "name": "What Bottom Says, What We Hear",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“Why do they run away? This is a knavery of them to make me afeard.” (3.1)",
+       "short": "Why do they run"
+      },
+      {
+       "type": "moment",
+       "text": "“What do you see? You see an ass-head of your own, do you?” (3.1)",
+       "short": "What do you see"
+      },
+      {
+       "type": "moment",
+       "text": "“This is to make an ass of me, to fright me, if they could.” (3.1)",
+       "short": "This is to make"
+      },
+      {
+       "type": "moment",
+       "text": "“if I had wit enough to get out of this wood, I have enough to serve mine own turn.” (3.1)",
+       "short": "if I had wit"
+      },
+      {
+       "type": "moment",
+       "text": "He will not be let out of the wood.",
+       "short": "He will not be"
+      },
+      {
+       "type": "moment",
+       "text": "The trick is not his friends’ doing.",
+       "short": "The trick is not"
+      },
+      {
+       "type": "moment",
+       "text": "He has been made an ass, and he does not know it.",
+       "short": "He has been made"
+      },
+      {
+       "type": "moment",
+       "text": "The ass-head he jokes about is his own.",
+       "short": "The ass head he"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-four-lovers-lost.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Four Lovers Lost",
+   "activities": [
+    {
+     "name": "Who Loves Whom Now?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Lysander"
+      },
+      {
+       "type": "sign",
+       "label": "Helena"
+      },
+      {
+       "type": "sign",
+       "label": "Hermia"
+      },
+      {
+       "type": "sign",
+       "label": "Demetrius"
+      },
+      {
+       "type": "moment",
+       "text": "“O Helen, goddess, nymph, perfect, divine!”",
+       "short": "O Helen goddess nymph"
+      },
+      {
+       "type": "moment",
+       "text": "“What love could press Lysander from my side?”",
+       "short": "What love could press"
+      },
+      {
+       "type": "moment",
+       "text": "“’tis no jest / That I do hate thee and love Helena.”",
+       "short": "’tis no jest That"
+      },
+      {
+       "type": "moment",
+       "text": "“He follow’d you; for love I follow’d him;”",
+       "short": "He follow’d you for"
+      },
+      {
+       "type": "moment",
+       "text": "“Lysander, keep thy Hermia; I will none.”",
+       "short": "Lysander keep thy Hermia"
+      },
+      {
+       "type": "moment",
+       "text": "“I had no judgment when to her I swore.”",
+       "short": "I had no judgment"
+      }
+     ],
+     "folder": "Who Loves Whom Now"
+    },
+    {
+     "name": "One Stem",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The picture"
+      },
+      {
+       "type": "sign",
+       "label": "What it suggests"
+      },
+      {
+       "type": "sign",
+       "label": "The mood"
+      },
+      {
+       "type": "moment",
+       "text": "Two lives grown from one root",
+       "short": "Two lives grown from"
+      },
+      {
+       "type": "moment",
+       "text": "Two girls stitching one flower on one sampler",
+       "short": "Two girls stitching one"
+      },
+      {
+       "type": "moment",
+       "text": "Warmth and closeness",
+       "short": "Warmth and closeness"
+      },
+      {
+       "type": "moment",
+       "text": "Hands, voices and minds working as one",
+       "short": "Hands voices and minds"
+      },
+      {
+       "type": "moment",
+       "text": "Grief, because that bond is breaking now",
+       "short": "Grief because that bond"
+      },
+      {
+       "type": "moment",
+       "text": "Two cherries on one stem, seeming parted",
+       "short": "Two cherries on one"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "Clause Markers",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Time"
+      },
+      {
+       "type": "sign",
+       "label": "Reason"
+      },
+      {
+       "type": "sign",
+       "label": "Concession"
+      },
+      {
+       "type": "sign",
+       "label": "Condition"
+      },
+      {
+       "type": "moment",
+       "text": "“And though she be but little, she is fierce.”",
+       "short": "And though she be"
+      },
+      {
+       "type": "moment",
+       "text": "“ When I come where he calls, then he is gone.”",
+       "short": "When I come where"
+      },
+      {
+       "type": "moment",
+       "text": "“ If you were civil, and knew courtesy, / You would not do me thus much injury.”",
+       "short": "If you were civil"
+      },
+      {
+       "type": "moment",
+       "text": "“And are you grown so high in his esteem / Because I am so dwarfish and so low?”",
+       "short": "And are you grown"
+      },
+      {
+       "type": "moment",
+       "text": "“ While she was in her dull and sleeping hour,”",
+       "short": "While she was in"
+      },
+      {
+       "type": "moment",
+       "text": "“ If that may be, then all is well.”",
+       "short": "If that may be"
+      },
+      {
+       "type": "moment",
+       "text": "“ Although I hate her, I’ll not harm her so.”",
+       "short": "Although I hate her"
+      },
+      {
+       "type": "moment",
+       "text": "“You perhaps may think, / Because she is something lower than myself, / That I can match her.”",
+       "short": "You perhaps may think"
+      }
+     ]
+    },
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Something that seems real but is not; a trick of the senses.",
+       "short": "Something that seems real"
+      },
+      {
+       "type": "moment",
+       "text": "To clear away what is unwanted; to make clean.",
+       "short": "To clear away what"
+      },
+      {
+       "type": "sign",
+       "label": "Filled with love or delight."
+      },
+      {
+       "type": "moment",
+       "text": "Changed from one form into another; transformed.",
+       "short": "Changed from one form"
+      },
+      {
+       "type": "moment",
+       "text": "Scorn shown by mocking or laughing at someone.",
+       "short": "Scorn shown by mocking"
+      },
+      {
+       "type": "sign",
+       "label": "Held spellbound, as if a captive."
+      },
+      {
+       "type": "moment",
+       "text": "purge",
+       "short": "purge"
+      },
+      {
+       "type": "moment",
+       "text": "enthrallèd",
+       "short": "enthrall d"
+      },
+      {
+       "type": "moment",
+       "text": "derision",
+       "short": "derision"
+      },
+      {
+       "type": "moment",
+       "text": "translated",
+       "short": "translated"
+      },
+      {
+       "type": "moment",
+       "text": "illusion",
+       "short": "illusion"
+      },
+      {
+       "type": "moment",
+       "text": "enamour’d",
+       "short": "enamour’d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-two-moons.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Two Moons",
+   "activities": [
+    {
+     "name": "Two Moons",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Act 2, Scene 1"
+      },
+      {
+       "type": "sign",
+       "label": "Act 3, Scene 1"
+      },
+      {
+       "type": "moment",
+       "text": "Looks out with a watery eye",
+       "short": "Looks out with a"
+      },
+      {
+       "type": "moment",
+       "text": "Rules the tides",
+       "short": "Rules the tides"
+      },
+      {
+       "type": "moment",
+       "text": "Pale with anger",
+       "short": "Pale with anger"
+      },
+      {
+       "type": "moment",
+       "text": "Mourns something forced on someone",
+       "short": "Mourns something forced on"
+      },
+      {
+       "type": "moment",
+       "text": "Sets every little flower weeping",
+       "short": "Sets every little flower"
+      },
+      {
+       "type": "moment",
+       "text": "Washes the air until people fall ill",
+       "short": "Washes the air until"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-waking-from-the-dream.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "Waking from the Dream",
+   "activities": [
+    {
+     "name": "The Morning Notebook",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Titania: can say"
+      },
+      {
+       "type": "sign",
+       "label": "Titania: cannot say"
+      },
+      {
+       "type": "sign",
+       "label": "The four lovers: can say"
+      },
+      {
+       "type": "sign",
+       "label": "The four lovers: cannot say"
+      },
+      {
+       "type": "sign",
+       "label": "Bottom: can say"
+      },
+      {
+       "type": "sign",
+       "label": "Bottom: cannot say"
+      },
+      {
+       "type": "moment",
+       "text": "That she dreamed she loved an ass",
+       "short": "That she dreamed she"
+      },
+      {
+       "type": "moment",
+       "text": "How the change in her feelings came about",
+       "short": "How the change in"
+      },
+      {
+       "type": "moment",
+       "text": "That the Duke was there and told them to follow",
+       "short": "That the Duke was"
+      },
+      {
+       "type": "moment",
+       "text": "How the night looked, clearly and in order",
+       "short": "How the night looked"
+      },
+      {
+       "type": "moment",
+       "text": "That he had a most rare vision",
+       "short": "That he had a"
+      },
+      {
+       "type": "moment",
+       "text": "What his dream was",
+       "short": "What his dream was"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-theseus-overrules-egeus.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Theseus Overrules Egeus",
+   "activities": []
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "A Series in Step",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Verbs, each with its own words"
+      },
+      {
+       "type": "sign",
+       "label": "Nouns, each with its own words"
+      },
+      {
+       "type": "sign",
+       "label": "Describing words"
+      },
+      {
+       "type": "sign",
+       "label": "Whole clauses: a subject and a verb"
+      },
+      {
+       "type": "moment",
+       "text": "“The eye of man hath not heard, the ear of man hath not seen,” (4.1)",
+       "short": "The eye of man"
+      },
+      {
+       "type": "moment",
+       "text": "“The skies, the fountains, every region near” (4.1)",
+       "short": "The skies the fountains"
+      },
+      {
+       "type": "moment",
+       "text": "“Now I do wish it, love it, long for it,” (4.1)",
+       "short": "Now I do wish"
+      },
+      {
+       "type": "moment",
+       "text": "“So flew’d, so sanded;” (4.1)",
+       "short": "So flew’d so sanded"
+      },
+      {
+       "type": "moment",
+       "text": "“That yet we sleep, we dream.” (4.1)",
+       "short": "That yet we sleep"
+      },
+      {
+       "type": "moment",
+       "text": "“take hands with me, / And rock the ground whereon these sleepers be.” (4.1)",
+       "short": "take hands with me"
+      }
+     ]
+    },
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "moment",
+       "text": ": to go to a place, often to return there.",
+       "short": "to go to a"
+      },
+      {
+       "type": "moment",
+       "text": ": agreement; peaceful harmony between people.",
+       "short": "agreement peaceful harmony between"
+      },
+      {
+       "type": "sign",
+       "label": ": formally promised in marriage."
+      },
+      {
+       "type": "sign",
+       "label": ": friendly, peaceful relations."
+      },
+      {
+       "type": "moment",
+       "text": ": to overrule; to win out over by greater power.",
+       "short": "to overrule to win"
+      },
+      {
+       "type": "sign",
+       "label": ": deep, lasting hatred."
+      },
+      {
+       "type": "moment",
+       "text": "enmity",
+       "short": "enmity"
+      },
+      {
+       "type": "moment",
+       "text": "repair",
+       "short": "repair"
+      },
+      {
+       "type": "moment",
+       "text": "amity",
+       "short": "amity"
+      },
+      {
+       "type": "moment",
+       "text": "overbear",
+       "short": "overbear"
+      },
+      {
+       "type": "moment",
+       "text": "betroth’d",
+       "short": "betroth’d"
+      },
+      {
+       "type": "moment",
+       "text": "concord",
+       "short": "concord"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-law-will-and-who-decides.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "Law, Will, and Who Decides",
+   "activities": [
+    {
+     "name": "Where the Stories Touch",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Lovers kept apart, who meet in secret"
+      },
+      {
+       "type": "sign",
+       "label": "A father with a say in the story"
+      },
+      {
+       "type": "sign",
+       "label": "The Duke’s power over ordinary lives"
+      },
+      {
+       "type": "moment",
+       "text": "“Pyramus and Thisbe, says the story, did talk through the chink of a wall.” (3.1)",
+       "short": "Pyramus and Thisbe says"
+      },
+      {
+       "type": "moment",
+       "text": "“I’ll meet thee, Pyramus, at Ninny’s tomb.” (3.1)",
+       "short": "I’ll meet thee Pyramus"
+      },
+      {
+       "type": "moment",
+       "text": "“You, Pyramus’ father; myself, Thisbe’s father;” (1.2)",
+       "short": "You Pyramus’ father myself"
+      },
+      {
+       "type": "moment",
+       "text": "“That would hang us every mother’s son.” (1.2)",
+       "short": "That would hang us"
+      },
+      {
+       "type": "moment",
+       "text": "“If our sport had gone forward, we had all been made men.” (4.2)",
+       "short": "If our sport had"
+      },
+      {
+       "type": "moment",
+       "text": "“For the short and the long is, our play is preferred.” (4.2)",
+       "short": "For the short and"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-lunatic-lover-poet.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "The Lunatic, the Lover, and the Poet",
+   "activities": [
+    {
+     "name": "Who Saw the Night?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "In the wood at night"
+      },
+      {
+       "type": "sign",
+       "label": "In the wood only at dawn"
+      },
+      {
+       "type": "moment",
+       "text": "Theseus",
+       "short": "Theseus"
+      },
+      {
+       "type": "moment",
+       "text": "Hermia",
+       "short": "Hermia"
+      },
+      {
+       "type": "moment",
+       "text": "Egeus",
+       "short": "Egeus"
+      },
+      {
+       "type": "moment",
+       "text": "Demetrius",
+       "short": "Demetrius"
+      },
+      {
+       "type": "moment",
+       "text": "Hippolyta",
+       "short": "Hippolyta"
+      },
+      {
+       "type": "moment",
+       "text": "Lysander",
+       "short": "Lysander"
+      },
+      {
+       "type": "moment",
+       "text": "Helena",
+       "short": "Helena"
+      }
+     ],
+     "folder": "Who Saw the Night"
+    },
+    {
+     "name": "What Each One Sees",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The lunatic"
+      },
+      {
+       "type": "sign",
+       "label": "The lover"
+      },
+      {
+       "type": "sign",
+       "label": "The poet"
+      },
+      {
+       "type": "moment",
+       "text": "“The poet’s eye, in a fine frenzy rolling,”",
+       "short": "The poet’s eye in"
+      },
+      {
+       "type": "moment",
+       "text": "Fear fills the dark with terrors that are not there",
+       "short": "Fear fills the dark"
+      },
+      {
+       "type": "moment",
+       "text": "“Sees Helen’s beauty in a brow of Egypt:”",
+       "short": "Sees Helen’s beauty in"
+      },
+      {
+       "type": "moment",
+       "text": "Art gives a shape and a name to what had none",
+       "short": "Art gives a shape"
+      },
+      {
+       "type": "moment",
+       "text": "“One sees more devils than vast hell can hold;”",
+       "short": "One sees more devils"
+      },
+      {
+       "type": "moment",
+       "text": "Desire finds beauty that others cannot see",
+       "short": "Desire finds beauty that"
+      }
+     ]
+    },
+    {
+     "name": "Tonight’s Entertainment",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Reason"
+      },
+      {
+       "type": "sign",
+       "label": "Reason"
+      },
+      {
+       "type": "sign",
+       "label": "Reason"
+      },
+      {
+       "type": "sign",
+       "label": "Reason"
+      },
+      {
+       "type": "moment",
+       "text": "The title contradicts itself, and that makes him curious",
+       "short": "The title contradicts itself"
+      },
+      {
+       "type": "moment",
+       "text": "He has already told this story to his bride",
+       "short": "He has already told"
+      },
+      {
+       "type": "moment",
+       "text": "A sharp satire does not suit a wedding",
+       "short": "A sharp satire does"
+      },
+      {
+       "type": "moment",
+       "text": "It is old; he saw it when he came home from a war",
+       "short": "It is old he"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-pyramus-and-thisbe.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "Pyramus and Thisbe Performed",
+   "activities": [
+    {
+     "name": "The Story They Chose",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "ovid_veil",
+       "label": "AI-generated image"
+      }
+     ]
+    },
+    {
+     "name": "From Ovid to the Stage",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The chink"
+      },
+      {
+       "type": "sign",
+       "label": "The lioness"
+      },
+      {
+       "type": "sign",
+       "label": "The veil"
+      },
+      {
+       "type": "sign",
+       "label": "The blame"
+      },
+      {
+       "type": "sign",
+       "label": "The end"
+      },
+      {
+       "type": "moment",
+       "text": "“Thy mantle good, / What, stained with blood?”",
+       "short": "Thy mantle good What"
+      },
+      {
+       "type": "moment",
+       "text": "“No, I assure you; the wall is down that parted their fathers.”",
+       "short": "No I assure you"
+      },
+      {
+       "type": "moment",
+       "text": "“O wherefore, Nature, didst thou lions frame,”",
+       "short": "O wherefore Nature didst"
+      },
+      {
+       "type": "moment",
+       "text": "“Then know that I, one Snug the joiner, am / A lion fell, nor else no lion’s dam;”",
+       "short": "Then know that I"
+      },
+      {
+       "type": "moment",
+       "text": "“And such a wall as I would have you think / That had in it a crannied hole or chink,”",
+       "short": "And such a wall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "Dangling and Misplaced Phrases",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Clear: the phrase sits next to its noun"
+      },
+      {
+       "type": "sign",
+       "label": "Back to rehearsal: dangling or misplaced"
+      },
+      {
+       "type": "moment",
+       "text": "Seated beside the duke, Hippolyta pities the man.",
+       "short": "Seated beside the duke"
+      },
+      {
+       "type": "moment",
+       "text": "Roaring at the tomb, Thisbe runs from the lion.",
+       "short": "Roaring at the tomb"
+      },
+      {
+       "type": "moment",
+       "text": "Stained with blood, Pyramus finds Thisbe’s mantle.",
+       "short": "Stained with blood Pyramus"
+      },
+      {
+       "type": "moment",
+       "text": "Laughing at the moon, Demetrius makes another joke.",
+       "short": "Laughing at the moon"
+      },
+      {
+       "type": "moment",
+       "text": "Holding up his fingers, Wall shows the chink.",
+       "short": "Holding up his fingers"
+      },
+      {
+       "type": "moment",
+       "text": "Holding up his fingers, the chink appeared in the wall.",
+       "short": "Holding up his fingers"
+      }
+     ]
+    },
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Made up of; formed from"
+      },
+      {
+       "type": "sign",
+       "label": "Changed in form or appearance"
+      },
+      {
+       "type": "sign",
+       "label": "To grasp with the mind"
+      },
+      {
+       "type": "sign",
+       "label": "Firmness; staying the same"
+      },
+      {
+       "type": "sign",
+       "label": "Belonging to ancient times"
+      },
+      {
+       "type": "sign",
+       "label": "To pass time pleasantly"
+      },
+      {
+       "type": "moment",
+       "text": "constancy",
+       "short": "constancy"
+      },
+      {
+       "type": "moment",
+       "text": "beguile",
+       "short": "beguile"
+      },
+      {
+       "type": "moment",
+       "text": "apprehend",
+       "short": "apprehend"
+      },
+      {
+       "type": "moment",
+       "text": "antique",
+       "short": "antique"
+      },
+      {
+       "type": "moment",
+       "text": "compact",
+       "short": "compact"
+      },
+      {
+       "type": "moment",
+       "text": "transfigur’d",
+       "short": "transfigur’d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-two-sonnets.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "Two Sonnets on Love",
+   "activities": [
+    {
+     "name": "Sonnet 18",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First quatrain"
+      },
+      {
+       "type": "sign",
+       "label": "Second quatrain"
+      },
+      {
+       "type": "sign",
+       "label": "Third quatrain"
+      },
+      {
+       "type": "sign",
+       "label": "Couplet"
+      },
+      {
+       "type": "moment",
+       "text": "Turns: the beloved’s summer will not fade, and death will not claim it",
+       "short": "Turns the beloved’s summer"
+      },
+      {
+       "type": "moment",
+       "text": "Says how: as long as people read, the poem keeps the beloved alive",
+       "short": "Says how as long"
+      },
+      {
+       "type": "moment",
+       "text": "Lists more of summer’s faults: too hot, then dimmed, and every beauty declines",
+       "short": "Lists more of summer’s"
+      },
+      {
+       "type": "moment",
+       "text": "Asks the question and finds summer lacking: rough winds, a short lease",
+       "short": "Asks the question and"
+      }
+     ]
+    },
+    {
+     "name": "Sonnet 130",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "the sun"
+      },
+      {
+       "type": "sign",
+       "label": "coral"
+      },
+      {
+       "type": "sign",
+       "label": "golden wire"
+      },
+      {
+       "type": "sign",
+       "label": "roses"
+      },
+      {
+       "type": "sign",
+       "label": "music"
+      },
+      {
+       "type": "sign",
+       "label": "a goddess"
+      },
+      {
+       "type": "moment",
+       "text": "“That music hath a far more pleasing sound:”",
+       "short": "That music hath a"
+      },
+      {
+       "type": "moment",
+       "text": "“Coral is far more red, than her lips red:”",
+       "short": "Coral is far more"
+      },
+      {
+       "type": "moment",
+       "text": "“I grant I never saw a goddess go;”",
+       "short": "I grant I never"
+      },
+      {
+       "type": "moment",
+       "text": "“My mistress’ eyes are nothing like the sun;”",
+       "short": "My mistress’ eyes are"
+      },
+      {
+       "type": "moment",
+       "text": "“But no such roses see I in her cheeks;”",
+       "short": "But no such roses"
+      },
+      {
+       "type": "moment",
+       "text": "“If hairs be wires, black wires grow on her head.”",
+       "short": "If hairs be wires"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-fairies-bless-the-house.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "The Fairies Bless the House",
+   "activities": [
+    {
+     "name": "Who Hears It?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "You, the audience"
+      },
+      {
+       "type": "sign",
+       "label": "The court of Athens"
+      },
+      {
+       "type": "sign",
+       "label": "The fairies"
+      },
+      {
+       "type": "moment",
+       "text": "“Gentles, do not reprehend.”",
+       "short": "Gentles do not reprehend"
+      },
+      {
+       "type": "moment",
+       "text": "“A fortnight hold we this solemnity / In nightly revels and new jollity.”",
+       "short": "A fortnight hold we"
+      },
+      {
+       "type": "moment",
+       "text": "“Trip away. Make no stay;”",
+       "short": "Trip away Make no"
+      },
+      {
+       "type": "moment",
+       "text": "“Give me your hands, if we be friends,”",
+       "short": "Give me your hands"
+      },
+      {
+       "type": "moment",
+       "text": "“Every fairy take his gait,”",
+       "short": "Every fairy take his"
+      },
+      {
+       "type": "moment",
+       "text": "“Sweet friends, to bed.”",
+       "short": "Sweet friends to bed"
+      }
+     ],
+     "folder": "Who Hears It"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-choices-the-text-leaves-open.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "Choices the Text Leaves Open",
+   "activities": [
+    {
+     "name": "Printed or Decided?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Printed in the script"
+      },
+      {
+       "type": "sign",
+       "label": "Decided by the company"
+      },
+      {
+       "type": "moment",
+       "text": "How close Titania sits to Bottom",
+       "short": "How close Titania sits"
+      },
+      {
+       "type": "moment",
+       "text": "Whether Bottom is given anything to eat",
+       "short": "Whether Bottom is given"
+      },
+      {
+       "type": "moment",
+       "text": "Which fairy Bottom calls for first",
+       "short": "Which fairy Bottom calls"
+      },
+      {
+       "type": "moment",
+       "text": "That Titania and Bottom fall asleep",
+       "short": "That Titania and Bottom"
+      },
+      {
+       "type": "moment",
+       "text": "How the fairies move when Bottom calls them",
+       "short": "How the fairies move"
+      },
+      {
+       "type": "moment",
+       "text": "Titania offers music first, then food",
+       "short": "Titania offers music first"
+      },
+      {
+       "type": "moment",
+       "text": "What the music sounds like, if any plays",
+       "short": "What the music sounds"
+      },
+      {
+       "type": "moment",
+       "text": "That Oberon is on stage, unseen, from the start",
+       "short": "That Oberon is on"
+      }
+     ],
+     "folder": "Printed or Decided"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "How Long a Rest?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A short breath"
+      },
+      {
+       "type": "sign",
+       "label": "A longer pause between two thoughts"
+      },
+      {
+       "type": "sign",
+       "label": "A full stop"
+      },
+      {
+       "type": "sign",
+       "label": "The voice runs on"
+      },
+      {
+       "type": "moment",
+       "text": "“Now are frolic; not a mouse”",
+       "short": "Now are frolic not"
+      },
+      {
+       "type": "moment",
+       "text": "“That you have but slumber’d here / While these visions did appear.”",
+       "short": "That you have but"
+      },
+      {
+       "type": "moment",
+       "text": "“ And, as I am an honest Puck,”",
+       "short": "And as I am"
+      },
+      {
+       "type": "moment",
+       "text": "“The heavy gait of night. Sweet friends, to bed.”",
+       "short": "The heavy gait of"
+      },
+      {
+       "type": "moment",
+       "text": "“Lovers, to bed; ’tis almost fairy time.”",
+       "short": "Lovers to bed ’tis"
+      },
+      {
+       "type": "moment",
+       "text": "“So shall all the couples three / Ever true in loving be;”",
+       "short": "So shall all the"
+      },
+      {
+       "type": "moment",
+       "text": "“Trip away. Make no stay;”",
+       "short": "Trip away Make no"
+      },
+      {
+       "type": "moment",
+       "text": "“If you pardon, we will mend.”",
+       "short": "If you pardon we"
+      }
+     ],
+     "folder": "How Long a Rest"
+    },
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Something given to make up for a wrong"
+      },
+      {
+       "type": "sign",
+       "label": "A short, simple song"
+      },
+      {
+       "type": "sign",
+       "label": "To find fault with"
+      },
+      {
+       "type": "sign",
+       "label": "Plain enough to notice at once"
+      },
+      {
+       "type": "sign",
+       "label": "To practice before performing"
+      },
+      {
+       "type": "sign",
+       "label": "Repetition used to learn by heart"
+      },
+      {
+       "type": "moment",
+       "text": "palpable",
+       "short": "palpable"
+      },
+      {
+       "type": "moment",
+       "text": "rote",
+       "short": "rote"
+      },
+      {
+       "type": "moment",
+       "text": "amends",
+       "short": "amends"
+      },
+      {
+       "type": "moment",
+       "text": "ditty",
+       "short": "ditty"
+      },
+      {
+       "type": "moment",
+       "text": "reprehend",
+       "short": "reprehend"
+      },
+      {
+       "type": "moment",
+       "text": "rehearse",
+       "short": "rehearse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-what-a-staging-adds.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "What a Staging Adds",
+   "activities": [
+    {
+     "name": "Text or Staging?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "In the script"
+      },
+      {
+       "type": "sign",
+       "label": "Staging A"
+      },
+      {
+       "type": "sign",
+       "label": "Staging B"
+      },
+      {
+       "type": "moment",
+       "text": "A fairy sings a lullaby",
+       "short": "A fairy sings a"
+      },
+      {
+       "type": "moment",
+       "text": "Bottom says he has “a reasonable good ear in music”",
+       "short": "Bottom says he has"
+      },
+      {
+       "type": "moment",
+       "text": "Oberon smirks as he watches",
+       "short": "Oberon smirks as he"
+      },
+      {
+       "type": "moment",
+       "text": "Titania calls Bottom “my sweet love”",
+       "short": "Titania calls Bottom my"
+      },
+      {
+       "type": "moment",
+       "text": "A long pause after “my sweet love”",
+       "short": "A long pause after"
+      },
+      {
+       "type": "moment",
+       "text": "Two fairies bang tin and bone together",
+       "short": "Two fairies bang tin"
+      },
+      {
+       "type": "moment",
+       "text": "Bottom asks for “the tongs and the bones”",
+       "short": "Bottom asks for the"
+      },
+      {
+       "type": "moment",
+       "text": "Titania presses food on him, fast and loud",
+       "short": "Titania presses food on"
+      },
+      {
+       "type": "moment",
+       "text": "Oberon’s pity shows on his face",
+       "short": "Oberon’s pity shows on"
+      }
+     ],
+     "folder": "Text or Staging"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-speaking-aloud.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Speaking Shakespeare Aloud",
+   "activities": [
+    {
+     "name": "Run On or Rest?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Carry on: no pause"
+      },
+      {
+       "type": "sign",
+       "label": "Short pause"
+      },
+      {
+       "type": "sign",
+       "label": "Long pause"
+      },
+      {
+       "type": "moment",
+       "text": "“Such tricks hath strong imagination, / That if it would but apprehend some joy,”",
+       "short": "Such tricks hath strong"
+      },
+      {
+       "type": "moment",
+       "text": "“The lunatic, the lover, and the poet / Are of imagination all compact:”",
+       "short": "The lunatic the lover"
+      },
+      {
+       "type": "moment",
+       "text": "“A local habitation and a name.”",
+       "short": "A local habitation and"
+      },
+      {
+       "type": "moment",
+       "text": "“And as imagination bodies forth / The forms of things unknown,”",
+       "short": "And as imagination bodies"
+      },
+      {
+       "type": "moment",
+       "text": "“The ox hath therefore stretch’d his yoke in vain, / The ploughman lost his sweat,”",
+       "short": "The ox hath therefore"
+      },
+      {
+       "type": "moment",
+       "text": "“Are of imagination all compact: / One sees more devils than vast hell can hold;”",
+       "short": "Are of imagination all"
+      }
+     ],
+     "folder": "Run On or Rest"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-clear-directions.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Giving Clear Directions",
+   "activities": [
+    {
+     "name": "Call Moonshine",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "More than one action: split it"
+      },
+      {
+       "type": "moment",
+       "text": "Raise the lantern to the height of your head.",
+       "short": "Raise the lantern to"
+      },
+      {
+       "type": "moment",
+       "text": "Turn to the Duke, say your line, and wave the bush.",
+       "short": "Turn to the Duke"
+      },
+      {
+       "type": "moment",
+       "text": "Enter from the brake with the lantern and the thorn-bush.",
+       "short": "Enter from the brake"
+      },
+      {
+       "type": "moment",
+       "text": "Hold it there until Thisbe enters.",
+       "short": "Hold it there until"
+      },
+      {
+       "type": "moment",
+       "text": "Stop at the centre of the green plot.",
+       "short": "Stop at the centre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "The Imperative",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Commands"
+      },
+      {
+       "type": "sign",
+       "label": "Statements and questions"
+      },
+      {
+       "type": "moment",
+       "text": "“No, no, you must play Pyramus; and, Flute, you Thisbe.”",
+       "short": "No no you must"
+      },
+      {
+       "type": "moment",
+       "text": "“Look in the almanack; find out moonshine, find out moonshine.”",
+       "short": "Look in the almanack"
+      },
+      {
+       "type": "moment",
+       "text": "“Have you the lion’s part written?”",
+       "short": "Have you the lion’s"
+      },
+      {
+       "type": "moment",
+       "text": "“Out of this wood do not desire to go.”",
+       "short": "Out of this wood"
+      },
+      {
+       "type": "moment",
+       "text": "“I will roar you as gently as any sucking dove;”",
+       "short": "I will roar you"
+      },
+      {
+       "type": "moment",
+       "text": "“Take pains, be perfect; adieu.”",
+       "short": "Take pains be perfect"
+      }
+     ]
+    },
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Without preparing ahead"
+      },
+      {
+       "type": "sign",
+       "label": "A signal to speak or move"
+      },
+      {
+       "type": "sign",
+       "label": "Objects used on stage; props"
+      },
+      {
+       "type": "sign",
+       "label": "To learn by heart"
+      },
+      {
+       "type": "sign",
+       "label": "A speech before the action begins"
+      },
+      {
+       "type": "moment",
+       "text": "A short entertainment between other events",
+       "short": "A short entertainment between"
+      },
+      {
+       "type": "moment",
+       "text": "prologue",
+       "short": "prologue"
+      },
+      {
+       "type": "moment",
+       "text": "con",
+       "short": "con"
+      },
+      {
+       "type": "moment",
+       "text": "cue",
+       "short": "cue"
+      },
+      {
+       "type": "moment",
+       "text": "interlude",
+       "short": "interlude"
+      },
+      {
+       "type": "moment",
+       "text": "extempore",
+       "short": "extempore"
+      },
+      {
+       "type": "moment",
+       "text": "properties",
+       "short": "properties"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-comedy-beside-tragedy.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Comedy Beside Tragedy",
+   "activities": [
+    {
+     "name": "Two Endings",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Someone must answer for it"
+      },
+      {
+       "type": "sign",
+       "label": "No one need be blamed"
+      },
+      {
+       "type": "moment",
+       "text": "Theseus, “The kinder we, to give them thanks for nothing.” (5.1)",
+       "short": "Theseus The kinder we"
+      },
+      {
+       "type": "moment",
+       "text": "Creon, “Banishment, or the shedding blood for blood.” ( Oedipus the King )",
+       "short": "Creon Banishment or the"
+      },
+      {
+       "type": "moment",
+       "text": "Oberon, “So shall all the couples three / Ever true in loving be;” (5.1)",
+       "short": "Oberon So shall all"
+      },
+      {
+       "type": "moment",
+       "text": "Hermia, “Henceforth be never number’d among men!” (3.2)",
+       "short": "Hermia Henceforth be never"
+      },
+      {
+       "type": "moment",
+       "text": "Oedipus, “Forth from thy borders thrust me with all speed;” ( Oedipus the King )",
+       "short": "Oedipus Forth from thy"
+      },
+      {
+       "type": "moment",
+       "text": "Puck, “If you pardon, we will mend.” (5.1)",
+       "short": "Puck If you pardon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-writers-desk.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "Waste on Purpose",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Tells what we can already see or know"
+      },
+      {
+       "type": "sign",
+       "label": "Says it again"
+      },
+      {
+       "type": "moment",
+       "text": "“This man is Pyramus, if you would know;”",
+       "short": "This man is Pyramus"
+      },
+      {
+       "type": "moment",
+       "text": "“O night, O night, alack, alack, alack,”",
+       "short": "O night O night"
+      },
+      {
+       "type": "moment",
+       "text": "“I am to entreat you, request you, and desire you,”",
+       "short": "I am to entreat"
+      },
+      {
+       "type": "moment",
+       "text": "“O night, which ever art when day is not!”",
+       "short": "O night which ever"
+      },
+      {
+       "type": "moment",
+       "text": "“this thorn-bush my thorn-bush; and this dog my dog”",
+       "short": "this thorn bush my"
+      },
+      {
+       "type": "moment",
+       "text": "“Now die, die, die, die, die.”",
+       "short": "Now die die die"
+      }
+     ]
+    },
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Something that shortens"
+      },
+      {
+       "type": "sign",
+       "label": "Bold, even rude"
+      },
+      {
+       "type": "sign",
+       "label": "Planned ahead"
+      },
+      {
+       "type": "sign",
+       "label": "A formal ceremony"
+      },
+      {
+       "type": "sign",
+       "label": "Tiresome because too long or dull"
+      },
+      {
+       "type": "sign",
+       "label": "Courage in danger"
+      },
+      {
+       "type": "moment",
+       "text": "valour",
+       "short": "valour"
+      },
+      {
+       "type": "moment",
+       "text": "tedious",
+       "short": "tedious"
+      },
+      {
+       "type": "moment",
+       "text": "solemnity",
+       "short": "solemnity"
+      },
+      {
+       "type": "moment",
+       "text": "audacious",
+       "short": "audacious"
+      },
+      {
+       "type": "moment",
+       "text": "abridgment",
+       "short": "abridgment"
+      },
+      {
+       "type": "moment",
+       "text": "premeditated",
+       "short": "premeditated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-order-restored.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Order Restored or a Dream?",
+   "activities": [
+    {
+     "name": "Real or Dream?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Points to a real order"
+      },
+      {
+       "type": "sign",
+       "label": "Points to a dream"
+      },
+      {
+       "type": "moment",
+       "text": "Demetrius “That yet we sleep, we dream.” (4.1)",
+       "short": "Demetrius That yet we"
+      },
+      {
+       "type": "moment",
+       "text": "Hippolyta “And grows to something of great constancy;” (5.1)",
+       "short": "Hippolyta And grows to"
+      },
+      {
+       "type": "moment",
+       "text": "Bottom “I have had a most rare vision.” (4.1)",
+       "short": "Bottom I have had"
+      },
+      {
+       "type": "moment",
+       "text": "Theseus “Here come the lovers, full of joy and mirth.” (5.1)",
+       "short": "Theseus Here come the"
+      },
+      {
+       "type": "moment",
+       "text": "Hermia “Methinks I see these things with parted eye,” (4.1)",
+       "short": "Hermia Methinks I see"
+      },
+      {
+       "type": "moment",
+       "text": "Oberon “So shall all the couples three / Ever true in loving be;” (5.1)",
+       "short": "Oberon So shall all"
+      }
+     ],
+     "folder": "Real or Dream"
+    }
+   ]
+  },
+  {
+   "page": "proj-lesson1-the-directors-program.html",
+   "week": 10,
+   "lesson": 1,
+   "title": "The Director’s Program",
+   "activities": [
+    {
+     "name": "Use It",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Agrees"
+      },
+      {
+       "type": "sign",
+       "label": "Takes it further"
+      },
+      {
+       "type": "sign",
+       "label": "Pushes against"
+      },
+      {
+       "type": "moment",
+       "text": "The law never bends: Egeus loses because Demetrius no longer wants Hermia.",
+       "short": "The law never bends"
+      },
+      {
+       "type": "moment",
+       "text": "The duke treats the law as fixed until the moment he wants it to move.",
+       "short": "The duke treats the"
+      },
+      {
+       "type": "moment",
+       "text": "The play asks whether a law that bends for one man is still a law at all.",
+       "short": "The play asks whether"
+      },
+      {
+       "type": "moment",
+       "text": "Theseus keeps the law. He only waits until no one is left to claim it.",
+       "short": "Theseus keeps the law"
+      },
+      {
+       "type": "moment",
+       "text": "Hermia goes free only because a ruler chooses to free her.",
+       "short": "Hermia goes free only"
+      },
+      {
+       "type": "moment",
+       "text": "If the law bends for the duke, the happy ending depends on who holds power.",
+       "short": "If the law bends"
+      }
+     ]
+    }
+   ],
+   "heading": "Project",
+   "folder": "Project/Lesson 1 - The Director’s Program"
+  },
+  {
+   "page": "proj-lesson2-opening-night.html",
+   "week": 10,
+   "lesson": 2,
+   "title": "Opening Night",
+   "activities": [
+    {
+     "name": "Can a Cast Act on It?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A cast can act on it"
+      },
+      {
+       "type": "sign",
+       "label": "Too vague to act on"
+      },
+      {
+       "type": "moment",
+       "text": "Egeus, stop before the word “death”. Count two. Then look at Theseus.",
+       "short": "Egeus stop before the"
+      },
+      {
+       "type": "moment",
+       "text": "Make it more dramatic.",
+       "short": "Make it more dramatic"
+      },
+      {
+       "type": "moment",
+       "text": "Egeus, cross to Lysander on “Stand forth, Lysander”.",
+       "short": "Egeus cross to Lysander"
+      },
+      {
+       "type": "moment",
+       "text": "Hermia, show that you are scared.",
+       "short": "Hermia show that you"
+      },
+      {
+       "type": "moment",
+       "text": "Lysander, speak almost under your breath on “Steal forth thy father’s house tomorrow night”.",
+       "short": "Lysander speak almost under"
+      },
+      {
+       "type": "moment",
+       "text": "Let the scene breathe.",
+       "short": "Let the scene breathe"
+      }
+     ],
+     "folder": "Can a Cast Act on It"
+    }
+   ],
+   "heading": "Project",
+   "folder": "Project/Lesson 2 - Opening Night"
+  }
+ ]
+}
