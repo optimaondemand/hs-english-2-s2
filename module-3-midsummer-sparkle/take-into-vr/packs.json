@@ -98,34 +98,40 @@
        "label": "The lion"
       },
       {
-       "type": "moment",
-       "text": "Nick Bottom, the weaver",
-       "short": "Nick Bottom the weaver"
+       "type": "picture",
+       "img": "w1l2-bottom",
+       "label": "Nick Bottom, the weaver",
+       "caption": "AI-generated image"
       },
       {
-       "type": "moment",
-       "text": "Francis Flute, the bellows-mender",
-       "short": "Francis Flute the bellows"
+       "type": "picture",
+       "img": "w1l2-flute",
+       "label": "Francis Flute, the bellows-mender",
+       "caption": "AI-generated image"
       },
       {
-       "type": "moment",
-       "text": "Robin Starveling, the tailor",
-       "short": "Robin Starveling the tailor"
+       "type": "picture",
+       "img": "w1l2-starveling",
+       "label": "Robin Starveling, the tailor",
+       "caption": "AI-generated image"
       },
       {
-       "type": "moment",
-       "text": "Tom Snout, the tinker",
-       "short": "Tom Snout the tinker"
+       "type": "picture",
+       "img": "w1l2-snout",
+       "label": "Tom Snout, the tinker",
+       "caption": "AI-generated image"
       },
       {
-       "type": "moment",
-       "text": "Peter Quince, who runs the company",
-       "short": "Peter Quince who runs"
+       "type": "picture",
+       "img": "w1l2-quince",
+       "label": "Peter Quince, who runs the company",
+       "caption": "AI-generated image"
       },
       {
-       "type": "moment",
-       "text": "Snug, the joiner",
-       "short": "Snug the joiner"
+       "type": "picture",
+       "img": "w1l2-snug",
+       "label": "Snug, the joiner",
+       "caption": "AI-generated image"
       }
      ]
     },
@@ -360,28 +366,40 @@
      "name": "From Quarrel to Flood",
      "cards": [
       {
-       "type": "sign",
-       "label": "The sea"
+       "type": "picture",
+       "img": "w2-act-sea",
+       "label": "The sea",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "The rivers"
+       "type": "picture",
+       "img": "w2-act-river",
+       "label": "The rivers",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "The field"
+       "type": "picture",
+       "img": "w2-act-field",
+       "label": "The field",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "The fold"
+       "type": "picture",
+       "img": "w2-act-fold",
+       "label": "The fold",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "The village green"
+       "type": "picture",
+       "img": "w2-act-green",
+       "label": "The village green",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "The seasons"
+       "type": "picture",
+       "img": "w2-act-year",
+       "label": "The seasons",
+       "caption": "AI-generated image"
       },
       {
        "type": "moment",
@@ -845,20 +863,28 @@
      "name": "Who Loves Whom Now?",
      "cards": [
       {
-       "type": "sign",
-       "label": "Lysander"
+       "type": "picture",
+       "img": "w3-act-lysander",
+       "label": "Lysander",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "Helena"
+       "type": "picture",
+       "img": "w3-act-helena",
+       "label": "Helena",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "Hermia"
+       "type": "picture",
+       "img": "w3-act-hermia",
+       "label": "Hermia",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "Demetrius"
+       "type": "picture",
+       "img": "w3-act-demetrius",
+       "label": "Demetrius",
+       "caption": "AI-generated image"
       },
       {
        "type": "moment",
@@ -1330,16 +1356,22 @@
      "name": "Where the Stories Touch",
      "cards": [
       {
-       "type": "sign",
-       "label": "Lovers kept apart, who meet in secret"
+       "type": "picture",
+       "img": "w4-act-apart",
+       "label": "Lovers kept apart, who meet in secret",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "A father with a say in the story"
+       "type": "picture",
+       "img": "w4-act-father",
+       "label": "A father with a say in the story",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "The Duke’s power over ordinary lives"
+       "type": "picture",
+       "img": "w4-act-duke",
+       "label": "The Duke’s power over ordinary lives",
+       "caption": "AI-generated image"
       },
       {
        "type": "moment",
@@ -1385,12 +1417,16 @@
      "name": "Who Saw the Night?",
      "cards": [
       {
-       "type": "sign",
-       "label": "In the wood at night"
+       "type": "picture",
+       "img": "w5-act-night",
+       "label": "In the wood at night",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "In the wood only at dawn"
+       "type": "picture",
+       "img": "w5-act-dawn",
+       "label": "In the wood only at dawn",
+       "caption": "AI-generated image"
       },
       {
        "type": "moment",
@@ -1526,16 +1562,6 @@
    "lesson": 2,
    "title": "Pyramus and Thisbe Performed",
    "activities": [
-    {
-     "name": "The Story They Chose",
-     "cards": [
-      {
-       "type": "picture",
-       "img": "ovid_veil",
-       "label": "AI-generated image"
-      }
-     ]
-    },
     {
      "name": "From Ovid to the Stage",
      "cards": [
@@ -1816,16 +1842,22 @@
      "name": "Who Hears It?",
      "cards": [
       {
-       "type": "sign",
-       "label": "You, the audience"
+       "type": "picture",
+       "img": "w6-act-audience",
+       "label": "You, the audience",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "The court of Athens"
+       "type": "picture",
+       "img": "w6-act-court",
+       "label": "The court of Athens",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "The fairies"
+       "type": "picture",
+       "img": "w6-act-fairies",
+       "label": "The fairies",
+       "caption": "AI-generated image"
       },
       {
        "type": "moment",
@@ -2194,29 +2226,34 @@
        "label": "More than one action: split it"
       },
       {
-       "type": "moment",
-       "text": "Raise the lantern to the height of your head.",
-       "short": "Raise the lantern to"
+       "type": "picture",
+       "img": "w7-act-raise",
+       "label": "Raise the lantern to the height of your head.",
+       "caption": "AI-generated image"
       },
       {
-       "type": "moment",
-       "text": "Turn to the Duke, say your line, and wave the bush.",
-       "short": "Turn to the Duke"
+       "type": "picture",
+       "img": "w7-act-split",
+       "label": "Turn to the Duke, say your line, and wave the bush.",
+       "caption": "AI-generated image"
       },
       {
-       "type": "moment",
-       "text": "Enter from the brake with the lantern and the thorn-bush.",
-       "short": "Enter from the brake"
+       "type": "picture",
+       "img": "w7-act-enter",
+       "label": "Enter from the brake with the lantern and the thorn-bush.",
+       "caption": "AI-generated image"
       },
       {
-       "type": "moment",
-       "text": "Hold it there until Thisbe enters.",
-       "short": "Hold it there until"
+       "type": "picture",
+       "img": "w7-act-hold",
+       "label": "Hold it there until Thisbe enters.",
+       "caption": "AI-generated image"
       },
       {
-       "type": "moment",
-       "text": "Stop at the centre of the green plot.",
-       "short": "Stop at the centre"
+       "type": "picture",
+       "img": "w7-act-stop",
+       "label": "Stop at the centre of the green plot.",
+       "caption": "AI-generated image"
       }
      ]
     }
@@ -2334,6 +2371,63 @@
    ]
   },
   {
+   "page": "proj-lesson1-the-directors-program.html",
+   "week": 10,
+   "lesson": 1,
+   "title": "The Director’s Program",
+   "activities": [
+    {
+     "name": "Use It",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Agrees"
+      },
+      {
+       "type": "sign",
+       "label": "Takes it further"
+      },
+      {
+       "type": "sign",
+       "label": "Pushes against"
+      },
+      {
+       "type": "moment",
+       "text": "The law never bends: Egeus loses because Demetrius no longer wants Hermia.",
+       "short": "The law never bends"
+      },
+      {
+       "type": "moment",
+       "text": "The duke treats the law as fixed until the moment he wants it to move.",
+       "short": "The duke treats the"
+      },
+      {
+       "type": "moment",
+       "text": "The play asks whether a law that bends for one man is still a law at all.",
+       "short": "The play asks whether"
+      },
+      {
+       "type": "moment",
+       "text": "Theseus keeps the law. He only waits until no one is left to claim it.",
+       "short": "Theseus keeps the law"
+      },
+      {
+       "type": "moment",
+       "text": "Hermia goes free only because a ruler chooses to free her.",
+       "short": "Hermia goes free only"
+      },
+      {
+       "type": "moment",
+       "text": "If the law bends for the duke, the happy ending depends on who holds power.",
+       "short": "If the law bends"
+      }
+     ]
+    }
+   ],
+   "heading": "Project",
+   "folder": "Project/Lesson 1 - The Director’s Program"
+  },
+  {
    "page": "w8-lesson1-comedy-beside-tragedy.html",
    "week": 8,
    "lesson": 1,
@@ -2394,8 +2488,10 @@
      "name": "Waste on Purpose",
      "cards": [
       {
-       "type": "sign",
-       "label": "Tells what we can already see or know"
+       "type": "picture",
+       "img": "w8-act-sees",
+       "label": "Tells what we can already see or know",
+       "caption": "AI-generated image"
       },
       {
        "type": "sign",
@@ -2504,12 +2600,16 @@
      "name": "Real or Dream?",
      "cards": [
       {
-       "type": "sign",
-       "label": "Points to a real order"
+       "type": "picture",
+       "img": "w9-act-day",
+       "label": "Points to a real order",
+       "caption": "AI-generated image"
       },
       {
-       "type": "sign",
-       "label": "Points to a dream"
+       "type": "picture",
+       "img": "w9-act-night",
+       "label": "Points to a dream",
+       "caption": "AI-generated image"
       },
       {
        "type": "moment",
@@ -2545,63 +2645,6 @@
      "folder": "Real or Dream"
     }
    ]
-  },
-  {
-   "page": "proj-lesson1-the-directors-program.html",
-   "week": 10,
-   "lesson": 1,
-   "title": "The Director’s Program",
-   "activities": [
-    {
-     "name": "Use It",
-     "cards": [
-      {
-       "type": "sign",
-       "label": "Agrees"
-      },
-      {
-       "type": "sign",
-       "label": "Takes it further"
-      },
-      {
-       "type": "sign",
-       "label": "Pushes against"
-      },
-      {
-       "type": "moment",
-       "text": "The law never bends: Egeus loses because Demetrius no longer wants Hermia.",
-       "short": "The law never bends"
-      },
-      {
-       "type": "moment",
-       "text": "The duke treats the law as fixed until the moment he wants it to move.",
-       "short": "The duke treats the"
-      },
-      {
-       "type": "moment",
-       "text": "The play asks whether a law that bends for one man is still a law at all.",
-       "short": "The play asks whether"
-      },
-      {
-       "type": "moment",
-       "text": "Theseus keeps the law. He only waits until no one is left to claim it.",
-       "short": "Theseus keeps the law"
-      },
-      {
-       "type": "moment",
-       "text": "Hermia goes free only because a ruler chooses to free her.",
-       "short": "Hermia goes free only"
-      },
-      {
-       "type": "moment",
-       "text": "If the law bends for the duke, the happy ending depends on who holds power.",
-       "short": "If the law bends"
-      }
-     ]
-    }
-   ],
-   "heading": "Project",
-   "folder": "Project/Lesson 1 - The Director’s Program"
   },
   {
    "page": "proj-lesson2-opening-night.html",

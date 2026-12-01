@@ -175,7 +175,8 @@
       e.preventDefault();
       try { cv.setPointerCapture(e.pointerId); } catch(x){}
       pid = e.pointerId;
-      cur = { e: tool === 'erase' ? 1 : 0, w: tool === 'erase' ? 26 : 3, p: pos(e) };
+      var sw = LW / (cv.getBoundingClientRect().width || LW);   /* page units per screen pixel: a narrow window (phone) gets a thicker stroke */
+      cur = { e: tool === 'erase' ? 1 : 0, w: tool === 'erase' ? Math.max(26, 14 * sw) : Math.round(Math.max(3, 2.4 * sw) * 10) / 10, p: pos(e) };
       strokeTo(ictx, cv.width / LW, cur); compSoon();
     });
     cv.addEventListener('pointermove', function(e){

@@ -785,6 +785,11 @@ textarea.jbox.one{min-height:0}
 @media (max-width:600px){.p1-nr{grid-template-columns:minmax(0,1fr);gap:2px}}
 </style>
 
+<style>
+/* AI Prompt Lab / AI Disclosure (optima-ai-prompting): the course's two accents */
+#promptLab,#aiDisclosure{--terra:#8C5E12;--terra-f:#F6EFE2;--gold-d:#1F332B;--gold-f:#EDF2EE}
+</style>
+
 </head>
 <body>
 <header class="hero">
@@ -1468,6 +1473,359 @@ textarea.jbox.one{min-height:0}
     </div>
   </div>
 
+  <div class="sec ai-blk" data-obl-skip>
+<!-- OPTIMA PROMPT LAB: begin. Paste this whole block into the lesson. Edit only the JSON config. -->
+<section class="opl" id="promptLab" aria-label="Prompt Lab">
+<script type="application/json" id="promptLabConfig">
+{
+  "key": "eng2-q3-plab-v1",
+  "quarter": 3,
+  "mode": "project",
+  "title": "Test What Comes Back",
+  "lead": "Optional. Try an AI program on your Director's Program, then check every answer against the play.",
+  "project": "The Players' Company: your Director's Program. An AI program may test your thesis, ask the questions a theatergoer would ask, or point out where your evidence is thin. It may not choose your scene, write any part of your essay, design page or cast list, or supply quotations for you.",
+  "scenario": {
+    "title": "The situation",
+    "text": "A tenth grader is making a poster of moon lines for the class's reading of A Midsummer Night's Dream. The poster needs each line exactly as the play prints it, with the speaker and the act and scene."
+  },
+  "see": null,
+  "spot": null,
+  "study": {
+    "intro": "Here are three rounds, each with a real prompt and the output that came back. Read what changed in each prompt, then what changed in the answer.",
+    "rounds": [
+      {
+        "prompt": "Give me some quotes about the moon from A Midsummer Night's Dream.",
+        "output": "Moon quotes from A Midsummer Night's Dream. Source read: https://shakespeare.mit.edu/midsummer/full.html (HTTP 200, non-preapproved source, so quotes are kept short). The page text was truncated after Act III, Scene I, line \"Nay, you must name his name, and half his face must\". Everything in Acts I through the start of III Scene I below is verbatim from that text. Later acts are from a model-written summary of the rest of the page, not verbatim, so I have paraphrased them and marked them.\n\nVerbatim (Acts I-II)\n\nAct I, Scene I\n- Theseus: \"Another moon: but, O, methinks, how slow / This old moon wanes!\" (the wait until the wedding)\n- Hippolyta: \"And then the moon, like to a silver bow / New-bent in heaven, shall behold the night / Of our solemnities.\" (the new moon as a bow)\n- Egeus: \"Thou hast by moonlight at her window sung,\" (Lysander serenading Hermia)"
+      },
+      {
+        "change": "Round 1 named no reader, no purpose and no format, so a long list came back, and part of the list was marked as not checked. Round 2 names the reader and the purpose, and asks for four numbered lines with the speaker and the act and scene.",
+        "prompt": "I am a tenth grader making a poster of moon lines for my class's reading of A Midsummer Night's Dream. Give me four short quotations about the moon as a numbered list, each with the speaker and the act and scene.",
+        "output": "Four moon quotations from A Midsummer Night's Dream, from the verbatim text at https://shakespeare.mit.edu/midsummer/full.html:\n\n1. \"Another moon: but, O, methinks, how slow / This old moon wanes!\" (Theseus, Act 1, Scene 1)\n2. \"And then the moon, like to a silver bow / New-bent in heaven, shall behold the night\" (Hippolyta, Act 1, Scene 1)\n3. \"To-morrow night, when Phoebe doth behold / Her silver visage in the watery glass,\" (Lysander, Act 1, Scene 1)\n4. \"Ill met by moonlight, proud Titania.\" (Oberon, Act 2, Scene 1)"
+      },
+      {
+        "change": "Check round 2 against your own copy of the play: three of the four lines do not match it word for word. Our text reads \"Another moon; but oh, methinks,\" not \"Another moon: but, O, methinks,\" and \"New bent\" and \"Tomorrow\" are printed differently too. The answer copied another edition. Round 3 names the edition the class reads and asks the program to leave out any line it cannot confirm.",
+        "prompt": "I am a tenth grader making a poster of moon lines for my class's reading of A Midsummer Night's Dream. Our class reads the Project Gutenberg text of the play (ebook #1514). Give me four short quotations about the moon as a numbered list, each with the speaker and the act and scene. Copy the words exactly as they appear in that text, and leave out any line you cannot confirm there.",
+        "output": "I could not get the Project Gutenberg text, so I have no quotations I can confirm against ebook #1514.\n\nFailed fetch: https://www.gutenberg.org/cache/epub/1514/pg1514.txt returned HTTP 503 Service Unavailable with \"Retry-After: 21600\" (six hours). I did not retry, because the server's own retry window has not passed."
+      }
+    ],
+    "ask": "Round 3 returned no lines at all. Was that a better answer than round 2? What would you do next to get four exact lines for the poster?"
+  },
+  "build": true,
+  "rounds": 3,
+  "checks": [
+    "It is written for the audience I named.",
+    "It is in the format I asked for.",
+    "It stayed inside my constraints.",
+    "I checked one fact in it against the play or another source I trust.",
+    "I looked for statements it gives no support for, and marked any I found.",
+    "I confirmed or set aside every quotation, date, number and source it gave.",
+    "I looked for something my program needs that the answer left out.",
+    "I can say which parts I will use and which I will not."
+  ],
+  "verify": true,
+  "reflect": [
+    "What did you find in an answer that was wrong, unsupported or missing? How did you find it?",
+    "What did you keep from the answers, and what did you set aside?",
+    "Which part of your Director's Program has to be your own thinking? What makes it so?"
+  ]
+}
+</script>
+<div class="opl-root"></div>
+<noscript>This activity needs JavaScript turned on.</noscript>
+</section>
+
+<style>
+.opl{
+  --opl-accent: var(--terra, #1F4E79);
+  --opl-accent-f: var(--terra-f, #E8EFF6);
+  --opl-accent2: var(--gold-d, #8F6516);
+  --opl-accent2-f: var(--gold-f, #FBF1DC);
+  --opl-ink: var(--ink, #1F1A15);
+  --opl-ink2: var(--ink2, #5B5148);
+  --opl-line: var(--line, #D9D3C7);
+  --opl-card: var(--card, #FFFFFF);
+  --opl-ok: #2E7D4F; --opl-ok-f: #E5F3EA; --opl-bad: #B3261E; --opl-bad-f: #FBE7E5;
+  box-sizing:border-box; max-width:860px; margin:32px auto; padding:0; color:var(--opl-ink);
+  font:17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; text-align:left;
+}
+.opl *, .opl *::before, .opl *::after{box-sizing:border-box}
+.opl button, .opl select, .opl input, .opl textarea{text-transform:none; letter-spacing:normal; font-family:inherit; line-height:1.4}
+.opl h2, .opl h3{text-transform:none; letter-spacing:normal; text-align:left}
+.opl-shell{background:var(--opl-card); border:1px solid var(--opl-line); border-top:5px solid var(--opl-accent); border-radius:12px; overflow:hidden}
+.opl-head{padding:20px 24px 14px}
+.opl-kicker{display:flex; gap:10px; align-items:center; flex-wrap:wrap; font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--opl-accent)}
+.opl-opt{background:var(--opl-accent2-f); color:var(--opl-accent2); border:1px solid var(--opl-accent2); border-radius:999px; padding:2px 10px; letter-spacing:.06em}
+.opl .opl-head h2{margin:6px 0 4px; font-size:26px; line-height:1.2; color:var(--opl-ink); font-family:inherit}
+.opl-head p{margin:0; color:var(--opl-ink2)}
+.opl-tabs{display:flex; gap:0; overflow-x:auto; border-top:1px solid var(--opl-line); border-bottom:1px solid var(--opl-line); background:var(--opl-accent-f)}
+.opl-tab{flex:1 0 auto; appearance:none; border:0; background:none; padding:12px 14px; font:inherit; font-size:15px; font-weight:600; color:var(--opl-ink2); cursor:pointer; border-bottom:3px solid transparent; white-space:nowrap}
+.opl-tab[aria-selected="true"]{color:var(--opl-accent); border-bottom-color:var(--opl-accent); background:var(--opl-card)}
+.opl-tab .opl-n{display:inline-block; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:var(--opl-card); border:1px solid var(--opl-line); font-size:13px; margin-right:6px}
+.opl-tab.opl-done .opl-n{background:var(--opl-ok); border-color:var(--opl-ok); color:#fff}
+.opl-pane{padding:22px 24px 24px}
+.opl-pane[hidden]{display:none}
+.opl-pane h3{margin:0 0 6px; font-size:21px; font-family:inherit; color:var(--opl-ink)}
+.opl-pane > p{margin:0 0 14px}
+.opl-box{border:1px solid var(--opl-line); border-left:4px solid var(--opl-accent); border-radius:8px; padding:14px 16px; margin:14px 0; background:var(--opl-card)}
+.opl-box.opl-alt{border-left-color:var(--opl-accent2)}
+.opl-label{font-size:13px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--opl-ink2); margin:0 0 6px}
+.opl-prompt{font-family:ui-monospace, SFMono-Regular, Consolas, monospace; font-size:15.5px; background:var(--opl-accent-f); border-radius:6px; padding:10px 12px; margin:0; white-space:pre-wrap}
+.opl-out{background:#F5F4F1; border-radius:6px; padding:10px 12px; margin:0; white-space:pre-wrap; font-size:16px}
+.opl-parts{list-style:none; margin:0; padding:0; display:grid; gap:6px}
+.opl-parts li{display:grid; grid-template-columns:124px 1fr; gap:10px; align-items:start; background:var(--opl-accent-f); border-radius:6px; padding:8px 10px}
+.opl-chip{display:inline-block; font-size:12.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--opl-accent2); background:var(--opl-accent2-f); border:1px solid var(--opl-accent2); border-radius:4px; padding:2px 6px; text-align:center}
+.opl-key{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px; margin:12px 0 4px; padding:0; list-style:none}
+.opl-key li{border:1px solid var(--opl-line); border-radius:8px; padding:8px 10px; font-size:15px}
+.opl-key b{display:block; color:var(--opl-accent)}
+.opl-field{margin:14px 0}
+.opl-field label, .opl-q{display:block; font-weight:600; margin:0 0 4px}
+.opl-help{display:block; font-weight:400; color:var(--opl-ink2); font-size:15.5px}
+.opl textarea, .opl input[type=text], .opl select{width:100%; font:inherit; color:var(--opl-ink); background:#fff; border:1px solid #9A9288; border-radius:6px; padding:9px 11px}
+.opl textarea{min-height:84px; resize:vertical}
+.opl textarea.opl-tall{min-height:150px}
+.opl textarea:focus, .opl input:focus, .opl select:focus, .opl button:focus-visible{outline:3px solid var(--opl-accent2); outline-offset:1px}
+.opl-row{display:grid; grid-template-columns:1fr 190px; gap:12px; align-items:center; padding:10px 0; border-bottom:1px solid var(--opl-line)}
+.opl-row:last-of-type{border-bottom:0}
+.opl-fb{grid-column:1/-1; font-size:15.5px; border-radius:6px; padding:6px 10px; margin:0}
+.opl-fb.ok{background:var(--opl-ok-f); color:var(--opl-ok)}
+.opl-fb.no{background:var(--opl-bad-f); color:var(--opl-bad)}
+.opl-btns{display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:16px}
+.opl-btn{appearance:none; font:inherit; font-weight:600; border-radius:8px; padding:10px 16px; cursor:pointer; border:2px solid var(--opl-accent); background:var(--opl-accent); color:#fff}
+.opl-btn.opl-ghost{background:var(--opl-card); color:var(--opl-accent)}
+.opl-btn.opl-quiet{border-color:var(--opl-line); background:var(--opl-card); color:var(--opl-ink2); font-weight:500}
+.opl-note{font-size:15.5px; color:var(--opl-ink2); margin:8px 0 0}
+.opl-saved{font-size:14px; color:var(--opl-ok); margin-left:auto; min-height:1em}
+.opl-meter{font-size:15px; font-weight:600; color:var(--opl-accent2)}
+.opl-round{border:1px solid var(--opl-line); border-radius:10px; margin:16px 0; overflow:hidden}
+.opl-round > header{background:var(--opl-accent-f); padding:8px 14px; font-weight:700; color:var(--opl-accent)}
+.opl-round > div{padding:4px 14px 14px}
+.opl-checks{list-style:none; padding:0; margin:6px 0 0; display:grid; gap:6px}
+.opl-checks label{display:flex; gap:10px; align-items:flex-start; font-weight:400}
+.opl-checks input{width:20px; height:20px; margin-top:3px; flex:none}
+.opl-copy{width:100%; min-height:200px; font-family:ui-monospace, Consolas, monospace; font-size:14px}
+@media (max-width:600px){
+  .opl-head, .opl-pane{padding-left:16px; padding-right:16px}
+  .opl-row{grid-template-columns:1fr}
+  .opl-parts li{grid-template-columns:1fr}
+}
+@media print{ .opl-tabs, .opl-btns{display:none} .opl-pane[hidden]{display:block} }
+</style>
+
+<script>
+(function(){
+  var host = document.getElementById('promptLab'); if(!host) return;
+  var C; try{ C = JSON.parse(document.getElementById('promptLabConfig').textContent); }catch(e){ host.querySelector('.opl-root').textContent = 'Prompt Lab config error: ' + e.message; return; }
+  var root = host.querySelector('.opl-root');
+  var PARTS = {
+    audience:   ['Audience',    'Who is the answer for?'],
+    purpose:    ['Purpose',     'What should the answer help you do?'],
+    context:    ['Context',     'What does the AI need to know first?'],
+    format:     ['Format',      'What shape should the answer take?'],
+    constraints:['Constraints', 'What are the limits?']
+  };
+  var ORDER = ['audience','purpose','context','format','constraints'];
+  var S = {}; try{ S = JSON.parse(localStorage.getItem(C.key) || '{}') || {}; }catch(e){}
+  var rounds = Math.max(0, C.rounds || 0);
+  var savedEl;
+
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function save(){ try{ localStorage.setItem(C.key, JSON.stringify(S)); if(savedEl){ savedEl.textContent = 'Saved'; clearTimeout(save.t); save.t = setTimeout(function(){ savedEl.textContent = ''; }, 1500); } }catch(e){} marks(); }
+  function ta(id, label, help, cls){ return '<div class="opl-field"><label for="opl-'+id+'">'+esc(label)+(help ? '<span class="opl-help">'+esc(help)+'</span>' : '')+'</label><textarea id="opl-'+id+'" data-k="'+id+'" class="'+(cls||'')+'">'+esc(S[id])+'</textarea></div>'; }
+  function tx(id, label, help){ return '<div class="opl-field"><label for="opl-'+id+'">'+esc(label)+(help ? '<span class="opl-help">'+esc(help)+'</span>' : '')+'</label><input type="text" id="opl-'+id+'" data-k="'+id+'" value="'+esc(S[id])+'"></div>'; }
+  function built(){ return ORDER.map(function(p){ return (S['b_'+p] || '').trim(); }).filter(Boolean).join('\n'); }
+
+  /* ---------- stages ---------- */
+  var stages = [];
+  if(C.see) stages.push(['see', 'See it']);
+  if(C.spot && C.spot.lines && C.spot.lines.length) stages.push(['spot', 'Spot the parts']);
+  if(C.study) stages.push(['study', 'Watch a revision']);
+  if(C.build) stages.push(['build', 'Build']);
+  if(rounds) stages.push(['try', rounds > 1 ? 'Try and revise' : 'Try it']);
+  if(C.reflect && C.reflect.length) stages.push(['reflect', 'Reflect']);
+  stages.push(['keep', 'Keep it']);
+
+  function scenarioBox(){
+    if(C.mode === 'project') return '<div class="opl-box opl-alt"><p class="opl-label">Your project</p><p style="margin:0">'+esc(C.project)+'</p></div>';
+    return C.scenario ? '<div class="opl-box opl-alt"><p class="opl-label">'+esc(C.scenario.title || 'The situation')+'</p><p style="margin:0">'+esc(C.scenario.text)+'</p></div>' : '';
+  }
+  function warmup(){ return C.scenario && C.scenario.text ? '<div class="opl-box opl-alt"><p class="opl-label">'+esc(C.scenario.title || 'The situation')+'</p><p style="margin:0">'+esc(C.scenario.text)+'</p></div>' : ''; }
+  function keyStrip(){ return '<ul class="opl-key">'+ORDER.map(function(p){ return '<li><b>'+PARTS[p][0]+'</b>'+PARTS[p][1]+'</li>'; }).join('')+'</ul>'; }
+  function promptView(ex){
+    if(ex.parts) return '<ul class="opl-parts">'+ex.parts.map(function(r){ return '<li><span class="opl-chip">'+esc((PARTS[r[0]]||[r[0]])[0])+'</span><span>'+esc(r[1])+'</span></li>'; }).join('')+'</ul>';
+    return '<p class="opl-prompt">'+esc(ex.prompt)+'</p>';
+  }
+
+  var R = {
+    see: function(){
+      var h = '<h3>See it</h3><p>A prompt is what you type to an AI program. A useful prompt answers five questions.</p>'+keyStrip()+scenarioBox();
+      (C.see.examples||[]).forEach(function(ex, i){
+        h += '<div class="opl-box'+(i%2 ? '' : ' opl-alt')+'"><p class="opl-label">'+esc(ex.label)+'</p>'+promptView(ex)+'<p class="opl-label" style="margin-top:12px">What came back</p><p class="opl-out">'+esc(ex.output)+'</p></div>';
+      });
+      if(C.see.ask) h += ta('see_ask', C.see.ask);
+      return h;
+    },
+    spot: function(){
+      var h = '<h3>Spot the parts</h3><p>'+esc(C.spot.intro || 'Each line is one piece of a prompt. Choose the job it does.')+'</p>'+scenarioBox()+'<div>';
+      C.spot.lines.forEach(function(l, i){
+        h += '<div class="opl-row"><div class="opl-prompt">'+esc(l.text)+'</div><select data-k="s_'+i+'" aria-label="Part for line '+(i+1)+'"><option value="">Choose a part</option>'+ORDER.map(function(p){ return '<option value="'+p+'"'+(S['s_'+i]===p?' selected':'')+'>'+PARTS[p][0]+'</option>'; }).join('')+'</select><p class="opl-fb" data-fb="'+i+'" hidden></p></div>';
+      });
+      return h+'</div><div class="opl-btns"><button type="button" class="opl-btn opl-ghost" data-act="check">Check my choices</button><button type="button" class="opl-btn opl-quiet" data-act="resetspot">Reset</button><span class="opl-meter" data-spotscore></span></div>';
+    },
+    study: function(){
+      var st = C.study, h = '<h3>Watch a revision</h3><p>'+esc(st.intro || 'One prompt, revised twice. Read each round and what came back.')+'</p>'+warmup();
+      st.rounds.forEach(function(r, i){
+        h += '<div class="opl-round"><header>Round '+(i+1)+'</header><div>'+(r.change ? '<p class="opl-note"><b>What changed:</b> '+esc(r.change)+'</p>' : '')+'<p class="opl-label" style="margin-top:10px">Prompt</p><p class="opl-prompt">'+esc(r.prompt)+'</p><p class="opl-label" style="margin-top:10px">What came back</p><p class="opl-out">'+esc(r.output)+'</p></div></div>';
+      });
+      return h + ta('study_ask', st.ask || 'Which change made the biggest difference to the answer? Point to the words that show it.');
+    },
+    build: function(){
+      var h = '<h3>Build</h3><p>Write one or two sentences for each part. Your prompt appears below as you type.</p>'+(C.see ? '' : keyStrip())+scenarioBox();
+      ORDER.forEach(function(p){ h += ta('b_'+p, PARTS[p][0], PARTS[p][1]); });
+      return h+'<div class="opl-box"><p class="opl-label">Your prompt <span class="opl-meter" data-meter></span></p><p class="opl-prompt" data-built></p></div><div class="opl-btns"><button type="button" class="opl-btn opl-ghost" data-act="copy">Copy my prompt</button><span class="opl-note" data-copied></span></div>';
+    },
+    try: function(){
+      var h = '<h3>'+(rounds > 1 ? 'Try and revise' : 'Try it')+'</h3><p>This step is optional. Use an AI program your school and your family have approved. Leave out names, addresses and anything private.</p>';
+      if(C.study) h += '<p class="opl-note">No AI program? Skip to Reflect and answer from the revision you just read.</p>';
+      else h += '<p class="opl-note">No AI program? Skip to Reflect and answer from the examples in See it.</p>';
+      h += scenarioBox()+tx('tool', 'AI program', 'The name and version shown in the program.');
+      for(var i=1;i<=rounds;i++){
+        h += '<div class="opl-round"><header>Round '+i+(rounds > 1 ? ' of '+rounds : '')+'</header><div>';
+        if(i > 1) h += ta('r'+i+'_change', 'What I changed, and why', 'Name the part you changed: audience, purpose, context, format or constraints.');
+        h += ta('r'+i+'_prompt', 'My prompt', i === 1 ? 'Type it, or bring in the prompt you built.' : 'Paste the revised prompt you sent.', 'opl-tall');
+        if(i === 1 && C.build) h += '<div class="opl-btns" style="margin-top:0"><button type="button" class="opl-btn opl-quiet" data-act="usebuilt">Bring in the prompt I built</button></div>';
+        h += ta('r'+i+'_output', 'What came back', 'Paste the answer exactly as the program gave it.', 'opl-tall');
+        if(C.checks && C.checks.length){
+          h += '<p class="opl-q" style="margin-top:12px">Check the answer</p><ul class="opl-checks">'+C.checks.map(function(c, j){ var k = 'r'+i+'_c'+j; return '<li><label><input type="checkbox" data-k="'+k+'"'+(S[k] ? ' checked' : '')+'><span>'+esc(c)+'</span></label></li>'; }).join('')+'</ul>';
+        }
+        if(C.verify) h += ta('r'+i+'_verify', 'One fact I checked, and where I checked it', 'Use a course reading or another source you trust. Say whether the answer was right.');
+        h += '</div></div>';
+      }
+      return h;
+    },
+    reflect: function(){
+      var h = '<h3>Reflect</h3>';
+      if(rounds > 1){
+        h += '<div class="opl-field"><label for="opl-best">Which round gave the most useful answer?</label><select id="opl-best" data-k="best"><option value="">Choose a round</option>';
+        for(var i=1;i<=rounds;i++) h += '<option value="'+i+'"'+(String(S.best)===String(i)?' selected':'')+'>Round '+i+'</option>';
+        h += '</select></div>';
+      }
+      C.reflect.forEach(function(q, i){ h += ta('f_'+i, q); });
+      return h;
+    },
+    keep: function(){
+      return '<h3>Keep it</h3><p>Everything you typed is saved on this device. Download a copy for your notebook.</p><div class="opl-btns"><button type="button" class="opl-btn" data-act="pdf">Download my Prompt Lab</button><button type="button" class="opl-btn opl-quiet" data-act="reset">Clear my answers</button></div><div data-keepout></div>';
+    }
+  };
+
+  /* ---------- shell ---------- */
+  var html = '<div class="opl-shell"><div class="opl-head"><div class="opl-kicker"><span>AI Prompt Lab</span><span class="opl-opt">Optional</span><span class="opl-saved" aria-live="polite"></span></div><h2>'+esc(C.title || 'Prompt Lab')+'</h2>'+(C.lead ? '<p>'+esc(C.lead)+'</p>' : '')+'</div><div class="opl-tabs" role="tablist">';
+  stages.forEach(function(s, i){ html += '<button type="button" class="opl-tab" role="tab" id="opl-t-'+s[0]+'" aria-controls="opl-p-'+s[0]+'" aria-selected="'+(i===0)+'" data-tab="'+s[0]+'"><span class="opl-n">'+(i+1)+'</span>'+s[1]+'</button>'; });
+  html += '</div>';
+  stages.forEach(function(s, i){
+    html += '<div class="opl-pane" role="tabpanel" id="opl-p-'+s[0]+'" aria-labelledby="opl-t-'+s[0]+'"'+(i ? ' hidden' : '')+'>'+R[s[0]]();
+    if(i < stages.length-1) html += '<div class="opl-btns"><button type="button" class="opl-btn" data-go="'+stages[i+1][0]+'">Continue to '+stages[i+1][1]+'</button></div>';
+    html += '</div>';
+  });
+  root.innerHTML = html + '</div>';
+  savedEl = root.querySelector('.opl-saved');
+
+  function go(id){
+    stages.forEach(function(s){
+      root.querySelector('#opl-t-'+s[0]).setAttribute('aria-selected', s[0]===id);
+      root.querySelector('#opl-p-'+s[0]).hidden = s[0] !== id;
+    });
+    refresh();
+    var top = host.getBoundingClientRect().top; if(top < 0) host.scrollIntoView({block:'start'});
+  }
+  function refresh(){
+    var b = root.querySelector('[data-built]'); if(b){ b.textContent = built() || 'Your prompt will appear here.'; }
+    var m = root.querySelector('[data-meter]'); if(m){ m.textContent = ORDER.filter(function(p){ return (S['b_'+p]||'').trim(); }).length + ' of 5 parts'; }
+  }
+  function has(keys){ return keys.every(function(k){ return String(S[k] == null ? '' : S[k]).trim(); }); }
+  function marks(){
+    var done = {
+      see: !C.see || !C.see.ask || has(['see_ask']),
+      spot: !!S.spot_ok,
+      study: has(['study_ask']),
+      build: has(ORDER.map(function(p){ return 'b_'+p; })),
+      try: rounds > 0 && has(Array.apply(null, Array(rounds)).map(function(_, i){ return 'r'+(i+1)+'_prompt'; })),
+      reflect: !!C.reflect && has(C.reflect.map(function(_, i){ return 'f_'+i; })),
+      keep: false
+    };
+    stages.forEach(function(s){ root.querySelector('#opl-t-'+s[0]).classList.toggle('opl-done', !!done[s[0]]); });
+  }
+  function checkSpot(){
+    var right = 0, n = C.spot.lines.length;
+    C.spot.lines.forEach(function(l, i){
+      var fb = root.querySelector('[data-fb="'+i+'"]'), v = S['s_'+i];
+      fb.hidden = false;
+      if(!v){ fb.className = 'opl-fb no'; fb.textContent = 'Choose a part for this line.'; }
+      else if(v === l.part){ right++; fb.className = 'opl-fb ok'; fb.textContent = 'Yes. ' + (l.why || ''); }
+      else { fb.className = 'opl-fb no'; fb.textContent = 'Not yet. ' + (l.hint || 'Read it again and ask what job this line does.'); }
+    });
+    root.querySelector('[data-spotscore]').textContent = right + ' of ' + n + ' matched';
+    S.spot_ok = right === n; save();
+  }
+
+  /* ---------- export ---------- */
+  function summary(){
+    var rows = [];
+    function add(l, k){ var v = S[k]; if(v != null && String(v).trim()) rows.push([l, String(v)]); }
+    if(C.see && C.see.ask) add(C.see.ask, 'see_ask');
+    if(C.study) add((C.study.ask || 'Which change made the biggest difference?'), 'study_ask');
+    if(C.build){ var b = built(); if(b) rows.push(['The prompt I built', b]); }
+    add('AI program', 'tool');
+    for(var i=1;i<=rounds;i++){
+      add('Round '+i+': what I changed, and why', 'r'+i+'_change');
+      add('Round '+i+': my prompt', 'r'+i+'_prompt');
+      add('Round '+i+': what came back', 'r'+i+'_output');
+      var ck = (C.checks||[]).filter(function(_, j){ return S['r'+i+'_c'+j]; });
+      if(ck.length) rows.push(['Round '+i+': checks I made', ck.join('\n')]);
+      add('Round '+i+': one fact I checked', 'r'+i+'_verify');
+    }
+    if(S.best) rows.push(['Most useful round', 'Round '+S.best]);
+    (C.reflect||[]).forEach(function(q, i){ add(q, 'f_'+i); });
+    return { title: (C.title || 'Prompt Lab'), project: C.project || '', quarter: C.quarter, program: S.tool || '', rows: rows, rounds: Array.apply(null, Array(rounds)).map(function(_, i){ return { prompt: S['r'+(i+1)+'_prompt'] || '', output: S['r'+(i+1)+'_output'] || '' }; }) };
+  }
+  function download(){
+    var s = summary(), body = '<h1>'+esc(s.title)+'</h1>'+(s.project ? '<p>'+esc(s.project)+'</p>' : '')+s.rows.map(function(r){ return '<h2>'+esc(r[0])+'</h2><p>'+esc(r[1])+'</p>'; }).join('');
+    var doc = '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>'+esc(s.title)+'</title><style>body{font:12pt/1.5 Georgia,serif;margin:1in;color:#111}h1{font-size:20pt;margin:0 0 4pt}h2{font-size:11pt;margin:14pt 0 2pt;text-transform:uppercase;letter-spacing:.05em;color:#444}p{margin:0;white-space:pre-wrap}</style></head><body>'+body+'</body></html>';
+    var w = null; try{ w = window.open('', '_blank'); }catch(e){}
+    var out = root.querySelector('[data-keepout]');
+    if(w && w.document){ w.document.open(); w.document.write(doc); w.document.close(); setTimeout(function(){ try{ w.focus(); w.print(); }catch(e){} }, 300); out.innerHTML = '<p class="opl-note">A print window opened. Choose Save as PDF.</p>'; }
+    else { out.innerHTML = '<p class="opl-note">The print window was blocked. Copy your work from this box instead.</p><textarea class="opl-copy" readonly></textarea>'; out.querySelector('textarea').value = s.title + '\n\n' + s.rows.map(function(r){ return r[0].toUpperCase() + '\n' + r[1]; }).join('\n\n'); }
+  }
+
+  /* ---------- events ---------- */
+  root.addEventListener('input', function(e){
+    var k = e.target.getAttribute && e.target.getAttribute('data-k'); if(!k) return;
+    S[k] = e.target.type === 'checkbox' ? e.target.checked : e.target.value;
+    if(k.indexOf('s_') === 0) S.spot_ok = false;
+    save(); refresh();
+  });
+  root.addEventListener('change', function(e){ if(e.target.tagName === 'SELECT' || e.target.type === 'checkbox'){ var k = e.target.getAttribute('data-k'); if(k){ S[k] = e.target.type === 'checkbox' ? e.target.checked : e.target.value; if(k.indexOf('s_') === 0) S.spot_ok = false; save(); } } });
+  root.addEventListener('click', function(e){
+    var t = e.target.closest('button'); if(!t) return;
+    if(t.dataset.tab) return go(t.dataset.tab);
+    if(t.dataset.go) return go(t.dataset.go);
+    var a = t.dataset.act;
+    if(a === 'check') checkSpot();
+    else if(a === 'resetspot'){ C.spot.lines.forEach(function(_, i){ delete S['s_'+i]; var sel = root.querySelector('[data-k="s_'+i+'"]'); sel.value = ''; root.querySelector('[data-fb="'+i+'"]').hidden = true; }); S.spot_ok = false; root.querySelector('[data-spotscore]').textContent = ''; save(); }
+    else if(a === 'copy'){ var txt = built(), n = root.querySelector('[data-copied]'); if(!txt){ n.textContent = 'Fill in at least one part first.'; return; } (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function(){ n.textContent = 'Copied.'; }, function(){ n.textContent = 'Select the prompt above and copy it.'; }); }
+    else if(a === 'usebuilt'){ var el = root.querySelector('[data-k="r1_prompt"]'); var bt = built(); if(bt){ el.value = bt; S.r1_prompt = bt; save(); } }
+    else if(a === 'pdf') download();
+    else if(a === 'reset'){ if(t.dataset.armed){ try{ localStorage.removeItem(C.key); }catch(e2){} location.reload(); } else { t.dataset.armed = '1'; t.textContent = 'Select again to clear everything'; setTimeout(function(){ delete t.dataset.armed; t.textContent = 'Clear my answers'; }, 4000); } }
+  });
+
+  refresh(); marks();
+  /* The host page's notebook or PDF can call this to include the lab. */
+  window.OptimaPromptLab = { summary: summary, key: C.key };
+})();
+</script>
+<!-- OPTIMA PROMPT LAB: end -->
+
+  </div>
+
   <div class="sec">
     <div class="sec-h"><span class="num">&#10003;</span><h2>This Lesson</h2></div>
     <div class="status" data-scope="lesson"></div>
@@ -1836,11 +2194,27 @@ function openPrint(file, heading, body){
   win.document.write(html); win.document.close();
   setTimeout(function(){ win.focus(); win.print(); }, 400);
 }
+/* AI Prompt Lab and AI Disclosure (optima-ai-prompting): their rows go at the end of the lesson PDF, so one file reaches
+   the teacher. The disclosure always prints (an unanswered one prints "AI use: Not answered"); the optional lab prints only
+   when the student wrote something in it. */
+function aiHtml(){
+  var h = '';
+  [['OptimaPromptLab', 'AI Prompt Lab', false], ['OptimaAIDisclosure', 'AI Disclosure', true]].forEach(function(b){
+    var o = window[b[0]], s = null;
+    if (!o || !o.summary) return;
+    try { s = o.summary(); } catch(e){ return; }
+    if (!s || !s.rows) return;
+    if (!b[2] && !s.rows.some(function(r){ return r[1] && String(r[1]).trim(); })) return;
+    h += '<h2>' + b[1] + '</h2>';
+    s.rows.forEach(function(r){ h += '<div class="q">' + esc(r[0]) + '</div><div class="a">' + esc(r[1] == null ? '' : r[1]) + '</div>'; });
+  });
+  return h;
+}
 function downloadLesson(){
   var L = CFG.lessons.filter(function(x){ return x.n === CFG.lesson; })[0] || { n: CFG.lesson, title: CFG.title };
   /* the lesson points from the traffic light, once, at the top (the teacher's one number) */
   var pts = window.OBL && OBL.pdf ? '<div class="pts">' + OBL.pdf.sections({ parts: ['points'] }) + '</div>' : '';
-  openPrint(studentFile((CFG.fileStem || ('MidsummerW' + CFG.week)) + '_L' + CFG.lesson), L.title, pts + lessonHtml(L));
+  openPrint(studentFile((CFG.fileStem || ('MidsummerW' + CFG.week)) + '_L' + CFG.lesson), L.title, pts + lessonHtml(L) + aiHtml());
 }
 function downloadWeek(){
   var rows = '';
@@ -2942,6 +3316,6 @@ renderStatus(); updateMarkSums();
 })();
 
 </script>
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1001340","tagged":"2026-11-30","frameworks":[{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"tx","state":"TX","label":"TEKS"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mde2","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson English Language Arts Standards"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"tn","state":"TN","label":"Tennessee Academic Standards"}],"item":[{"fw":"fl","code":"ELA.10.C.4.1","role":"assess"},{"fw":"mde","code":"W.9-10.7","role":"assess"},{"fw":"mde2","code":"W.10.7","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.WRIT.RBPK.1","role":"assess"},{"fw":"ar","code":"10.W.13.R","role":"assess"},{"fw":"mo","code":"9-10.W.1.A.a","role":"assess"},{"fw":"tn","code":"9-10.W.RBPK.7","role":"assess"},{"fw":"fl","code":"ELA.10.C.1.4","role":"assess"},{"fw":"tx","code":"110.37(c)(10)(B)","role":"assess"},{"fw":"mde","code":"W.9-10.2","role":"assess"},{"fw":"mde2","code":"W.10.2","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.WRIT.TTP.2","role":"assess"},{"fw":"ar","code":"10.W.2.S","role":"assess"},{"fw":"al","code":"9b","role":"assess"},{"fw":"tn","code":"9-10.W.TTP.2","role":"assess"},{"fw":"mde","code":"RL.9-10.7","role":"assess"},{"fw":"mde2","code":"RL.10.7","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.IKI.1","role":"assess"},{"fw":"ar","code":"10.RC.8.RL","role":"assess"},{"fw":"mo","code":"9-10.RL.3.A","role":"assess"},{"fw":"tn","code":"9-10.RL.IKI.7","role":"assess"},{"fw":"al","code":"6","role":"assess"},{"fw":"tx","code":"110.37(c)(6)(C)","role":"assess"},{"fw":"fl","code":"ELA.10.R.1.1","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(H)","role":"assess"},{"fw":"ar","code":"10.W.16.R","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.LANG.KL.1.1","role":"assess"},{"fw":"al","code":"25","role":"assess"},{"fw":"fl","code":"ELA.10.C.2.1","role":"assess"},{"fw":"tx","code":"110.37(c)(1)(B)","role":"assess"},{"fw":"mde2","code":"SL.10.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.SL.PKI.1","role":"assess"},{"fw":"ar","code":"10.CC.7.P","role":"assess"},{"fw":"mo","code":"9-10.SL.2.C","role":"assess"},{"fw":"al","code":"15","role":"assess"},{"fw":"tn","code":"9-10.SL.PKI.4","role":"assess"},{"fw":"tx","code":"110.37(c)(4)(H)","role":"assess"}],"blocks":{"what-you-make":{"hash":"872e1cb44676","tags":[{"fw":"fl","code":"ELA.10.C.1.4","role":"teach"},{"fw":"tx","code":"110.37(c)(10)(B)","role":"teach"},{"fw":"mde","code":"W.9-10.2","role":"teach"},{"fw":"mde2","code":"W.10.2","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.WRIT.TTP.2","role":"teach"},{"fw":"ar","code":"10.W.2.S","role":"teach"},{"fw":"al","code":"9b","role":"teach"},{"fw":"tn","code":"9-10.W.TTP.2","role":"teach"}]},"the-director-s-call":{"hash":"7144c687c170","tags":[{"fw":"fl","code":"ELA.10.C.2.1","role":"teach"},{"fw":"tx","code":"110.37(c)(1)(B)","role":"teach"},{"fw":"mde2","code":"SL.10.4","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.SL.PKI.1","role":"teach"},{"fw":"ar","code":"10.CC.7.P","role":"teach"},{"fw":"mo","code":"9-10.SL.2.C","role":"teach"},{"fw":"al","code":"15","role":"teach"},{"fw":"tn","code":"9-10.SL.PKI.4","role":"teach"},{"fw":"tx","code":"110.37(c)(11)(I)","role":"teach"}]},"the-five-rows":{"hash":"c577f3fbf177","tags":[{"fw":"fl","code":"ELA.10.R.1.1","role":"assess"},{"fw":"tx","code":"110.37(c)(6)(C)","role":"assess"},{"fw":"mde","code":"RL.9-10.7","role":"assess"},{"fw":"mde2","code":"RL.10.7","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.IKI.1","role":"assess"},{"fw":"ar","code":"10.RC.8.RL","role":"assess"},{"fw":"mo","code":"9-10.RL.3.A","role":"assess"},{"fw":"tn","code":"9-10.RL.IKI.7","role":"assess"},{"fw":"al","code":"6","role":"assess"},{"fw":"mde","code":"RL.9-10.4","role":"assess"},{"fw":"mde2","code":"RL.10.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.CS.1","role":"assess"},{"fw":"ar","code":"10.V.5","role":"assess"},{"fw":"mo","code":"9-10.RL.2.C","role":"assess"},{"fw":"al","code":"4","role":"assess"},{"fw":"tn","code":"9-10.RL.CS.4","role":"assess"}]},"evidence-and-explanation":{"hash":"3615a2e605a4","tags":[{"fw":"fl","code":"ELA.K12.EE.1.1","role":"assess"},{"fw":"tx","code":"110.37(c)(5)(C)","role":"assess"},{"fw":"mde","code":"RL.9-10.1","role":"assess"},{"fw":"mde2","code":"RL.10.1","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.KID.1","role":"assess"},{"fw":"ar","code":"10.RC.3.RF","role":"assess"},{"fw":"mo","code":"9-10.RL.1.A","role":"assess"},{"fw":"tn","code":"9-10.RL.KID.1","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(H)","role":"assess"},{"fw":"ar","code":"10.W.16.R","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.LANG.KL.1.1","role":"assess"},{"fw":"al","code":"25","role":"assess"},{"fw":"mde","code":"W.9-10.8","role":"assess"},{"fw":"mde2","code":"W.10.8","role":"assess"}]},"program-craft-and-publication-quality":{"hash":"4683a2cb0b3c","tags":[{"fw":"fl","code":"ELA.K12.EE.5.1","role":"assess"},{"fw":"tx","code":"110.37(c)(9)(E)","role":"assess"},{"fw":"ar","code":"10.W.12.P","role":"assess"},{"fw":"tx","code":"110.37(c)(9)(D)","role":"assess"},{"fw":"fl","code":"ELA.10.C.2.1","role":"assess"},{"fw":"tx","code":"110.37(c)(1)(B)","role":"assess"},{"fw":"mde2","code":"SL.10.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.SL.PKI.1","role":"assess"},{"fw":"ar","code":"10.CC.7.P","role":"assess"},{"fw":"mo","code":"9-10.SL.2.C","role":"assess"},{"fw":"al","code":"15","role":"assess"},{"fw":"tn","code":"9-10.SL.PKI.4","role":"assess"}]},"in-your-own-words":{"hash":"9143f1441ee0","tags":[{"fw":"tx","code":"110.37(c)(4)(I)","role":"practice"},{"fw":"fl","code":"ELA.10.R.1.1","role":"practice"}]},"why-this-scene":{"hash":"62f6c39499cd","tags":[{"fw":"fl","code":"ELA.K12.EE.1.1","role":"practice"},{"fw":"tx","code":"110.37(c)(5)(C)","role":"practice"},{"fw":"mde","code":"RL.9-10.1","role":"practice"},{"fw":"mde2","code":"RL.10.1","role":"practice"},{"fw":"dj","code":"DJ.ELA.10.RL.KID.1","role":"practice"},{"fw":"ar","code":"10.RC.3.RF","role":"practice"},{"fw":"mo","code":"9-10.RL.1.A","role":"practice"},{"fw":"tn","code":"9-10.RL.KID.1","role":"practice"}]},"evidence-log":{"hash":"ba8d4d76450b","tags":[{"fw":"fl","code":"ELA.K12.EE.1.1","role":"assess"},{"fw":"tx","code":"110.37(c)(5)(C)","role":"assess"},{"fw":"mde","code":"RL.9-10.1","role":"assess"},{"fw":"mde2","code":"RL.10.1","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.KID.1","role":"assess"},{"fw":"ar","code":"10.RC.3.RF","role":"assess"},{"fw":"mo","code":"9-10.RL.1.A","role":"assess"},{"fw":"tn","code":"9-10.RL.KID.1","role":"assess"},{"fw":"fl","code":"ELA.10.R.1.1","role":"assess"},{"fw":"tx","code":"110.37(c)(8)(F)","role":"assess"},{"fw":"mde","code":"RL.9-10.4","role":"assess"},{"fw":"mde2","code":"RL.10.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.CS.1","role":"assess"},{"fw":"ar","code":"10.V.5","role":"assess"},{"fw":"mo","code":"9-10.RL.2.C","role":"assess"},{"fw":"al","code":"4","role":"assess"},{"fw":"tn","code":"9-10.RL.CS.4","role":"assess"}]},"the-staging-comparison":{"hash":"e6db37cc4a44","tags":[{"fw":"mde","code":"RL.9-10.7","role":"assess"},{"fw":"mde2","code":"RL.10.7","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.IKI.1","role":"assess"},{"fw":"ar","code":"10.RC.8.RL","role":"assess"},{"fw":"mo","code":"9-10.RL.3.A","role":"assess"},{"fw":"tn","code":"9-10.RL.IKI.7","role":"assess"},{"fw":"al","code":"6","role":"assess"}]},"thesis-builder":{"hash":"893a4b38c817","tags":[{"fw":"tx","code":"110.37(c)(9)(A)","role":"practice"}]},"your-question":{"hash":"a05ca362ef47","tags":[{"fw":"tx","code":"110.37(c)(11)(A)","role":"assess"},{"fw":"fl","code":"ELA.10.C.4.1","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(C)","role":"assess"}]},"get-in":{"hash":"5ecf274cd8f3","tags":[{"fw":"tx","code":"110.37(c)(11)(E)","role":"practice"}]},"search":{"hash":"89d285e4f625","tags":[{"fw":"mde","code":"W.9-10.8","role":"teach"},{"fw":"mde2","code":"W.10.8","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.WRIT.RBPK.2","role":"teach"},{"fw":"ar","code":"10.W.14.R","role":"teach"},{"fw":"mo","code":"9-10.W.1.A.b","role":"teach"},{"fw":"al","code":"22","role":"teach"},{"fw":"tn","code":"9-10.W.RBPK.8","role":"teach"},{"fw":"tx","code":"110.37(c)(11)(E)","role":"teach"},{"fw":"tx","code":"110.37(c)(11)(B)","role":"assess"}]},"read-before-you-save":{"hash":"5f1e78433213","tags":[{"fw":"tx","code":"110.37(c)(11)(G)","role":"teach"},{"fw":"al","code":"21","role":"teach"},{"fw":"ar","code":"10.W.14.R","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.WRIT.RBPK.2","role":"teach"},{"fw":"mde","code":"W.9-10.8","role":"teach"},{"fw":"mde2","code":"W.10.8","role":"teach"},{"fw":"mo","code":"9-10.W.1.A.b","role":"teach"},{"fw":"tx","code":"110.37(c)(5)(J)","role":"practice"}]},"cite-it":{"hash":"c85a30ea8ac3","tags":[{"fw":"tx","code":"110.37(c)(11)(H)","role":"teach"},{"fw":"ar","code":"10.W.16.R","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.LANG.KL.1.1","role":"teach"},{"fw":"al","code":"25","role":"teach"},{"fw":"fl","code":"ELA.K12.EE.1.1","role":"teach"},{"fw":"mde","code":"W.9-10.8","role":"teach"},{"fw":"mde2","code":"W.10.8","role":"teach"},{"fw":"mo","code":"9-10.W.1.A.b","role":"teach"},{"fw":"ar","code":"10.W.15.R","role":"teach"},{"fw":"fl","code":"ELA.10.R.3.2","role":"practice"}]},"use-it":{"hash":"91e6be344931","tags":[{"fw":"tx","code":"110.37(c)(4)(H)","role":"practice"}]},"agrees":{"hash":"2c759a19262d","tags":[{"fw":"tx","code":"110.37(c)(4)(H)","role":"assess"},{"fw":"tx","code":"110.37(c)(5)(J)","role":"assess"},{"fw":"fl","code":"ELA.10.R.3.2","role":"assess"},{"fw":"ar","code":"10.W.15.R","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(D)","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(B)","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(F)","role":"assess"}]},"written-for-the-theatergoer":{"hash":"1df0f7cdd068","tags":[{"fw":"fl","code":"ELA.10.C.1.4","role":"teach"},{"fw":"tx","code":"110.37(c)(10)(B)","role":"teach"},{"fw":"mde","code":"W.9-10.2","role":"teach"},{"fw":"mde2","code":"W.10.2","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.WRIT.TTP.2","role":"teach"},{"fw":"ar","code":"10.W.2.S","role":"teach"},{"fw":"tn","code":"9-10.W.TTP.2","role":"teach"},{"fw":"fl","code":"ELA.K12.EE.1.1","role":"teach"},{"fw":"tx","code":"110.37(c)(5)(C)","role":"teach"},{"fw":"mde","code":"RL.9-10.1","role":"teach"},{"fw":"mde2","code":"RL.10.1","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.RL.KID.1","role":"teach"},{"fw":"ar","code":"10.RC.3.RF","role":"teach"},{"fw":"mo","code":"9-10.RL.1.A","role":"teach"},{"fw":"tn","code":"9-10.RL.KID.1","role":"teach"}]},"outline-under-the-essay-s-headings":{"hash":"9e36eba49726","tags":[{"fw":"tx","code":"110.37(c)(9)(A)","role":"practice"},{"fw":"ar","code":"10.W.5.P","role":"practice"},{"fw":"tx","code":"110.37(c)(6)(C)","role":"practice"},{"fw":"tx","code":"110.37(c)(11)(F)","role":"practice"},{"fw":"fl","code":"ELA.10.C.1.4","role":"practice"}]},"where-you-draft":{"hash":"8e86c782f440","tags":[{"fw":"fl","code":"ELA.10.C.5.2","role":"assess"},{"fw":"tx","code":"110.37(c)(9)(E)","role":"assess"},{"fw":"mde","code":"W.9-10.6","role":"assess"},{"fw":"mde2","code":"W.10.6","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.WRIT.PDW.3","role":"assess"},{"fw":"mo","code":"9-10.W.3.A.e","role":"assess"},{"fw":"al","code":"14","role":"assess"},{"fw":"tn","code":"9-10.W.PDW.6","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(H)","role":"assess"},{"fw":"ar","code":"10.W.16.R","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.LANG.KL.1.1","role":"assess"},{"fw":"al","code":"25","role":"assess"},{"fw":"fl","code":"ELA.K12.EE.1.1","role":"assess"}]}}}</script>
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1001340","tagged":"2026-12-01","frameworks":[{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"tx","state":"TX","label":"TEKS"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mde2","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson English Language Arts Standards"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"tn","state":"TN","label":"Tennessee Academic Standards"}],"item":[{"fw":"fl","code":"ELA.10.C.4.1","role":"assess"},{"fw":"mde","code":"W.9-10.7","role":"assess"},{"fw":"mde2","code":"W.10.7","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.WRIT.RBPK.1","role":"assess"},{"fw":"ar","code":"10.W.13.R","role":"assess"},{"fw":"mo","code":"9-10.W.1.A.a","role":"assess"},{"fw":"tn","code":"9-10.W.RBPK.7","role":"assess"},{"fw":"fl","code":"ELA.10.C.1.4","role":"assess"},{"fw":"tx","code":"110.37(c)(10)(B)","role":"assess"},{"fw":"mde","code":"W.9-10.2","role":"assess"},{"fw":"mde2","code":"W.10.2","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.WRIT.TTP.2","role":"assess"},{"fw":"ar","code":"10.W.2.S","role":"assess"},{"fw":"al","code":"9b","role":"assess"},{"fw":"tn","code":"9-10.W.TTP.2","role":"assess"},{"fw":"mde","code":"RL.9-10.7","role":"assess"},{"fw":"mde2","code":"RL.10.7","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.IKI.1","role":"assess"},{"fw":"ar","code":"10.RC.8.RL","role":"assess"},{"fw":"mo","code":"9-10.RL.3.A","role":"assess"},{"fw":"tn","code":"9-10.RL.IKI.7","role":"assess"},{"fw":"al","code":"6","role":"assess"},{"fw":"tx","code":"110.37(c)(6)(C)","role":"assess"},{"fw":"fl","code":"ELA.10.R.1.1","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(H)","role":"assess"},{"fw":"ar","code":"10.W.16.R","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.LANG.KL.1.1","role":"assess"},{"fw":"al","code":"25","role":"assess"},{"fw":"fl","code":"ELA.10.C.2.1","role":"assess"},{"fw":"tx","code":"110.37(c)(1)(B)","role":"assess"},{"fw":"mde2","code":"SL.10.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.SL.PKI.1","role":"assess"},{"fw":"ar","code":"10.CC.7.P","role":"assess"},{"fw":"mo","code":"9-10.SL.2.C","role":"assess"},{"fw":"al","code":"15","role":"assess"},{"fw":"tn","code":"9-10.SL.PKI.4","role":"assess"},{"fw":"tx","code":"110.37(c)(4)(H)","role":"assess"}],"blocks":{"what-you-make":{"hash":"872e1cb44676","tags":[{"fw":"fl","code":"ELA.10.C.1.4","role":"teach"},{"fw":"tx","code":"110.37(c)(10)(B)","role":"teach"},{"fw":"mde","code":"W.9-10.2","role":"teach"},{"fw":"mde2","code":"W.10.2","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.WRIT.TTP.2","role":"teach"},{"fw":"ar","code":"10.W.2.S","role":"teach"},{"fw":"al","code":"9b","role":"teach"},{"fw":"tn","code":"9-10.W.TTP.2","role":"teach"}]},"the-director-s-call":{"hash":"7144c687c170","tags":[{"fw":"fl","code":"ELA.10.C.2.1","role":"teach"},{"fw":"tx","code":"110.37(c)(1)(B)","role":"teach"},{"fw":"mde2","code":"SL.10.4","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.SL.PKI.1","role":"teach"},{"fw":"ar","code":"10.CC.7.P","role":"teach"},{"fw":"mo","code":"9-10.SL.2.C","role":"teach"},{"fw":"al","code":"15","role":"teach"},{"fw":"tn","code":"9-10.SL.PKI.4","role":"teach"},{"fw":"tx","code":"110.37(c)(11)(I)","role":"teach"}]},"the-five-rows":{"hash":"c577f3fbf177","tags":[{"fw":"fl","code":"ELA.10.R.1.1","role":"assess"},{"fw":"tx","code":"110.37(c)(6)(C)","role":"assess"},{"fw":"mde","code":"RL.9-10.7","role":"assess"},{"fw":"mde2","code":"RL.10.7","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.IKI.1","role":"assess"},{"fw":"ar","code":"10.RC.8.RL","role":"assess"},{"fw":"mo","code":"9-10.RL.3.A","role":"assess"},{"fw":"tn","code":"9-10.RL.IKI.7","role":"assess"},{"fw":"al","code":"6","role":"assess"},{"fw":"mde","code":"RL.9-10.4","role":"assess"},{"fw":"mde2","code":"RL.10.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.CS.1","role":"assess"},{"fw":"ar","code":"10.V.5","role":"assess"},{"fw":"mo","code":"9-10.RL.2.C","role":"assess"},{"fw":"al","code":"4","role":"assess"},{"fw":"tn","code":"9-10.RL.CS.4","role":"assess"}]},"evidence-and-explanation":{"hash":"3615a2e605a4","tags":[{"fw":"fl","code":"ELA.K12.EE.1.1","role":"assess"},{"fw":"tx","code":"110.37(c)(5)(C)","role":"assess"},{"fw":"mde","code":"RL.9-10.1","role":"assess"},{"fw":"mde2","code":"RL.10.1","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.KID.1","role":"assess"},{"fw":"ar","code":"10.RC.3.RF","role":"assess"},{"fw":"mo","code":"9-10.RL.1.A","role":"assess"},{"fw":"tn","code":"9-10.RL.KID.1","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(H)","role":"assess"},{"fw":"ar","code":"10.W.16.R","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.LANG.KL.1.1","role":"assess"},{"fw":"al","code":"25","role":"assess"},{"fw":"mde","code":"W.9-10.8","role":"assess"},{"fw":"mde2","code":"W.10.8","role":"assess"}]},"program-craft-and-publication-quality":{"hash":"4683a2cb0b3c","tags":[{"fw":"fl","code":"ELA.K12.EE.5.1","role":"assess"},{"fw":"tx","code":"110.37(c)(9)(E)","role":"assess"},{"fw":"ar","code":"10.W.12.P","role":"assess"},{"fw":"tx","code":"110.37(c)(9)(D)","role":"assess"},{"fw":"fl","code":"ELA.10.C.2.1","role":"assess"},{"fw":"tx","code":"110.37(c)(1)(B)","role":"assess"},{"fw":"mde2","code":"SL.10.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.SL.PKI.1","role":"assess"},{"fw":"ar","code":"10.CC.7.P","role":"assess"},{"fw":"mo","code":"9-10.SL.2.C","role":"assess"},{"fw":"al","code":"15","role":"assess"},{"fw":"tn","code":"9-10.SL.PKI.4","role":"assess"}]},"in-your-own-words":{"hash":"9143f1441ee0","tags":[{"fw":"tx","code":"110.37(c)(4)(I)","role":"practice"},{"fw":"fl","code":"ELA.10.R.1.1","role":"practice"}]},"why-this-scene":{"hash":"62f6c39499cd","tags":[{"fw":"fl","code":"ELA.K12.EE.1.1","role":"practice"},{"fw":"tx","code":"110.37(c)(5)(C)","role":"practice"},{"fw":"mde","code":"RL.9-10.1","role":"practice"},{"fw":"mde2","code":"RL.10.1","role":"practice"},{"fw":"dj","code":"DJ.ELA.10.RL.KID.1","role":"practice"},{"fw":"ar","code":"10.RC.3.RF","role":"practice"},{"fw":"mo","code":"9-10.RL.1.A","role":"practice"},{"fw":"tn","code":"9-10.RL.KID.1","role":"practice"}]},"evidence-log":{"hash":"ba8d4d76450b","tags":[{"fw":"fl","code":"ELA.K12.EE.1.1","role":"assess"},{"fw":"tx","code":"110.37(c)(5)(C)","role":"assess"},{"fw":"mde","code":"RL.9-10.1","role":"assess"},{"fw":"mde2","code":"RL.10.1","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.KID.1","role":"assess"},{"fw":"ar","code":"10.RC.3.RF","role":"assess"},{"fw":"mo","code":"9-10.RL.1.A","role":"assess"},{"fw":"tn","code":"9-10.RL.KID.1","role":"assess"},{"fw":"fl","code":"ELA.10.R.1.1","role":"assess"},{"fw":"tx","code":"110.37(c)(8)(F)","role":"assess"},{"fw":"mde","code":"RL.9-10.4","role":"assess"},{"fw":"mde2","code":"RL.10.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.CS.1","role":"assess"},{"fw":"ar","code":"10.V.5","role":"assess"},{"fw":"mo","code":"9-10.RL.2.C","role":"assess"},{"fw":"al","code":"4","role":"assess"},{"fw":"tn","code":"9-10.RL.CS.4","role":"assess"}]},"the-staging-comparison":{"hash":"e6db37cc4a44","tags":[{"fw":"mde","code":"RL.9-10.7","role":"assess"},{"fw":"mde2","code":"RL.10.7","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.RL.IKI.1","role":"assess"},{"fw":"ar","code":"10.RC.8.RL","role":"assess"},{"fw":"mo","code":"9-10.RL.3.A","role":"assess"},{"fw":"tn","code":"9-10.RL.IKI.7","role":"assess"},{"fw":"al","code":"6","role":"assess"}]},"thesis-builder":{"hash":"893a4b38c817","tags":[{"fw":"tx","code":"110.37(c)(9)(A)","role":"practice"}]},"your-question":{"hash":"a05ca362ef47","tags":[{"fw":"tx","code":"110.37(c)(11)(A)","role":"assess"},{"fw":"fl","code":"ELA.10.C.4.1","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(C)","role":"assess"}]},"get-in":{"hash":"5ecf274cd8f3","tags":[{"fw":"tx","code":"110.37(c)(11)(E)","role":"practice"}]},"search":{"hash":"89d285e4f625","tags":[{"fw":"mde","code":"W.9-10.8","role":"teach"},{"fw":"mde2","code":"W.10.8","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.WRIT.RBPK.2","role":"teach"},{"fw":"ar","code":"10.W.14.R","role":"teach"},{"fw":"mo","code":"9-10.W.1.A.b","role":"teach"},{"fw":"al","code":"22","role":"teach"},{"fw":"tn","code":"9-10.W.RBPK.8","role":"teach"},{"fw":"tx","code":"110.37(c)(11)(E)","role":"teach"},{"fw":"tx","code":"110.37(c)(11)(B)","role":"assess"}]},"read-before-you-save":{"hash":"5f1e78433213","tags":[{"fw":"tx","code":"110.37(c)(11)(G)","role":"teach"},{"fw":"al","code":"21","role":"teach"},{"fw":"ar","code":"10.W.14.R","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.WRIT.RBPK.2","role":"teach"},{"fw":"mde","code":"W.9-10.8","role":"teach"},{"fw":"mde2","code":"W.10.8","role":"teach"},{"fw":"mo","code":"9-10.W.1.A.b","role":"teach"},{"fw":"tx","code":"110.37(c)(5)(J)","role":"practice"}]},"cite-it":{"hash":"c85a30ea8ac3","tags":[{"fw":"tx","code":"110.37(c)(11)(H)","role":"teach"},{"fw":"ar","code":"10.W.16.R","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.LANG.KL.1.1","role":"teach"},{"fw":"al","code":"25","role":"teach"},{"fw":"fl","code":"ELA.K12.EE.1.1","role":"teach"},{"fw":"mde","code":"W.9-10.8","role":"teach"},{"fw":"mde2","code":"W.10.8","role":"teach"},{"fw":"mo","code":"9-10.W.1.A.b","role":"teach"},{"fw":"ar","code":"10.W.15.R","role":"teach"},{"fw":"fl","code":"ELA.10.R.3.2","role":"practice"}]},"use-it":{"hash":"91e6be344931","tags":[{"fw":"tx","code":"110.37(c)(4)(H)","role":"practice"}]},"agrees":{"hash":"2c759a19262d","tags":[{"fw":"tx","code":"110.37(c)(4)(H)","role":"assess"},{"fw":"tx","code":"110.37(c)(5)(J)","role":"assess"},{"fw":"fl","code":"ELA.10.R.3.2","role":"assess"},{"fw":"ar","code":"10.W.15.R","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(D)","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(B)","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(F)","role":"assess"}]},"written-for-the-theatergoer":{"hash":"1df0f7cdd068","tags":[{"fw":"fl","code":"ELA.10.C.1.4","role":"teach"},{"fw":"tx","code":"110.37(c)(10)(B)","role":"teach"},{"fw":"mde","code":"W.9-10.2","role":"teach"},{"fw":"mde2","code":"W.10.2","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.WRIT.TTP.2","role":"teach"},{"fw":"ar","code":"10.W.2.S","role":"teach"},{"fw":"tn","code":"9-10.W.TTP.2","role":"teach"},{"fw":"fl","code":"ELA.K12.EE.1.1","role":"teach"},{"fw":"tx","code":"110.37(c)(5)(C)","role":"teach"},{"fw":"mde","code":"RL.9-10.1","role":"teach"},{"fw":"mde2","code":"RL.10.1","role":"teach"},{"fw":"dj","code":"DJ.ELA.10.RL.KID.1","role":"teach"},{"fw":"ar","code":"10.RC.3.RF","role":"teach"},{"fw":"mo","code":"9-10.RL.1.A","role":"teach"},{"fw":"tn","code":"9-10.RL.KID.1","role":"teach"}]},"outline-under-the-essay-s-headings":{"hash":"9e36eba49726","tags":[{"fw":"tx","code":"110.37(c)(9)(A)","role":"practice"},{"fw":"ar","code":"10.W.5.P","role":"practice"},{"fw":"tx","code":"110.37(c)(6)(C)","role":"practice"},{"fw":"tx","code":"110.37(c)(11)(F)","role":"practice"},{"fw":"fl","code":"ELA.10.C.1.4","role":"practice"}]},"where-you-draft":{"hash":"c307cde691f7","tags":[{"fw":"fl","code":"ELA.10.C.5.2","role":"assess"},{"fw":"tx","code":"110.37(c)(9)(E)","role":"assess"},{"fw":"mde","code":"W.9-10.6","role":"assess"},{"fw":"mde2","code":"W.10.6","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.WRIT.PDW.3","role":"assess"},{"fw":"mo","code":"9-10.W.3.A.e","role":"assess"},{"fw":"al","code":"14","role":"assess"},{"fw":"tn","code":"9-10.W.PDW.6","role":"assess"},{"fw":"tx","code":"110.37(c)(11)(H)","role":"assess"},{"fw":"ar","code":"10.W.16.R","role":"assess"},{"fw":"dj","code":"DJ.ELA.10.LANG.KL.1.1","role":"assess"},{"fw":"al","code":"25","role":"assess"},{"fw":"fl","code":"ELA.K12.EE.1.1","role":"assess"}]}}}</script>
 </body>
 </html>
