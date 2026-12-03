@@ -1,0 +1,3065 @@
+{
+ "module": "The Great Gatsby",
+ "look": {
+  "accent": "#8A6414",
+  "paper": "#F7F3EA",
+  "ink": "#16243F",
+  "muted": "#5b6270"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-nick-the-narrator.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "Nick the Narrator",
+   "activities": [
+    {
+     "name": "The Years Around the Novel",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "fitz",
+       "label": "F. Scott Fitzgerald, 1937",
+       "caption": "Photograph by Carl Van Vechten, Van Vechten Collection, Library of Congress."
+      }
+     ]
+    },
+    {
+     "name": "When Does Nick Know It?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "That summer"
+      },
+      {
+       "type": "sign",
+       "label": "Told afterward"
+      },
+      {
+       "type": "moment",
+       "text": "When I came back from the East last autumn I felt that I wanted the world to be in uniform and at a sort of moral attention forever",
+       "short": "When I came back"
+      },
+      {
+       "type": "moment",
+       "text": "I bought a dozen volumes on banking and credit and investment securities",
+       "short": "I bought a dozen"
+      },
+      {
+       "type": "moment",
+       "text": "Gatsby, the man who gives his name to this book",
+       "short": "Gatsby the man who"
+      },
+      {
+       "type": "moment",
+       "text": "I had that familiar conviction that life was beginning over again with the summer",
+       "short": "I had that familiar"
+      },
+      {
+       "type": "moment",
+       "text": "the history of the summer really begins on the evening I drove over there",
+       "short": "the history of the"
+      },
+      {
+       "type": "moment",
+       "text": "I decided to call to him.",
+       "short": "I decided to call"
+      },
+      {
+       "type": "moment",
+       "text": "it was an extraordinary gift for hope, a romantic readiness such as I have never found in any other person",
+       "short": "it was an extraordinary"
+      },
+      {
+       "type": "moment",
+       "text": "Involuntarily I glanced seaward",
+       "short": "Involuntarily I glanced seaward"
+      }
+     ],
+     "folder": "When Does Nick Know It"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-east-egg-west-egg.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "East Egg, West Egg",
+   "activities": [
+    {
+     "name": "Whose House Is It?",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "house_buchanan",
+       "label": "The Buchanans",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "img": "house_gatsby",
+       "label": "The large house on Nick’s right",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "img": "house_nick",
+       "label": "Nick’s own",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "moment",
+       "text": "a factual imitation of some Hôtel de Ville in Normandy",
+       "short": "a factual imitation of"
+      },
+      {
+       "type": "moment",
+       "text": "a cheerful red-and-white Georgian Colonial mansion",
+       "short": "a cheerful red and"
+      },
+      {
+       "type": "moment",
+       "text": "a weather-beaten cardboard bungalow at eighty a month",
+       "short": "a weather beaten cardboard"
+      },
+      {
+       "type": "moment",
+       "text": "spanking new under a thin beard of raw ivy",
+       "short": "spanking new under a"
+      },
+      {
+       "type": "moment",
+       "text": "a line of French windows, glowing now with reflected gold",
+       "short": "a line of French"
+      },
+      {
+       "type": "moment",
+       "text": "squeezed between two huge places",
+       "short": "squeezed between two huge"
+      },
+      {
+       "type": "moment",
+       "text": "a marble swimming pool, and more than forty acres of lawn and garden",
+       "short": "a marble swimming pool"
+      },
+      {
+       "type": "moment",
+       "text": "The lawn started at the beach and ran towards the front door for a quarter of a mile",
+       "short": "The lawn started at"
+      },
+      {
+       "type": "moment",
+       "text": "an eyesore, but it was a small eyesore",
+       "short": "an eyesore but it"
+      },
+      {
+       "type": "moment",
+       "text": "a tower on one side",
+       "short": "a tower on one"
+      },
+      {
+       "type": "moment",
+       "text": "a sunken Italian garden, a half acre of deep, pungent roses",
+       "short": "a sunken Italian garden"
+      },
+      {
+       "type": "moment",
+       "text": "I had a view of the water",
+       "short": "I had a view"
+      },
+      {
+       "type": "moment",
+       "text": "overlooking the bay",
+       "short": "overlooking the bay"
+      }
+     ],
+     "folder": "Whose House Is It"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Hinting at or posing a threat of harm or evil",
+       "short": "Hinting at or posing"
+      },
+      {
+       "type": "moment",
+       "text": "Widely known; standing out and easy to notice",
+       "short": "Widely known standing out"
+      },
+      {
+       "type": "sign",
+       "label": "Showing haughty disdain for other people"
+      },
+      {
+       "type": "moment",
+       "text": "Concerned only with what is apparent; shallow",
+       "short": "Concerned only with what"
+      },
+      {
+       "type": "moment",
+       "text": "Contentment with oneself, with no awareness of danger",
+       "short": "Contentment with oneself with"
+      },
+      {
+       "type": "moment",
+       "text": "supercilious",
+       "short": "supercilious"
+      },
+      {
+       "type": "moment",
+       "text": "complacency",
+       "short": "complacency"
+      },
+      {
+       "type": "moment",
+       "text": "sinister",
+       "short": "sinister"
+      },
+      {
+       "type": "moment",
+       "text": "prominent",
+       "short": "prominent"
+      },
+      {
+       "type": "moment",
+       "text": "superficial",
+       "short": "superficial"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-what-nick-reserves.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "What Nick Reserves",
+   "activities": [
+    {
+     "name": "Policy and Practice",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What he judges"
+      },
+      {
+       "type": "sign",
+       "label": "What he says he does"
+      },
+      {
+       "type": "sign",
+       "label": "What he only reports"
+      },
+      {
+       "type": "moment",
+       "text": "I’m inclined to reserve all judgements",
+       "short": "I’m inclined to reserve"
+      },
+      {
+       "type": "moment",
+       "text": "Tom Buchanan in riding clothes was standing with his legs apart on the front porch",
+       "short": "Tom Buchanan in riding"
+      },
+      {
+       "type": "moment",
+       "text": "a cruel body",
+       "short": "a cruel body"
+      },
+      {
+       "type": "moment",
+       "text": "Reserving judgements is a matter of infinite hope",
+       "short": "Reserving judgements is a"
+      },
+      {
+       "type": "moment",
+       "text": "She was extended full length at her end of the divan, completely motionless",
+       "short": "She was extended full"
+      },
+      {
+       "type": "moment",
+       "text": "I felt the basic insincerity of what she had said",
+       "short": "I felt the basic"
+      },
+      {
+       "type": "moment",
+       "text": "I come to the admission that it has a limit",
+       "short": "I come to the"
+      },
+      {
+       "type": "moment",
+       "text": "a figure had emerged from the shadow of my neighbour’s mansion and was standing with his hands in his pockets",
+       "short": "a figure had emerged"
+      },
+      {
+       "type": "moment",
+       "text": "I was confused and a little disgusted as I drove away",
+       "short": "I was confused and"
+      },
+      {
+       "type": "moment",
+       "text": "just remember that all the people in this world haven’t had the advantages that you’ve had",
+       "short": "just remember that all"
+      },
+      {
+       "type": "moment",
+       "text": "Turning me around by one arm, he moved a broad flat hand along the front vista",
+       "short": "Turning me around by"
+      },
+      {
+       "type": "moment",
+       "text": "everything for which I have an unaffected scorn",
+       "short": "everything for which I"
+      },
+      {
+       "type": "moment",
+       "text": "his sturdy physical egotism no longer nourished his peremptory heart",
+       "short": "his sturdy physical egotism"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-valley-of-ashes.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The Valley of Ashes",
+   "activities": [
+    {
+     "name": "Which Place Is It?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The valley of ashes"
+      },
+      {
+       "type": "sign",
+       "label": "Wilson’s garage"
+      },
+      {
+       "type": "sign",
+       "label": "The apartment in the city"
+      },
+      {
+       "type": "moment",
+       "text": "a set of tapestried furniture entirely too large for it",
+       "short": "a set of tapestried"
+      },
+      {
+       "type": "moment",
+       "text": "a fantastic farm where ashes grow like wheat into ridges and hills and grotesque gardens",
+       "short": "a fantastic farm where"
+      },
+      {
+       "type": "moment",
+       "text": "The interior was unprosperous and bare",
+       "short": "The interior was unprosperous"
+      },
+      {
+       "type": "moment",
+       "text": "scenes of ladies swinging in the gardens of Versailles",
+       "short": "scenes of ladies swinging"
+      },
+      {
+       "type": "moment",
+       "text": "The eyes of Doctor T. J. Eckleburg are blue and gigantic",
+       "short": "The eyes of Doctor"
+      },
+      {
+       "type": "moment",
+       "text": "A white ashen dust veiled his dark suit and his pale hair",
+       "short": "A white ashen dust"
+      },
+      {
+       "type": "moment",
+       "text": "bounded on one side by a small foul river",
+       "short": "bounded on one side"
+      },
+      {
+       "type": "moment",
+       "text": "an elaborate afternoon dress of cream-coloured chiffon",
+       "short": "an elaborate afternoon dress"
+      },
+      {
+       "type": "moment",
+       "text": "the dust-covered wreck of a Ford which crouched in a dim corner",
+       "short": "the dust covered wreck"
+      },
+      {
+       "type": "moment",
+       "text": "brood on over the solemn dumping ground",
+       "short": "brood on over the"
+      },
+      {
+       "type": "moment",
+       "text": "converted into impressive hauteur",
+       "short": "converted into impressive hauteur"
+      },
+      {
+       "type": "moment",
+       "text": "a small block of yellow brick sitting on the edge of the waste land",
+       "short": "a small block of"
+      }
+     ],
+     "folder": "Which Place Is It"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-gatsbys-party.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Gatsby’s Party",
+   "activities": [
+    {
+     "name": "Who Says So",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Nick saw it"
+      },
+      {
+       "type": "sign",
+       "label": "A guess or a feeling"
+      },
+      {
+       "type": "sign",
+       "label": "Passed on"
+      },
+      {
+       "type": "moment",
+       "text": "Somebody told me they thought he killed a man once.",
+       "short": "Somebody told me they"
+      },
+      {
+       "type": "moment",
+       "text": "standing alone on the marble steps and looking from one group to another with approving eyes",
+       "short": "standing alone on the"
+      },
+      {
+       "type": "moment",
+       "text": "I’ll bet he killed a man.",
+       "short": "I’ll bet he killed"
+      },
+      {
+       "type": "moment",
+       "text": "I heard that from a man who knew all about him, grew up with him in Germany",
+       "short": "I heard that from"
+      },
+      {
+       "type": "moment",
+       "text": "no French bob touched Gatsby’s shoulder",
+       "short": "no French bob touched"
+      },
+      {
+       "type": "moment",
+       "text": "It’s more that he was a German spy during the war.",
+       "short": "It’s more that he"
+      },
+      {
+       "type": "moment",
+       "text": "Well, they say he’s a nephew or a cousin of Kaiser Wilhelm’s.",
+       "short": "Well they say he’s"
+      },
+      {
+       "type": "moment",
+       "text": "Gatsby’s butler was suddenly standing beside us.",
+       "short": "Gatsby’s butler was suddenly"
+      },
+      {
+       "type": "moment",
+       "text": "However, I don’t believe it.",
+       "short": "However I don’t believe"
+      },
+      {
+       "type": "moment",
+       "text": "it couldn’t be that, because he was in the American army during the war",
+       "short": "it couldn’t be that"
+      },
+      {
+       "type": "moment",
+       "text": "Jordan Baker came out of the house and stood at the head of the marble steps",
+       "short": "Jordan Baker came out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Wasteful luxury or extravagance"
+      },
+      {
+       "type": "moment",
+       "text": "Strangely distorted, in a way that is odd or unsettling",
+       "short": "Strangely distorted in a"
+      },
+      {
+       "type": "sign",
+       "label": "Impossible to get through or enter"
+      },
+      {
+       "type": "sign",
+       "label": "Surpassing others; supreme"
+      },
+      {
+       "type": "sign",
+       "label": "Devoid of substance or meaning; empty"
+      },
+      {
+       "type": "sign",
+       "label": "Splendid and obviously costly; lavish"
+      },
+      {
+       "type": "moment",
+       "text": "vacuous",
+       "short": "vacuous"
+      },
+      {
+       "type": "moment",
+       "text": "grotesque",
+       "short": "grotesque"
+      },
+      {
+       "type": "moment",
+       "text": "sumptuous",
+       "short": "sumptuous"
+      },
+      {
+       "type": "moment",
+       "text": "impenetrable",
+       "short": "impenetrable"
+      },
+      {
+       "type": "moment",
+       "text": "prodigality",
+       "short": "prodigality"
+      },
+      {
+       "type": "moment",
+       "text": "transcendent",
+       "short": "transcendent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-three-accounts-one-subject.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Three Accounts, One Subject",
+   "activities": [
+    {
+     "name": "Which Source Can Say It?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Text"
+      },
+      {
+       "type": "sign",
+       "label": "Photograph"
+      },
+      {
+       "type": "sign",
+       "label": "Table"
+      },
+      {
+       "type": "sign",
+       "label": "None of the three"
+      },
+      {
+       "type": "moment",
+       "text": "The census year the yearly limit was built on",
+       "short": "The census year the"
+      },
+      {
+       "type": "moment",
+       "text": "What the law was called",
+       "short": "What the law was"
+      },
+      {
+       "type": "moment",
+       "text": "How many women sit on the bench, and what they wear on their heads",
+       "short": "How many women sit"
+      },
+      {
+       "type": "moment",
+       "text": "That the bench stands on an open deck with a railing",
+       "short": "That the bench stands"
+      },
+      {
+       "type": "moment",
+       "text": "How close the women sit to each other",
+       "short": "How close the women"
+      },
+      {
+       "type": "moment",
+       "text": "How many people became permanent residents in fiscal year 1921",
+       "short": "How many people became"
+      },
+      {
+       "type": "moment",
+       "text": "Whether the count in 1925 was higher or lower than in 1924",
+       "short": "Whether the count in"
+      },
+      {
+       "type": "moment",
+       "text": "Which of the seven years has the highest count",
+       "short": "Which of the seven"
+      },
+      {
+       "type": "moment",
+       "text": "What any of the five women felt that day",
+       "short": "What any of the"
+      },
+      {
+       "type": "moment",
+       "text": "Where the five women were born",
+       "short": "Where the five women"
+      }
+     ],
+     "folder": "Which Source Can Say It"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-gatsby-tells-his-story.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Gatsby Tells His Story",
+   "activities": []
+  },
+  {
+   "page": "w3-lesson2-jordans-account.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Jordan’s Account",
+   "activities": [
+    {
+     "name": "Where Was Jordan?",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "street",
+       "label": "Daisy’s street",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "img": "room",
+       "label": "The room before the dinner",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "img": "beach",
+       "label": "The beach",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "sign",
+       "label": "Told to Jordan"
+      },
+      {
+       "type": "moment",
+       "text": "he says he’s read a Chicago paper for years just on the chance of catching a glimpse of Daisy’s name",
+       "short": "he says he’s read"
+      },
+      {
+       "type": "moment",
+       "text": "She dressed in white, and had a little white roadster",
+       "short": "She dressed in white"
+      },
+      {
+       "type": "moment",
+       "text": "I came into her room half an hour before the bridal dinner",
+       "short": "I came into her"
+      },
+      {
+       "type": "moment",
+       "text": "She used to sit on the sand with his head in her lap by the hour",
+       "short": "She used to sit"
+      },
+      {
+       "type": "moment",
+       "text": "Wild rumours were circulating about her",
+       "short": "Wild rumours were circulating"
+      },
+      {
+       "type": "moment",
+       "text": "the red, white, and blue banners in front of all the houses stretched out stiff",
+       "short": "the red white and"
+      },
+      {
+       "type": "moment",
+       "text": "She groped around in a wastebasket she had with her on the bed and pulled out the string of pearls",
+       "short": "She groped around in"
+      },
+      {
+       "type": "moment",
+       "text": "I saw them in Santa Barbara when they came back",
+       "short": "I saw them in"
+      },
+      {
+       "type": "moment",
+       "text": "how her mother had found her packing her bag one winter night to go to New York",
+       "short": "how her mother had"
+      },
+      {
+       "type": "moment",
+       "text": "she was sitting in it with a lieutenant I had never seen before",
+       "short": "she was sitting in"
+      },
+      {
+       "type": "moment",
+       "text": "She took it into the tub with her and squeezed it up in a wet ball",
+       "short": "She took it into"
+      },
+      {
+       "type": "moment",
+       "text": "looking at him with unfathomable delight",
+       "short": "looking at him with"
+      }
+     ],
+     "folder": "Where Was Jordan"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Genuine, and worthy of trust"
+      },
+      {
+       "type": "moment",
+       "text": "Very careful about the small details of correct behaviour",
+       "short": "Very careful about the"
+      },
+      {
+       "type": "moment",
+       "text": "Worn out from overuse, like a joke told too often",
+       "short": "Worn out from overuse"
+      },
+      {
+       "type": "moment",
+       "text": "Planned with great care for every part and detail",
+       "short": "Planned with great care"
+      },
+      {
+       "type": "sign",
+       "label": "Disbelief; being unable to believe"
+      },
+      {
+       "type": "moment",
+       "text": "punctilious",
+       "short": "punctilious"
+      },
+      {
+       "type": "moment",
+       "text": "incredulity",
+       "short": "incredulity"
+      },
+      {
+       "type": "moment",
+       "text": "threadbare",
+       "short": "threadbare"
+      },
+      {
+       "type": "moment",
+       "text": "authentic",
+       "short": "authentic"
+      },
+      {
+       "type": "moment",
+       "text": "elaborate",
+       "short": "elaborate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-the-new-colossus.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "The New Colossus",
+   "activities": [
+    {
+     "name": "Fourteen Lines",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "fame"
+      },
+      {
+       "type": "sign",
+       "label": "land"
+      },
+      {
+       "type": "sign",
+       "label": "she"
+      },
+      {
+       "type": "sign",
+       "label": "poor"
+      },
+      {
+       "type": "moment",
+       "text": "flame",
+       "short": "flame"
+      },
+      {
+       "type": "moment",
+       "text": "stand",
+       "short": "stand"
+      },
+      {
+       "type": "moment",
+       "text": "free",
+       "short": "free"
+      },
+      {
+       "type": "moment",
+       "text": "shore",
+       "short": "shore"
+      },
+      {
+       "type": "moment",
+       "text": "name",
+       "short": "name"
+      },
+      {
+       "type": "moment",
+       "text": "hand",
+       "short": "hand"
+      },
+      {
+       "type": "moment",
+       "text": "me",
+       "short": "me"
+      },
+      {
+       "type": "moment",
+       "text": "door",
+       "short": "door"
+      },
+      {
+       "type": "moment",
+       "text": "frame",
+       "short": "frame"
+      },
+      {
+       "type": "moment",
+       "text": "command",
+       "short": "command"
+      }
+     ]
+    },
+    {
+     "name": "The Giant and the Woman",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "giant",
+       "label": "The brazen giant",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "img": "woman",
+       "label": "The woman with the torch",
+       "caption": "Statue of Liberty in 1914, photograph, Library of Congress (public domain)"
+      },
+      {
+       "type": "sign",
+       "label": "The people she calls"
+      },
+      {
+       "type": "moment",
+       "text": "A mighty woman with a torch",
+       "short": "A mighty woman with"
+      },
+      {
+       "type": "moment",
+       "text": "With conquering limbs astride from land to land",
+       "short": "With conquering limbs astride"
+      },
+      {
+       "type": "moment",
+       "text": "Give me your tired, your poor",
+       "short": "Give me your tired"
+      },
+      {
+       "type": "moment",
+       "text": "From her beacon-hand Glows world-wide welcome",
+       "short": "From her beacon hand"
+      },
+      {
+       "type": "moment",
+       "text": "Not like the brazen giant of Greek fame",
+       "short": "Not like the brazen"
+      },
+      {
+       "type": "moment",
+       "text": "Your huddled masses yearning to breathe free",
+       "short": "Your huddled masses yearning"
+      },
+      {
+       "type": "moment",
+       "text": "her mild eyes command The air-bridged harbor that twin cities frame",
+       "short": "her mild eyes command"
+      },
+      {
+       "type": "moment",
+       "text": "Send these, the homeless, tempest-tost to me",
+       "short": "Send these the homeless"
+      },
+      {
+       "type": "moment",
+       "text": "I lift my lamp beside the golden door!",
+       "short": "I lift my lamp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-reunion.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "The Reunion",
+   "activities": [
+    {
+     "name": "Four Moments",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "m_rain",
+       "label": "1 · Rain",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "img": "m_clock",
+       "label": "2 · The clock",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "img": "m_sun",
+       "label": "3 · The sun",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "img": "m_again",
+       "label": "4 · Rain again",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "moment",
+       "text": "pale as death, with his hands plunged like weights in his coat pockets",
+       "short": "pale as death with"
+      },
+      {
+       "type": "moment",
+       "text": "reclining against the mantelpiece in a strained counterfeit of perfect ease",
+       "short": "reclining against the mantelpiece"
+      },
+      {
+       "type": "moment",
+       "text": "there were twinkle-bells of sunshine in the room",
+       "short": "there were twinkle bells"
+      },
+      {
+       "type": "moment",
+       "text": "outside Gatsby’s window it began to rain again",
+       "short": "outside Gatsby’s window it"
+      },
+      {
+       "type": "moment",
+       "text": "Under the dripping bare lilac-trees a large open car was coming up the drive",
+       "short": "Under the dripping bare"
+      },
+      {
+       "type": "moment",
+       "text": "the clock took this moment to tilt dangerously at the pressure of his head",
+       "short": "the clock took this"
+      },
+      {
+       "type": "moment",
+       "text": "He literally glowed",
+       "short": "He literally glowed"
+      },
+      {
+       "type": "moment",
+       "text": "we stood in a row looking at the corrugated surface of the Sound",
+       "short": "we stood in a"
+      },
+      {
+       "type": "moment",
+       "text": "standing in a puddle of water glaring tragically into my eyes",
+       "short": "standing in a puddle"
+      },
+      {
+       "type": "moment",
+       "text": "It’s an old clock",
+       "short": "It’s an old clock"
+      },
+      {
+       "type": "moment",
+       "text": "like an ecstatic patron of recurrent light",
+       "short": "like an ecstatic patron"
+      },
+      {
+       "type": "moment",
+       "text": "Now it was again a green light on a dock",
+       "short": "Now it was again"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-james-gatz-of-north-dakota.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "James Gatz of North Dakota",
+   "activities": [
+    {
+     "name": "Who Supplies What",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The boy: James Gatz"
+      },
+      {
+       "type": "sign",
+       "label": "What Cody supplies"
+      },
+      {
+       "type": "sign",
+       "label": "The self: Jay Gatsby"
+      },
+      {
+       "type": "moment",
+       "text": "His parents were shiftless and unsuccessful farm people",
+       "short": "His parents were shiftless"
+      },
+      {
+       "type": "moment",
+       "text": "a blue coat, six pairs of white duck trousers, and a yachting cap",
+       "short": "a blue coat six"
+      },
+      {
+       "type": "moment",
+       "text": "Jay Gatsby of West Egg, Long Island, sprang from his Platonic conception of himself",
+       "short": "Jay Gatsby of West"
+      },
+      {
+       "type": "moment",
+       "text": "loafing along the beach that afternoon in a torn green jersey and a pair of canvas pants",
+       "short": "loafing along the beach"
+      },
+      {
+       "type": "moment",
+       "text": "in turn steward, mate, skipper, secretary, and even jailor",
+       "short": "in turn steward mate"
+      },
+      {
+       "type": "moment",
+       "text": "He was a son of God",
+       "short": "He was a son"
+      },
+      {
+       "type": "moment",
+       "text": "despising the janitor’s work with which he was to pay his way through",
+       "short": "despising the janitor’s work"
+      },
+      {
+       "type": "moment",
+       "text": "his singularly appropriate education",
+       "short": "his singularly appropriate education"
+      },
+      {
+       "type": "moment",
+       "text": "to this conception he was faithful to the end",
+       "short": "to this conception he"
+      },
+      {
+       "type": "moment",
+       "text": "a legacy of twenty-five thousand dollars. He didn’t get it",
+       "short": "a legacy of twenty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-usage-and-tone.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "Usage and Tone",
+   "activities": [
+    {
+     "name": "Three Appeals",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Ethos"
+      },
+      {
+       "type": "sign",
+       "label": "Pathos"
+      },
+      {
+       "type": "sign",
+       "label": "Logos"
+      },
+      {
+       "type": "moment",
+       "text": "appealing to the Supreme Judge of the world for the rectitude of our intentions",
+       "short": "appealing to the Supreme"
+      },
+      {
+       "type": "moment",
+       "text": "He has plundered our seas, ravaged our Coasts, burnt our towns",
+       "short": "He has plundered our"
+      },
+      {
+       "type": "moment",
+       "text": "all experience hath shown, that mankind are more disposed to suffer, while evils are sufferable",
+       "short": "all experience hath shown"
+      },
+      {
+       "type": "moment",
+       "text": "we mutually pledge to each other our Lives, our Fortunes and our sacred Honor",
+       "short": "we mutually pledge to"
+      },
+      {
+       "type": "moment",
+       "text": "destroyed the lives of our people",
+       "short": "destroyed the lives of"
+      },
+      {
+       "type": "moment",
+       "text": "For imposing taxes on us without our Consent",
+       "short": "For imposing taxes on"
+      },
+      {
+       "type": "moment",
+       "text": "a decent respect to the opinions of mankind",
+       "short": "a decent respect to"
+      },
+      {
+       "type": "moment",
+       "text": "our British brethren",
+       "short": "our British brethren"
+      },
+      {
+       "type": "moment",
+       "text": "He has refused his Assent to Laws",
+       "short": "He has refused his"
+      }
+     ]
+    },
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Wrongful seizures of what belongs to another",
+       "short": "Wrongful seizures of what"
+      },
+      {
+       "type": "sign",
+       "label": "Working in a hidden way that does harm"
+      },
+      {
+       "type": "moment",
+       "text": "Showy in a vulgar way, and false underneath",
+       "short": "Showy in a vulgar"
+      },
+      {
+       "type": "sign",
+       "label": "A fraudulent imitation"
+      },
+      {
+       "type": "sign",
+       "label": "Not to be given up or taken away"
+      },
+      {
+       "type": "sign",
+       "label": "Too great to be put into words"
+      },
+      {
+       "type": "moment",
+       "text": "ineffable",
+       "short": "ineffable"
+      },
+      {
+       "type": "moment",
+       "text": "counterfeit",
+       "short": "counterfeit"
+      },
+      {
+       "type": "moment",
+       "text": "usurpations",
+       "short": "usurpations"
+      },
+      {
+       "type": "moment",
+       "text": "meretricious",
+       "short": "meretricious"
+      },
+      {
+       "type": "moment",
+       "text": "unalienable",
+       "short": "unalienable"
+      },
+      {
+       "type": "moment",
+       "text": "insidious",
+       "short": "insidious"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-pursuit-of-happiness.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "The Pursuit of Happiness",
+   "activities": [
+    {
+     "name": "Principle, Evidence, Conclusion",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Principle"
+      },
+      {
+       "type": "sign",
+       "label": "Evidence"
+      },
+      {
+       "type": "sign",
+       "label": "Conclusion"
+      },
+      {
+       "type": "moment",
+       "text": "We hold these truths to be self-evident",
+       "short": "We hold these truths"
+      },
+      {
+       "type": "moment",
+       "text": "He has refused his Assent to Laws",
+       "short": "He has refused his"
+      },
+      {
+       "type": "moment",
+       "text": "that these United Colonies are, and of Right ought to be Free and Independent States",
+       "short": "that these United Colonies"
+      },
+      {
+       "type": "moment",
+       "text": "deriving their just powers from the consent of the governed",
+       "short": "deriving their just powers"
+      },
+      {
+       "type": "moment",
+       "text": "For imposing taxes on us without our Consent",
+       "short": "For imposing taxes on"
+      },
+      {
+       "type": "moment",
+       "text": "we mutually pledge to each other our Lives, our Fortunes and our sacred Honor",
+       "short": "we mutually pledge to"
+      },
+      {
+       "type": "moment",
+       "text": "it is the Right of the People to alter or to abolish it",
+       "short": "it is the Right"
+      },
+      {
+       "type": "moment",
+       "text": "He has plundered our seas, ravaged our Coasts, burnt our towns",
+       "short": "He has plundered our"
+      },
+      {
+       "type": "moment",
+       "text": "We, therefore, the Representatives of the United States of America",
+       "short": "We therefore the Representatives"
+      },
+      {
+       "type": "moment",
+       "text": "Governments long established should not be changed for light and transient causes",
+       "short": "Governments long established should"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-the-hottest-day.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "The Hottest Day",
+   "activities": [
+    {
+     "name": "What Each Answer Does",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sides with Gatsby"
+      },
+      {
+       "type": "sign",
+       "label": "Holds back from him"
+      },
+      {
+       "type": "sign",
+       "label": "Asks for it to stop"
+      },
+      {
+       "type": "moment",
+       "text": "“Even alone I can’t say I never loved Tom,” she admitted in a pitiful voice. “It wouldn’t be true.”",
+       "short": "Even alone I can’t"
+      },
+      {
+       "type": "moment",
+       "text": "“Please don’t!” she interrupted helplessly. “Please let’s all go home. Why don’t we all go home?”",
+       "short": "Please don’t she interrupted"
+      },
+      {
+       "type": "moment",
+       "text": "“You’re revolting,” said Daisy.",
+       "short": "You’re revolting said Daisy"
+      },
+      {
+       "type": "moment",
+       "text": "“Oh, you want too much!” she cried to Gatsby.",
+       "short": "Oh you want too"
+      },
+      {
+       "type": "moment",
+       "text": "“I never loved him,” she said, with perceptible reluctance.",
+       "short": "I never loved him"
+      },
+      {
+       "type": "moment",
+       "text": "“I won’t stand this!” cried Daisy. “Oh, please let’s get out.”",
+       "short": "I won’t stand this"
+      },
+      {
+       "type": "moment",
+       "text": "I can’t help what’s past.",
+       "short": "I can’t help what’s"
+      },
+      {
+       "type": "moment",
+       "text": "“I am, though,” she said with a visible effort.",
+       "short": "I am though she"
+      },
+      {
+       "type": "moment",
+       "text": "“Please, Tom! I can’t stand this any more.”",
+       "short": "Please Tom I can’t"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-what-to-the-slave-is-the-fourth-of-july.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "What to the Slave Is the Fourth of July?",
+   "activities": [
+    {
+     "name": "Three Ways to Persuade",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Ethos"
+      },
+      {
+       "type": "sign",
+       "label": "Pathos"
+      },
+      {
+       "type": "sign",
+       "label": "Logos"
+      },
+      {
+       "type": "moment",
+       "text": "The sunlight that brought life and healing to you, has brought stripes and death to me.",
+       "short": "The sunlight that brought"
+      },
+      {
+       "type": "moment",
+       "text": "The manhood of the slave is conceded. It is admitted in the fact that southern statute books are covered with enactments forbidding, under severe fines and penalties, the teaching of the slave to read or write.",
+       "short": "The manhood of the"
+      },
+      {
+       "type": "moment",
+       "text": "“I will not equivocate; I will not excuse;”",
+       "short": "I will not equivocate"
+      },
+      {
+       "type": "moment",
+       "text": "Fellow-citizens, above your national, tumultous joy, I hear the mournful wail of millions, whose chains, heavy and grievous yesterday, are to-day rendered more intolerable by the jubilant shouts that reach them.",
+       "short": "Fellow citizens above your"
+      },
+      {
+       "type": "moment",
+       "text": "Would you have me argue that man is entitled to liberty? that he is the rightful owner of his own body? You have already declared it.",
+       "short": "Would you have me"
+      },
+      {
+       "type": "moment",
+       "text": "I shall see this day and its popular characteristics from the slave’s point of view.",
+       "short": "I shall see this"
+      },
+      {
+       "type": "moment",
+       "text": "To drag a man in fetters into the grand illuminated temple of liberty, and call upon him to join you in joyous anthems, were inhuman mockery and sacrilegious irony.",
+       "short": "To drag a man"
+      },
+      {
+       "type": "moment",
+       "text": "The slaveholders themselves acknowledge it in the enactment of laws for their government. They acknowledge it when they punish disobedience on the part of the slave.",
+       "short": "The slaveholders themselves acknowledge"
+      },
+      {
+       "type": "moment",
+       "text": "Standing there, identified with the American bondman, making his wrongs mine,",
+       "short": "Standing there identified with"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-concession-and-rebuttal.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "Concession and Rebuttal",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Not changing in response to argument or feeling; stubborn",
+       "short": "Not changing in response"
+      },
+      {
+       "type": "moment",
+       "text": "Seeming true or reasonable but actually false",
+       "short": "Seeming true or reasonable"
+      },
+      {
+       "type": "moment",
+       "text": "Claiming beliefs or virtues that one does not hold",
+       "short": "Claiming beliefs or virtues"
+      },
+      {
+       "type": "moment",
+       "text": "Treating something sacred with disrespect",
+       "short": "Treating something sacred with"
+      },
+      {
+       "type": "moment",
+       "text": "To use words that can be read two ways, in order to mislead",
+       "short": "To use words that"
+      },
+      {
+       "type": "moment",
+       "text": "obdurate",
+       "short": "obdurate"
+      },
+      {
+       "type": "moment",
+       "text": "hypocrisy",
+       "short": "hypocrisy"
+      },
+      {
+       "type": "moment",
+       "text": "sacrilegious",
+       "short": "sacrilegious"
+      },
+      {
+       "type": "moment",
+       "text": "specious",
+       "short": "specious"
+      },
+      {
+       "type": "moment",
+       "text": "equivocate",
+       "short": "equivocate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-two-readings-of-all-men-are-created-equal.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "Two Readings of “All Men Are Created Equal”",
+   "activities": [
+    {
+     "name": "Who, What, Where Weak",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Douglas"
+      },
+      {
+       "type": "sign",
+       "label": "Lincoln"
+      },
+      {
+       "type": "moment",
+       "text": "Black Americans may be protected in life and property but are not given a vote.",
+       "short": "Black Americans may be"
+      },
+      {
+       "type": "moment",
+       "text": "Everyone has a right to the fruits of his own work, whoever he is.",
+       "short": "Everyone has a right"
+      },
+      {
+       "type": "moment",
+       "text": "Citizenship belongs to white men and their descendants.",
+       "short": "Citizenship belongs to white"
+      },
+      {
+       "type": "moment",
+       "text": "The Declaration’s rights belong to Black Americans as much as to white men.",
+       "short": "The Declaration’s rights belong"
+      },
+      {
+       "type": "sign",
+       "label": "Douglas"
+      },
+      {
+       "type": "sign",
+       "label": "Lincoln"
+      },
+      {
+       "type": "moment",
+       "text": "The words of the Declaration itself and the rights it lists.",
+       "short": "The words of the"
+      },
+      {
+       "type": "moment",
+       "text": "What the framers intended: a government made by white men for white men.",
+       "short": "What the framers intended"
+      },
+      {
+       "type": "moment",
+       "text": "A natural right that belongs to a person as a person.",
+       "short": "A natural right that"
+      },
+      {
+       "type": "moment",
+       "text": "Each state may decide for itself what rights to give.",
+       "short": "Each state may decide"
+      },
+      {
+       "type": "sign",
+       "label": "Douglas"
+      },
+      {
+       "type": "sign",
+       "label": "Lincoln"
+      },
+      {
+       "type": "moment",
+       "text": "Accepts that white men should hold the higher position.",
+       "short": "Accepts that white men"
+      },
+      {
+       "type": "moment",
+       "text": "Reads the Declaration’s “all men” as meaning white men only.",
+       "short": "Reads the Declaration’s all"
+      },
+      {
+       "type": "moment",
+       "text": "Says he does not seek political and social equality, which limits the equality he defends.",
+       "short": "Says he does not"
+      },
+      {
+       "type": "moment",
+       "text": "A right that each state can give or take away is not the same as a natural right.",
+       "short": "A right that each"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-death-of-gatsby.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "The Death of Gatsby",
+   "activities": [
+    {
+     "name": "How Does Nick Know?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Nick was told"
+      },
+      {
+       "type": "sign",
+       "label": "Nick supposes"
+      },
+      {
+       "type": "sign",
+       "label": "Nick saw it"
+      },
+      {
+       "type": "moment",
+       "text": "I have an idea that Gatsby himself didn’t believe it would come, and perhaps he no longer cared.",
+       "short": "I have an idea"
+      },
+      {
+       "type": "moment",
+       "text": "Crossing his lawn, I saw that his front door was still open",
+       "short": "Crossing his lawn I"
+      },
+      {
+       "type": "moment",
+       "text": "At two o’clock Gatsby put on his bathing-suit and left word with the butler that if anyone phoned word was to be brought to him at the pool.",
+       "short": "At two o’clock Gatsby"
+      },
+      {
+       "type": "moment",
+       "text": "He must have been tired and walking slowly",
+       "short": "He must have been"
+      },
+      {
+       "type": "moment",
+       "text": "It was nine o’clock when we finished breakfast and went out on the porch.",
+       "short": "It was nine o’clock"
+      },
+      {
+       "type": "moment",
+       "text": "By half-past two he was in West Egg, where he asked someone the way to Gatsby’s house.",
+       "short": "By half past two"
+      },
+      {
+       "type": "moment",
+       "text": "If that was true he must have felt that he had lost the old warm world, paid a high price for living too long with a single dream.",
+       "short": "If that was true"
+      },
+      {
+       "type": "moment",
+       "text": "Taking out my timetable, I drew a small circle around the three-fifty train.",
+       "short": "Taking out my timetable"
+      },
+      {
+       "type": "moment",
+       "text": "Wilson was quieter now, and Michaelis went home to sleep",
+       "short": "Wilson was quieter now"
+      }
+     ],
+     "folder": "How Does Nick Know"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-a-new-birth-of-freedom.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "A New Birth of Freedom",
+   "activities": [
+    {
+     "name": "Past, Present, Future",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The future"
+      },
+      {
+       "type": "sign",
+       "label": "The past"
+      },
+      {
+       "type": "sign",
+       "label": "The present"
+      },
+      {
+       "type": "moment",
+       "text": "It is for us the living, rather, to be dedicated here to the unfinished work",
+       "short": "It is for us"
+      },
+      {
+       "type": "moment",
+       "text": "Now we are engaged in a great civil war",
+       "short": "Now we are engaged"
+      },
+      {
+       "type": "moment",
+       "text": "Four score and seven years ago our fathers brought forth, on this continent, a new nation",
+       "short": "Four score and seven"
+      },
+      {
+       "type": "moment",
+       "text": "that these dead shall not have died in vain",
+       "short": "that these dead shall"
+      },
+      {
+       "type": "moment",
+       "text": "We are met on a great battle-field of that war",
+       "short": "We are met on"
+      },
+      {
+       "type": "moment",
+       "text": "conceived in Liberty, and dedicated to the proposition that all men are created equal",
+       "short": "conceived in Liberty and"
+      },
+      {
+       "type": "moment",
+       "text": "that government of the people, by the people, for the people, shall not perish from the earth",
+       "short": "that government of the"
+      },
+      {
+       "type": "moment",
+       "text": "We have come to dedicate a portion of that field, as a final resting place for those who here gave their lives",
+       "short": "We have come to"
+      }
+     ]
+    },
+    {
+     "name": "Four Devices, by Name",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Antithesis"
+      },
+      {
+       "type": "sign",
+       "label": "Anaphora"
+      },
+      {
+       "type": "sign",
+       "label": "Tricolon"
+      },
+      {
+       "type": "sign",
+       "label": "Asyndeton"
+      },
+      {
+       "type": "moment",
+       "text": "far above our poor power to add or detract",
+       "short": "far above our poor"
+      },
+      {
+       "type": "moment",
+       "text": "that from these honored dead we take increased devotion to that cause for which they gave the last full measure of devotion—that we here highly resolve that these dead shall not have died in vain",
+       "short": "that from these honored"
+      },
+      {
+       "type": "moment",
+       "text": "government of the people, by the people, for the people",
+       "short": "government of the people"
+      },
+      {
+       "type": "moment",
+       "text": "We are met on a great battle-field of that war. We have come to dedicate a portion of that field, as a final resting place",
+       "short": "We are met on"
+      },
+      {
+       "type": "moment",
+       "text": "The brave men, living and dead, who struggled here",
+       "short": "The brave men living"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Seeming to go on without an end"
+      },
+      {
+       "type": "sign",
+       "label": "A claim put forward to be tested"
+      },
+      {
+       "type": "sign",
+       "label": "Not connected or clear enough to follow"
+      },
+      {
+       "type": "moment",
+       "text": "To set apart as sacred, or dedicate solemnly",
+       "short": "To set apart as"
+      },
+      {
+       "type": "moment",
+       "text": "To support a statement with further evidence",
+       "short": "To support a statement"
+      },
+      {
+       "type": "sign",
+       "label": "Talkative in a rambling, trivial way"
+      },
+      {
+       "type": "moment",
+       "text": "corroborate",
+       "short": "corroborate"
+      },
+      {
+       "type": "moment",
+       "text": "garrulous",
+       "short": "garrulous"
+      },
+      {
+       "type": "moment",
+       "text": "proposition",
+       "short": "proposition"
+      },
+      {
+       "type": "moment",
+       "text": "interminable",
+       "short": "interminable"
+      },
+      {
+       "type": "moment",
+       "text": "consecrate",
+       "short": "consecrate"
+      },
+      {
+       "type": "moment",
+       "text": "incoherent",
+       "short": "incoherent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-asking-a-question-research-can-answer.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "Asking a Question Research Can Answer",
+   "activities": [
+    {
+     "name": "Sort Twelve Questions",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Too broad"
+      },
+      {
+       "type": "sign",
+       "label": "Single fact"
+      },
+      {
+       "type": "sign",
+       "label": "Focused"
+      },
+      {
+       "type": "sign",
+       "label": "Opinion"
+      },
+      {
+       "type": "moment",
+       "text": "How many chapters does The Great Gatsby have?",
+       "short": "How many chapters does"
+      },
+      {
+       "type": "moment",
+       "text": "How did 1920s advertising present the automobile to buyers?",
+       "short": "How did s advertising"
+      },
+      {
+       "type": "moment",
+       "text": "What was America like in the 1920s?",
+       "short": "What was America like"
+      },
+      {
+       "type": "moment",
+       "text": "In what year was The Great Gatsby first published?",
+       "short": "In what year was"
+      },
+      {
+       "type": "moment",
+       "text": "Is The Great Gatsby the best American novel?",
+       "short": "Is The Great Gatsby"
+      },
+      {
+       "type": "moment",
+       "text": "What did newspapers in 1863 report about Lincoln’s speech at Gettysburg, and how did the reports differ?",
+       "short": "What did newspapers in"
+      },
+      {
+       "type": "moment",
+       "text": "What is the history of jazz music?",
+       "short": "What is the history"
+      },
+      {
+       "type": "moment",
+       "text": "On what date did Lincoln deliver the Gettysburg Address?",
+       "short": "On what date did"
+      },
+      {
+       "type": "moment",
+       "text": "What do we know about the American Civil War?",
+       "short": "What do we know"
+      },
+      {
+       "type": "moment",
+       "text": "Is Daisy a better person than Jordan?",
+       "short": "Is Daisy a better"
+      },
+      {
+       "type": "moment",
+       "text": "How did Prohibition change where city dwellers met to socialize between 1920 and 1933?",
+       "short": "How did Prohibition change"
+      },
+      {
+       "type": "moment",
+       "text": "Was Gatsby a good man?",
+       "short": "Was Gatsby a good"
+      }
+     ]
+    },
+    {
+     "name": "Name the Structure",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sequence"
+      },
+      {
+       "type": "sign",
+       "label": "Description"
+      },
+      {
+       "type": "sign",
+       "label": "Cause and effect"
+      },
+      {
+       "type": "sign",
+       "label": "Chronological"
+      },
+      {
+       "type": "sign",
+       "label": "Problem and solution"
+      },
+      {
+       "type": "sign",
+       "label": "Compare and contrast"
+      },
+      {
+       "type": "moment",
+       "text": "Unlike the old bridge, which carried only carts, the new one carries cars. Both cross the river at its narrowest point.",
+       "short": "Unlike the old bridge"
+      },
+      {
+       "type": "moment",
+       "text": "The market has a tin roof, twelve stalls and a clock over the gate. The stalls include a baker, a florist and a man who mends umbrellas.",
+       "short": "The market has a"
+      },
+      {
+       "type": "moment",
+       "text": "First, rinse the brush. Next, press it flat in a towel. Finally, stand it bristles-up to dry.",
+       "short": "First rinse the brush"
+      },
+      {
+       "type": "moment",
+       "text": "In 1920 the town built its first paved road. By 1930 it had a bus line, and by 1940 a hospital.",
+       "short": "In the town built"
+      },
+      {
+       "type": "moment",
+       "text": "The river rose after three days of rain. As a result, the bridge closed and buses were rerouted.",
+       "short": "The river rose after"
+      },
+      {
+       "type": "moment",
+       "text": "The library had a problem: the reading room was too crowded to use. One answer was to open a second room across the hall.",
+       "short": "The library had a"
+      }
+     ]
+    },
+    {
+     "name": "Features: What a Page Tells You",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Say what is measured and over what span"
+      },
+      {
+       "type": "moment",
+       "text": "Shows what the text is about and how it is organized",
+       "short": "Shows what the text"
+      },
+      {
+       "type": "moment",
+       "text": "Says who gathered the numbers, so a reader can judge them",
+       "short": "Says who gathered the"
+      },
+      {
+       "type": "sign",
+       "label": "Says what the figure shows"
+      },
+      {
+       "type": "moment",
+       "text": "Caption",
+       "short": "Caption"
+      },
+      {
+       "type": "moment",
+       "text": "Source line",
+       "short": "Source line"
+      },
+      {
+       "type": "moment",
+       "text": "Heading",
+       "short": "Heading"
+      },
+      {
+       "type": "moment",
+       "text": "Axis labels",
+       "short": "Axis labels"
+      }
+     ],
+     "folder": "Features What a Page Tells You"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-the-funeral-nobody-attended.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "The Funeral Nobody Attended",
+   "activities": [
+    {
+     "name": "At the Grave, or Not",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "pic_grave",
+       "label": "At the grave",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "img": "pic_phone",
+       "label": "Stayed away, and said why",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "img": "pic_shut",
+       "label": "Stayed away, and said nothing",
+       "caption": "AI-generated illustration"
+      },
+      {
+       "type": "moment",
+       "text": "Gatsby’s father, Mr. Gatz",
+       "short": "Gatsby’s father Mr Gatz"
+      },
+      {
+       "type": "moment",
+       "text": "The Lutheran minister",
+       "short": "The Lutheran minister"
+      },
+      {
+       "type": "moment",
+       "text": "The servants and the postman from West Egg",
+       "short": "The servants and the"
+      },
+      {
+       "type": "moment",
+       "text": "The man with owl-eyed glasses",
+       "short": "The man with owl"
+      },
+      {
+       "type": "moment",
+       "text": "Meyer Wolfshiem, in his office",
+       "short": "Meyer Wolfshiem in his"
+      },
+      {
+       "type": "moment",
+       "text": "Klipspringer, on the telephone",
+       "short": "Klipspringer on the telephone"
+      },
+      {
+       "type": "moment",
+       "text": "The gentleman who sneered at Gatsby’s liquor",
+       "short": "The gentleman who sneered"
+      },
+      {
+       "type": "moment",
+       "text": "Daisy",
+       "short": "Daisy"
+      },
+      {
+       "type": "moment",
+       "text": "Tom Buchanan",
+       "short": "Tom Buchanan"
+      },
+      {
+       "type": "moment",
+       "text": "The hundreds who came to the parties",
+       "short": "The hundreds who came"
+      },
+      {
+       "type": "moment",
+       "text": "The other people Nick telephoned",
+       "short": "The other people Nick"
+      }
+     ]
+    },
+    {
+     "name": "Five Accounts of Gatsby",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“If he’d of lived, he’d of been a great man.”",
+       "short": "If he’d of lived"
+      },
+      {
+       "type": "moment",
+       "text": "“I raised him up out of nothing, right out of the gutter.”",
+       "short": "I raised him up"
+      },
+      {
+       "type": "moment",
+       "text": "“implied that he had got what he deserved”",
+       "short": "implied that he had"
+      },
+      {
+       "type": "sign",
+       "label": "“That fellow had it coming to him.”"
+      },
+      {
+       "type": "moment",
+       "text": "“I found myself on Gatsby’s side, and alone.”",
+       "short": "I found myself on"
+      },
+      {
+       "type": "moment",
+       "text": "Pride in a son who rose",
+       "short": "Pride in a son"
+      },
+      {
+       "type": "moment",
+       "text": "Credit for the past, and distance from the present",
+       "short": "Credit for the past"
+      },
+      {
+       "type": "moment",
+       "text": "To stay with his old opinion",
+       "short": "To stay with his"
+      },
+      {
+       "type": "moment",
+       "text": "A verdict that clears his own conduct",
+       "short": "A verdict that clears"
+      },
+      {
+       "type": "moment",
+       "text": "To stand beside him when no one else will",
+       "short": "To stand beside him"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-judging-a-source.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Judging a Source",
+   "activities": [
+    {
+     "name": "Which Check Is This?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Credibility"
+      },
+      {
+       "type": "sign",
+       "label": "Bias"
+      },
+      {
+       "type": "sign",
+       "label": "Omission"
+      },
+      {
+       "type": "moment",
+       "text": "A: the word “madman” comes from someone who is only “perhaps a detective”",
+       "short": "A the word madman"
+      },
+      {
+       "type": "moment",
+       "text": "A: calling Wilson “deranged by grief” keeps the case “in its simplest form”",
+       "short": "A calling Wilson deranged"
+      },
+      {
+       "type": "moment",
+       "text": "A: Catherine “might have said anything,” and the inquest never hears it",
+       "short": "A Catherine might have"
+      },
+      {
+       "type": "moment",
+       "text": "B: Tom was there and speaks for himself, and what he did was “to him, entirely justified”",
+       "short": "B Tom was there"
+      },
+      {
+       "type": "moment",
+       "text": "B: “That fellow had it coming to him” clears Tom of blame",
+       "short": "B That fellow had"
+      },
+      {
+       "type": "moment",
+       "text": "B: Tom never says who was at the wheel, and Nick knows part of his story “wasn’t true”",
+       "short": "B Tom never says"
+      }
+     ],
+     "folder": "Which Check Is This"
+    },
+    {
+     "name": "Two Kinds of Source",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Scholarly"
+      },
+      {
+       "type": "sign",
+       "label": "Popular"
+      },
+      {
+       "type": "moment",
+       "text": "A researcher with named credentials in the field",
+       "short": "A researcher with named"
+      },
+      {
+       "type": "moment",
+       "text": "A staff writer, a columnist, or an unsigned page",
+       "short": "A staff writer a"
+      },
+      {
+       "type": "moment",
+       "text": "Read by other scholars and students of the field",
+       "short": "Read by other scholars"
+      },
+      {
+       "type": "moment",
+       "text": "Written for any general reader",
+       "short": "Written for any general"
+      },
+      {
+       "type": "moment",
+       "text": "Evaluated by experts before it is published",
+       "short": "Evaluated by experts before"
+      },
+      {
+       "type": "moment",
+       "text": "Edited for style and length, rarely reviewed by experts",
+       "short": "Edited for style and"
+      },
+      {
+       "type": "moment",
+       "text": "Footnotes or a bibliography tie each claim to a named source",
+       "short": "Footnotes or a bibliography"
+      },
+      {
+       "type": "moment",
+       "text": "Sources mentioned in passing, or not named",
+       "short": "Sources mentioned in passing"
+      }
+     ]
+    },
+    {
+     "name": "Giving Credit",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Copied, no quotation marks"
+      },
+      {
+       "type": "sign",
+       "label": "Patchwriting"
+      },
+      {
+       "type": "sign",
+       "label": "Idea without credit"
+      },
+      {
+       "type": "sign",
+       "label": "Properly credited"
+      },
+      {
+       "type": "moment",
+       "text": "Families gathered around the set in the evening to hear news, music and sports, and advertisers soon followed the audience.",
+       "short": "Families gathered around the"
+      },
+      {
+       "type": "moment",
+       "text": "Marsh argues that radio gave distant towns the same news and songs at the same time, which pulled them toward one national culture (Marsh).",
+       "short": "Marsh argues that radio"
+      },
+      {
+       "type": "moment",
+       "text": "Radio made national events into shared experiences and spread a common popular culture across towns that were once far apart (Marsh).",
+       "short": "Radio made national events"
+      },
+      {
+       "type": "moment",
+       "text": "Because every town could hear the same programs, people far from each other began to share the same songs and jokes.",
+       "short": "Because every town could"
+      },
+      {
+       "type": "moment",
+       "text": "Marsh writes that radio “spread a common popular culture across towns that had once been far apart” (Marsh).",
+       "short": "Marsh writes that radio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "More than is needed"
+      },
+      {
+       "type": "moment",
+       "text": "Coming from an outside cause; not part of the thing itself",
+       "short": "Coming from an outside"
+      },
+      {
+       "type": "moment",
+       "text": "Narrow in outlook, limited to one small place’s view",
+       "short": "Narrow in outlook limited"
+      },
+      {
+       "type": "moment",
+       "text": "An official inquiry into the cause of a death",
+       "short": "An official inquiry into"
+      },
+      {
+       "type": "moment",
+       "text": "A written lampoon that ridicules a person",
+       "short": "A written lampoon that"
+      },
+      {
+       "type": "sign",
+       "label": "A guess based on too little evidence"
+      },
+      {
+       "type": "moment",
+       "text": "provincial",
+       "short": "provincial"
+      },
+      {
+       "type": "moment",
+       "text": "surmise",
+       "short": "surmise"
+      },
+      {
+       "type": "moment",
+       "text": "adventitious",
+       "short": "adventitious"
+      },
+      {
+       "type": "moment",
+       "text": "inquest",
+       "short": "inquest"
+      },
+      {
+       "type": "moment",
+       "text": "pasquinade",
+       "short": "pasquinade"
+      },
+      {
+       "type": "moment",
+       "text": "superfluous",
+       "short": "superfluous"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "p1-the-newsroom.html",
+   "week": 10,
+   "lesson": 1,
+   "title": "The Newsroom",
+   "activities": [
+    {
+     "name": "Name the Part",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Headline and dek"
+      },
+      {
+       "type": "sign",
+       "label": "Lede"
+      },
+      {
+       "type": "sign",
+       "label": "Nut graf"
+      },
+      {
+       "type": "sign",
+       "label": "A section"
+      },
+      {
+       "type": "sign",
+       "label": "Counterargument"
+      },
+      {
+       "type": "sign",
+       "label": "Close"
+      },
+      {
+       "type": "moment",
+       "text": "Painted Eyes, Real Questions. Why does a billboard keep coming back in a novel about parties?",
+       "short": "Painted Eyes Real Questions"
+      },
+      {
+       "type": "moment",
+       "text": "A gas pump stands beside the ash heaps, and above it a pair of painted eyes watches the road.",
+       "short": "A gas pump stands"
+      },
+      {
+       "type": "moment",
+       "text": "This feature asks what the painted eyes are for. They stand in for a judge nobody else will be, and the evidence below shows how the novel builds that case.",
+       "short": "This feature asks what"
+      },
+      {
+       "type": "moment",
+       "text": "The eyes begin as an advertisement. Nick first describes them as a sign with no one looking up at it.",
+       "short": "The eyes begin as"
+      },
+      {
+       "type": "moment",
+       "text": "The strongest objection is that the eyes mean nothing and a grieving man supplies the rest. But the eyes stand over the road long before anyone looks at them that way.",
+       "short": "The strongest objection is"
+      },
+      {
+       "type": "moment",
+       "text": "Back at the gas pump, the eyes are still watching the road. Nothing has changed except what we think they are looking at.",
+       "short": "Back at the gas"
+      }
+     ]
+    },
+    {
+     "name": "Evidence or Decoration",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Carries evidence"
+      },
+      {
+       "type": "sign",
+       "label": "Only decorates"
+      },
+      {
+       "type": "moment",
+       "text": "A photograph of a crowded city street, with a caption that says what it shows and which claim it supports.",
+       "short": "A photograph of a"
+      },
+      {
+       "type": "moment",
+       "text": "A clip-art dollar sign placed beside a paragraph about money.",
+       "short": "A clip art dollar"
+      },
+      {
+       "type": "moment",
+       "text": "A table of counts with the units and the source labeled, which the section’s argument reads from.",
+       "short": "A table of counts"
+      },
+      {
+       "type": "moment",
+       "text": "An image from a search result with no caption, no maker and no source.",
+       "short": "An image from a"
+      },
+      {
+       "type": "moment",
+       "text": "A recording of a speech, with the speaker, the date and the moment to listen for named in the text.",
+       "short": "A recording of a"
+      },
+      {
+       "type": "moment",
+       "text": "A chart that repeats a number the text already gives, with no source line.",
+       "short": "A chart that repeats"
+      }
+     ]
+    },
+    {
+     "name": "Keep or Set Aside",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Keep"
+      },
+      {
+       "type": "sign",
+       "label": "Set aside"
+      },
+      {
+       "type": "moment",
+       "text": "A journal article in JSTOR with a named scholar, a date, a bibliography and a stated argument.",
+       "short": "A journal article in"
+      },
+      {
+       "type": "moment",
+       "text": "An unsigned post with no date and no sources, which says the 1920s were nothing but glamour.",
+       "short": "An unsigned post with"
+      },
+      {
+       "type": "moment",
+       "text": "A museum page that names its curator, dates a photograph and says how the photograph was made.",
+       "short": "A museum page that"
+      },
+      {
+       "type": "moment",
+       "text": "A study-site summary of the novel with no author named.",
+       "short": "A study site summary"
+      },
+      {
+       "type": "moment",
+       "text": "A newspaper article from 1922 with the paper and date named, read with its bias in mind.",
+       "short": "A newspaper article from"
+      },
+      {
+       "type": "moment",
+       "text": "A product page that says a famous writer loved its brand, with no evidence given.",
+       "short": "A product page that"
+      }
+     ]
+    }
+   ],
+   "heading": "Project",
+   "folder": "Project/Lesson 1 - The Newsroom"
+  },
+  {
+   "page": "w8-lesson1-boats-against-the-current.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Boats Against the Current",
+   "activities": [
+    {
+     "name": "How the Frame Widens",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "One man’s house"
+      },
+      {
+       "type": "sign",
+       "label": "The shore at night"
+      },
+      {
+       "type": "sign",
+       "label": "The old island"
+      },
+      {
+       "type": "sign",
+       "label": "The continent"
+      },
+      {
+       "type": "sign",
+       "label": "Everyone"
+      },
+      {
+       "type": "moment",
+       "text": "So we beat on, boats against the current",
+       "short": "So we beat on"
+      },
+      {
+       "type": "moment",
+       "text": "that huge incoherent failure of a house",
+       "short": "that huge incoherent failure"
+      },
+      {
+       "type": "moment",
+       "text": "the old island here that flowered once for Dutch sailors’ eyes",
+       "short": "the old island here"
+      },
+      {
+       "type": "moment",
+       "text": "the shadowy, moving glow of a ferryboat across the Sound",
+       "short": "the shadowy moving glow"
+      },
+      {
+       "type": "moment",
+       "text": "man must have held his breath in the presence of this continent",
+       "short": "man must have held"
+      },
+      {
+       "type": "moment",
+       "text": "I erased it, drawing my shoe raspingly along the stone",
+       "short": "I erased it drawing"
+      },
+      {
+       "type": "moment",
+       "text": "the orgiastic future that year by year recedes before us",
+       "short": "the orgiastic future that"
+      },
+      {
+       "type": "moment",
+       "text": "the inessential houses began to melt away",
+       "short": "the inessential houses began"
+      },
+      {
+       "type": "moment",
+       "text": "a fresh, green breast of the new world",
+       "short": "a fresh green breast"
+      },
+      {
+       "type": "moment",
+       "text": "the dark fields of the republic rolled on under the night",
+       "short": "the dark fields of"
+      },
+      {
+       "type": "moment",
+       "text": "tomorrow we will run faster, stretch out our arms further",
+       "short": "tomorrow we will run"
+      },
+      {
+       "type": "moment",
+       "text": "Most of the big shore places were closed now",
+       "short": "Most of the big"
+      },
+      {
+       "type": "moment",
+       "text": "the trees that had made way for Gatsby’s house",
+       "short": "the trees that had"
+      }
+     ]
+    },
+    {
+     "name": "The Light, Three Times",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Chapter I"
+      },
+      {
+       "type": "sign",
+       "label": "Chapter V"
+      },
+      {
+       "type": "sign",
+       "label": "Chapter IX"
+      },
+      {
+       "type": "moment",
+       "text": "Close at hand and ordinary, just a lamp on a dock",
+       "short": "Close at hand and"
+      },
+      {
+       "type": "moment",
+       "text": "A far point on dark water that Nick cannot explain",
+       "short": "A far point on"
+      },
+      {
+       "type": "moment",
+       "text": "A future that moves away as people run toward it",
+       "short": "A future that moves"
+      },
+      {
+       "type": "moment",
+       "text": "A thing that has lost its meaning now that the dream is in the room",
+       "short": "A thing that has"
+      },
+      {
+       "type": "moment",
+       "text": "A wonder that Gatsby shares with the whole country",
+       "short": "A wonder that Gatsby"
+      },
+      {
+       "type": "moment",
+       "text": "A single small light, the only thing Nick can pick out",
+       "short": "A single small light"
+      }
+     ]
+    },
+    {
+     "name": "Four Figures, by Name",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Metaphor"
+      },
+      {
+       "type": "sign",
+       "label": "Personification"
+      },
+      {
+       "type": "sign",
+       "label": "Hyperbole"
+      },
+      {
+       "type": "sign",
+       "label": "Metonymy"
+      },
+      {
+       "type": "moment",
+       "text": "a fresh, green breast of the new world",
+       "short": "a fresh green breast"
+      },
+      {
+       "type": "moment",
+       "text": "their interminable inquisitions which spared only the children and the very old",
+       "short": "their interminable inquisitions which"
+      },
+      {
+       "type": "moment",
+       "text": "a hundred houses, at once conventional and grotesque, crouching under a sullen, overhanging sky",
+       "short": "a hundred houses at"
+      },
+      {
+       "type": "moment",
+       "text": "Even when the East excited me most",
+       "short": "Even when the East"
+      },
+      {
+       "type": "moment",
+       "text": "the inessential houses began to melt away",
+       "short": "the inessential houses began"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-writers-desk.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "The Writer’s Desk",
+   "activities": [
+    {
+     "name": "Edit in Passes",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Structure"
+      },
+      {
+       "type": "sign",
+       "label": "Sentences"
+      },
+      {
+       "type": "sign",
+       "label": "Conventions"
+      },
+      {
+       "type": "sign",
+       "label": "Citations"
+      },
+      {
+       "type": "moment",
+       "text": "Made-up example A quotation from Nick has no citation after it",
+       "short": "Made up example A"
+      },
+      {
+       "type": "moment",
+       "text": "Made-up example Two sections say the same thing",
+       "short": "Made up example Two"
+      },
+      {
+       "type": "moment",
+       "text": "Made-up example A paragraph slides from past tense into present",
+       "short": "Made up example A"
+      },
+      {
+       "type": "moment",
+       "text": "Made-up example A sentence has six filler words that can be cut",
+       "short": "Made up example A"
+      },
+      {
+       "type": "moment",
+       "text": "Made-up example A source in the text is missing from the Works Cited list",
+       "short": "Made up example A"
+      },
+      {
+       "type": "moment",
+       "text": "Made-up example The counterclaim section never states another view",
+       "short": "Made up example The"
+      },
+      {
+       "type": "moment",
+       "text": "Made-up example Two full sentences are joined by only a comma",
+       "short": "Made up example Two"
+      },
+      {
+       "type": "moment",
+       "text": "Made-up example Three sentences in a row use the verb is",
+       "short": "Made up example Three"
+      }
+     ]
+    },
+    {
+     "name": "The Works Cited List",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Made-up example Fitzgerald, F. Scott. The Great Gatsby. Project Gutenberg, 17 Jan. 2021, www.gutenberg.org/ebooks/64317.",
+       "short": "Made up example Fitzgerald"
+      },
+      {
+       "type": "moment",
+       "text": "Made-up example “Radio in the Home.” Harlan Archive, 4 May 2015, www.example.org/radio.",
+       "short": "Made up example Radio"
+      },
+      {
+       "type": "moment",
+       "text": "Made-up example Baker, Ann. Radio Days. Harlan Press, 1999.",
+       "short": "Made up example Baker"
+      },
+      {
+       "type": "moment",
+       "text": "Made-up example Douglass, Frederick. “What to the Slave Is the Fourth of July?” My Bondage and My Freedom, Project Gutenberg, 2 July 2008, www.gutenberg.org/ebooks/202.",
+       "short": "Made up example Douglass"
+      }
+     ]
+    },
+    {
+     "name": "Match",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Concerning the appreciation of beauty"
+      },
+      {
+       "type": "sign",
+       "label": "Causing unrestrained emotion; frenzied"
+      },
+      {
+       "type": "sign",
+       "label": "Lasting only a short time"
+      },
+      {
+       "type": "sign",
+       "label": "The condition of being unknown"
+      },
+      {
+       "type": "sign",
+       "label": "Corresponding in size or degree"
+      },
+      {
+       "type": "sign",
+       "label": "To cater to the lower wishes of others"
+      },
+      {
+       "type": "moment",
+       "text": "obscurity",
+       "short": "obscurity"
+      },
+      {
+       "type": "moment",
+       "text": "transitory",
+       "short": "transitory"
+      },
+      {
+       "type": "moment",
+       "text": "pander",
+       "short": "pander"
+      },
+      {
+       "type": "moment",
+       "text": "commensurate",
+       "short": "commensurate"
+      },
+      {
+       "type": "moment",
+       "text": "aesthetic",
+       "short": "aesthetic"
+      },
+      {
+       "type": "moment",
+       "text": "orgiastic",
+       "short": "orgiastic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-four-kings-four-communities.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Four Kings, Four Communities",
+   "activities": [
+    {
+     "name": "Whose House Is It?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The hall"
+      },
+      {
+       "type": "sign",
+       "label": "The palace door"
+      },
+      {
+       "type": "sign",
+       "label": "The wood"
+      },
+      {
+       "type": "sign",
+       "label": "The lawn"
+      },
+      {
+       "type": "moment",
+       "text": "He holds no office; his authority is a fortune and an invented self",
+       "short": "He holds no office"
+      },
+      {
+       "type": "moment",
+       "text": "The household’s wealth is eaten up while the king is away",
+       "short": "The household’s wealth is"
+      },
+      {
+       "type": "moment",
+       "text": "The fairy king and queen quarrel, and the seasons fall out of order",
+       "short": "The fairy king and"
+      },
+      {
+       "type": "moment",
+       "text": "People sit at the palace doors with olive branches and beg the king for help",
+       "short": "People sit at the"
+      },
+      {
+       "type": "moment",
+       "text": "Almost no one from the parties comes to the funeral",
+       "short": "Almost no one from"
+      },
+      {
+       "type": "moment",
+       "text": "A son, a wife and a loyal swineherd hold the house together without the king",
+       "short": "A son a wife"
+      },
+      {
+       "type": "moment",
+       "text": "A duke sets aside a father’s claim by his own will",
+       "short": "A duke sets aside"
+      },
+      {
+       "type": "moment",
+       "text": "A chorus tells every citizen to call no one happy until life is over",
+       "short": "A chorus tells every"
+      }
+     ],
+     "folder": "Whose House Is It"
+    }
+   ]
+  },
+  {
+   "page": "p2-the-premiere.html",
+   "week": 10,
+   "lesson": 2,
+   "title": "The Premiere",
+   "activities": [
+    {
+     "name": "Topic or Thesis",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A topic"
+      },
+      {
+       "type": "sign",
+       "label": "A thesis"
+      },
+      {
+       "type": "moment",
+       "text": "The green light in The Great Gatsby.",
+       "short": "The green light in"
+      },
+      {
+       "type": "moment",
+       "text": "The green light promises a future that the novel shows no one can reach.",
+       "short": "The green light promises"
+      },
+      {
+       "type": "moment",
+       "text": "Symbols of the American dream in the novel.",
+       "short": "Symbols of the American"
+      },
+      {
+       "type": "moment",
+       "text": "The valley of ashes shows what the parties cost people who never attend them.",
+       "short": "The valley of ashes"
+      },
+      {
+       "type": "moment",
+       "text": "Class differences between East Egg and West Egg.",
+       "short": "Class differences between East"
+      },
+      {
+       "type": "moment",
+       "text": "Tom and Daisy stay safe because their money lets other people clean up after them.",
+       "short": "Tom and Daisy stay"
+      }
+     ]
+    }
+   ],
+   "heading": "Project",
+   "folder": "Project/Lesson 2 - The Premiere"
+  }
+ ]
+}
